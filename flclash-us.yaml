@@ -5,22 +5,226 @@ mode: Rule
 log-level: info
 unified-delay: true
 proxies:
-- name: 🇺🇸美国US002 2.27MB/s纯净 TG@jcnode
+- client-fingerprint: chrome
+  name: 🇺🇸美国US001 2.44MB/s中性 TG@jcnode
+  network: tcp
+  password: bd596c57-76fe-4da7-8832-4fa46c67d02d
+  port: 27250
+  server: f01.fzvip1.com
+  skip-cert-verify: true
+  sni: www.biliimg.com
+  type: trojan
+  udp: true
+  servername: www.biliimg.com
+- client-fingerprint: chrome
+  name: 🇺🇸美国US002 2.42MB/s纯净 TG@jcnode
+  network: xhttp
+  port: 8443
+  server: 162.19.244.198
+  servername: usa.fortunate.de5.net
+  tls: true
+  type: vless
+  udp: true
+  uuid: b1671405-ffaa-4aed-811b-40855d3be66a
+  xhttp-opts:
+    host: usa.fortunate.de5.net
+    mode: packet-up
+  packet-encoding: xudp
+- name: 🇺🇸美国US003 2.34MB/s纯净 TG@jcnode
   port: 443
-  server: 172.64.69.89
+  server: 172.64.68.89
   skip-cert-verify: true
   tls: true
   type: http
-- name: 🇺🇸美国US003 2.27MB/s纯净 TG@jcnode
+- client-fingerprint: chrome
+  name: 🇺🇸美国US004 2.32MB/s中性 TG@jcnode
+  network: tcp
+  password: bd596c57-76fe-4da7-8832-4fa46c67d02d
+  port: 27260
+  server: f01.fzvip1.com
+  skip-cert-verify: true
+  sni: www.biliimg.com
+  type: trojan
+  udp: true
+  servername: www.biliimg.com
+- type: ss
+  server: 76.9.109.72
+  port: 19999
+  cipher: aes-256-gcm
+  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
+  name: 🇺🇸美国US005 2.3MB/s纯净 TG@jcnode
+- name: 🇺🇸美国US006 2.27MB/s纯净 TG@jcnode
   password: ''
   port: 443
   server: 172.64.68.89
   skip-cert-verify: true
   tls: true
   type: http
-  udp: true
   username: ''
-- name: 🇺🇸美国US004 2.21MB/s纯净 TG@jcnode
+- alterId: 0
+  cipher: auto
+  name: 🇺🇸美国US007 2.18MB/s纯净 TG@jcnode
+  network: tcp
+  port: 11371
+  server: 176.126.194.33
+  servername: xmfhlpy.com
+  skip-cert-verify: false
+  tls: true
+  type: vmess
+  udp: true
+  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
+  packet-encoding: xudp
+- cipher: aes-256-gcm
+  name: 🇺🇸美国US008 2.18MB/s中性 TG@jcnode
+  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
+  port: 19999
+  server: 158.173.4.209
+  type: ss
+  udp: true
+- client-fingerprint: firefox
+  encryption: none
+  flow: xtls-rprx-vision
+  name: 🇺🇸美国US009 2.18MB/s纯净 TG@jcnode
+  network: tcp
+  port: 52014
+  reality-opts:
+    public-key: JUkCK2CiHZ92Em3r49FEwQ8HXflDOnPXYWnrSmDG22s
+    short-id: d4b7e8c1a9f2b3e5
+  server: 176.126.194.16
+  servername: cloudflare.com
+  tls: true
+  type: vless
+  udp: true
+  uuid: 652c1a22-1b2a-42f0-8b01-16de5ca99da3
+  packet-encoding: xudp
+- alterId: 0
+  cipher: auto
+  name: 🇺🇸美国US010 2.12MB/s纯净 TG@jcnode
+  network: tcp
+  port: 11371
+  server: 176.126.194.24
+  servername: xmfhlpy.com
+  skip-cert-verify: false
+  sub_tag: Anonymous-Multi
+  tls: true
+  type: vmess
+  udp: true
+  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
+  packet-encoding: xudp
+- cipher: aes-256-gcm
+  name: 🇺🇸美国US011 2.12MB/s纯净 TG@jcnode
+  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
+  port: 19999
+  server: 76.9.109.45
+  type: ss
+  udp: true
+- cipher: aes-256-gcm
+  name: 🇺🇸美国US012 2.11MB/s纯净 TG@jcnode
+  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
+  port: 19999
+  server: 76.9.109.9
+  type: ss
+  udp: true
+- client-fingerprint: chrome
+  encryption: none
+  flow: xtls-rprx-vision
+  name: 🇺🇸美国US013 2.08MB/s纯净 TG@jcnode
+  network: tcp
+  port: 52014
+  reality-opts:
+    public-key: JUkCK2CiHZ92Em3r49FEwQ8HXflDOnPXYWnrSmDG22s
+    short-id: d4b7e8c1a9f2b3e5
+  server: 176.126.194.34
+  servername: cloudflare.com
+  tls: true
+  type: vless
+  udp: true
+  uuid: 652c1a22-1b2a-42f0-8b01-16de5ca99da3
+  packet-encoding: xudp
+- name: 🇺🇸美国US014 2.05MB/s纯净 TG@jcnode
+  password: 'null'
+  port: 443
+  server: 172.64.69.89
+  skip-cert-verify: true
+  tls: true
+  type: http
+  udp: true
+  username: 'null'
+- cipher: aes-256-gcm
+  country: 🇺🇸US
+  delay: 481
+  name: 🇺🇸美国US017 2MB/s纯净 TG@jcnode
+  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
+  port: 19999
+  server: 76.9.109.72
+  type: ss
+- client-fingerprint: firefox
+  flow: xtls-rprx-vision
+  name: 🇺🇸美国US018 1.99MB/s纯净 TG@jcnode
+  port: 52014
+  reality-opts:
+    public-key: JUkCK2CiHZ92Em3r49FEwQ8HXflDOnPXYWnrSmDG22s
+    short-id: d4b7e8c1a9f2b3e5
+  server: 176.126.194.34
+  servername: cloudflare.com
+  skip-cert-verify: false
+  sni: cloudflare.com
+  tls: true
+  type: vless
+  udp: true
+  uuid: 652c1a22-1b2a-42f0-8b01-16de5ca99da3
+- alterId: 0
+  cipher: auto
+  name: 🇺🇸美国US019 1.99MB/s纯净 TG@jcnode
+  port: 11371
+  server: 176.126.194.33
+  servername: xmfhlpy.com
+  skip-cert-verify: false
+  sni: xmfhlpy.com
+  tls: true
+  type: vmess
+  udp: true
+  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
+- cipher: aes-256-gcm
+  name: 🇺🇸美国US020 1.99MB/s中性 TG@jcnode
+  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
+  port: 19999
+  server: 158.173.4.209
+  skip-cert-verify: false
+  tls: false
+  type: ss
+  udp: true
+- client-fingerprint: firefox
+  flow: xtls-rprx-vision
+  name: 🇺🇸美国US021 1.98MB/s纯净 TG@jcnode
+  port: 52014
+  reality-opts:
+    public-key: JUkCK2CiHZ92Em3r49FEwQ8HXflDOnPXYWnrSmDG22s
+    short-id: d4b7e8c1a9f2b3e5
+  server: 176.126.194.16
+  servername: cloudflare.com
+  skip-cert-verify: false
+  sni: cloudflare.com
+  tls: true
+  type: vless
+  udp: true
+  uuid: 652c1a22-1b2a-42f0-8b01-16de5ca99da3
+- type: vmess
+  server: 176.126.194.26
+  port: 1270
+  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
+  alterId: 0
+  cipher: auto
+  tls: true
+  servername: xmfhlpy.com
+  name: 🇺🇸美国US022 1.98MB/s纯净 TG@jcnode
+- type: ss
+  server: 76.9.109.81
+  port: 19999
+  cipher: aes-256-gcm
+  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
+  name: 🇺🇸美国US024 1.98MB/s纯净 TG@jcnode
+- name: 🇺🇸美国US025 1.96MB/s纯净 TG@jcnode
   password: 'null'
   port: 443
   server: 172.64.68.89
@@ -29,30 +233,144 @@ proxies:
   type: http
   udp: true
   username: 'null'
-- name: 🇺🇸美国US005 2.21MB/s纯净 TG@jcnode
+- name: 🇺🇸美国US026 1.95MB/s纯净 TG@jcnode
+  password: None
+  port: 443
+  server: 172.64.68.89
+  skip-cert-verify: true
+  sub_tag: P002-260618
+  tls: true
+  type: http
+  udp: true
+  x-toolall-mihomo: true
+- alterId: 0
+  cipher: auto
+  name: 🇺🇸美国US027 1.95MB/s纯净 TG@jcnode
+  network: tcp
+  port: 1270
+  server: 176.126.194.26
+  servername: xmfhlpy.com
+  skip-cert-verify: false
+  sub_tag: Anonymous-Multi
+  tls: true
+  type: vmess
+  udp: true
+  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
+  packet-encoding: xudp
+- alterId: 0
+  cipher: auto
+  country: 🇺🇸US
+  delay: 721
+  h2-opts: {}
+  http-opts: {}
+  name: 🇺🇸美国US028 1.95MB/s纯净 TG@jcnode
+  network: tcp
+  port: 11371
+  server: 76.9.109.69
+  skip-cert-verify: true
+  tls: true
+  type: vmess
+  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
+- type: ss
+  server: 76.9.109.18
+  port: 19999
+  cipher: aes-256-gcm
+  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
+  name: 🇺🇸美国US029 1.95MB/s纯净 TG@jcnode
+- cipher: aes-256-gcm
+  name: 🇺🇸美国US030 1.94MB/s纯净 TG@jcnode
+  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
+  port: 19999
+  server: 76.9.109.18
+  type: ss
+  udp: true
+- alterId: 0
+  cipher: auto
+  name: 🇺🇸美国US031 1.93MB/s纯净 TG@jcnode
+  port: 11371
+  server: 176.126.194.15
+  servername: xmfhlpy.com
+  skip-cert-verify: false
+  sni: xmfhlpy.com
+  tls: true
+  type: vmess
+  udp: true
+  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
+- cipher: aes-256-gcm
+  name: 🇺🇸美国US032 1.93MB/s纯净 TG@jcnode
+  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
+  port: 19999
+  server: 76.9.109.9
+  sub_tag: Anonymous-Multi
+  type: ss
+  udp: true
+- alterId: 0
+  cipher: auto
+  name: 🇺🇸美国US033 1.92MB/s有风险 TG@jcnode
+  network: tcp
+  port: 1270
+  server: 158.173.4.8
+  servername: xmfhlpy.com
+  skip-cert-verify: false
+  sub_tag: Anonymous-Multi
+  tls: true
+  type: vmess
+  udp: true
+  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
+  packet-encoding: xudp
+- name: 🇺🇸美国US034 1.9MB/s纯净 TG@jcnode
+  port: 443
+  server: 172.64.69.89
+  skip-cert-verify: true
+  tls: true
+  type: http
+  udp: true
+- name: 🇺🇸美国US035 1.9MB/s纯净 TG@jcnode
   password: ''
+  port: 443
+  server: 172.64.69.89
+  skip-cert-verify: true
+  tls: true
+  type: http
+  username: ''
+- alterId: 0
+  cipher: auto
+  name: 🇺🇸美国US036 1.9MB/s纯净 TG@jcnode
+  network: tcp
+  port: 11371
+  server: 176.126.194.15
+  servername: xmfhlpy.com
+  skip-cert-verify: false
+  sub_tag: Anonymous-Multi
+  tls: true
+  type: vmess
+  udp: true
+  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
+  packet-encoding: xudp
+- type: vmess
+  server: 176.126.194.17
+  port: 1270
+  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
+  alterId: 0
+  cipher: auto
+  tls: true
+  servername: xmfhlpy.com
+  name: 🇺🇸美国US037 1.9MB/s纯净 TG@jcnode
+- type: ss
+  server: 76.9.109.63
+  port: 19999
+  cipher: aes-256-gcm
+  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
+  name: 🇺🇸美国US038 1.89MB/s纯净 TG@jcnode
+- name: 🇺🇸美国US039 1.88MB/s纯净 TG@jcnode
+  password: 'null'
   port: 443
   server: 172.64.68.89
   skip-cert-verify: true
   tls: true
   type: http
-  username: ''
-- alpn:
-  - h3
-  auth-str: dongtaiwang.com
-  down: '55'
-  name: 🇺🇸美国US010 2.04MB/s危险 TG@jcnode
-  password: dongtaiwang.com
-  port: 11008
-  server: 38.6.222.131
-  servername: bing.com
-  skip-cert-verify: true
-  sni: bing.com
-  tls: true
-  type: hysteria
-  up: '11'
-  x-toolall-mihomo: true
-- name: 🇺🇸美国US014 2MB/s纯净 TG@jcnode
+  username: 'null'
+- name: 🇺🇸美国US040 1.88MB/s纯净 TG@jcnode
   password: 'null'
   port: 443
   server: 172.64.69.89
@@ -60,198 +378,841 @@ proxies:
   tls: true
   type: http
   username: 'null'
-- alpn:
-  - h3
-  auth-str: dongtaiwang.com
-  down: '55'
-  name: 🇺🇸美国US015 1.99MB/s危险 TG@jcnode
-  port: 11008
-  protocol: udp
-  server: 38.6.222.131
-  skip-cert-verify: true
-  type: hysteria
-  up: '11'
-  x-toolall-mihomo: true
-- name: 🇺🇸美国US017 1.95MB/s纯净 TG@jcnode
-  password: 'null'
+- alterId: 0
+  cipher: auto
+  name: 🇺🇸美国US041 1.88MB/s纯净 TG@jcnode
+  port: 11371
+  server: 76.9.109.33
+  servername: xmfhlpy.com
+  skip-cert-verify: false
+  sni: xmfhlpy.com
+  tls: true
+  type: vmess
+  udp: true
+  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
+- client-fingerprint: chrome
+  flow: xtls-rprx-vision
+  name: 🇺🇸美国US042 1.88MB/s纯净 TG@jcnode
+  port: 52014
+  reality-opts:
+    public-key: JUkCK2CiHZ92Em3r49FEwQ8HXflDOnPXYWnrSmDG22s
+    short-id: d4b7e8c1a9f2b3e5
+  server: 176.126.194.43
+  servername: cloudflare.com
+  skip-cert-verify: false
+  sni: cloudflare.com
+  tls: true
+  type: vless
+  udp: true
+  uuid: 652c1a22-1b2a-42f0-8b01-16de5ca99da3
+- name: 🇺🇸美国US044 1.86MB/s纯净 TG@jcnode
   port: 443
-  server: 172.64.68.89
+  server: 172.64.69.89
   skip-cert-verify: true
   tls: true
   type: http
-  username: 'null'
-- alpn:
-  - h3
-  auth-str: dongtaiwang.com
-  down: '55'
-  name: 🇺🇸美国US018 1.95MB/s危险 TG@jcnode
-  port: 11008
-  server: 38.6.222.132
+- type: vmess
+  server: 158.173.4.208
+  port: 1270
+  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
+  alterId: 0
+  cipher: auto
+  tls: true
+  servername: xmfhlpy.com
+  name: 🇺🇸美国US045 1.86MB/s中性 TG@jcnode
+- client-fingerprint: random
+  encryption: none
+  flow: xtls-rprx-vision
+  name: 🇺🇸美国US046 1.86MB/s纯净 TG@jcnode
+  network: tcp
+  port: 52014
+  reality-opts:
+    public-key: JUkCK2CiHZ92Em3r49FEwQ8HXflDOnPXYWnrSmDG22s
+    short-id: d4b7e8c1a9f2b3e5
+  server: 173.232.182.169
+  servername: cloudflare.com
+  tls: true
+  type: vless
+  udp: true
+  uuid: 652c1a22-1b2a-42f0-8b01-16de5ca99da3
+  packet-encoding: xudp
+- alterId: 0
+  cipher: auto
+  name: 🇺🇸美国US047 1.86MB/s纯净 TG@jcnode
+  port: 1270
+  server: 173.232.182.143
+  servername: xmfhlpy.com
+  skip-cert-verify: false
+  sni: xmfhlpy.com
+  tls: true
+  type: vmess
+  udp: true
+  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
+- type: ss
+  server: 76.9.109.9
+  port: 19999
+  cipher: aes-256-gcm
+  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
+  name: 🇺🇸美国US048 1.86MB/s纯净 TG@jcnode
+- name: 🇺🇸美国US049 1.85MB/s危险 TG@jcnode
+  password: ''
+  port: 9002
+  server: 138.199.35.217
   skip-cert-verify: true
-  type: hysteria
-  up: '11'
+  tls: true
+  type: http
+  username: ''
+- type: vmess
+  server: 176.126.194.42
+  port: 11371
+  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
+  alterId: 0
+  cipher: auto
+  tls: true
+  servername: xmfhlpy.com
+  name: 🇺🇸美国US050 1.85MB/s纯净 TG@jcnode
+- alterId: 0
+  cipher: auto
+  name: 🇺🇸美国US051 1.85MB/s纯净 TG@jcnode
+  port: 11371
+  server: 173.232.182.123
+  servername: xmfhlpy.com
+  tls: true
+  type: vmess
+  udp: true
+  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
   x-toolall-mihomo: true
-- name: 🇺🇸美国US019 1.95MB/s危险 TG@jcnode
+- alterId: 0
+  cipher: auto
+  name: 🇺🇸美国US052 1.84MB/s纯净 TG@jcnode
+  network: tcp
+  port: 1270
+  server: 176.126.194.26
+  servername: xmfhlpy.com
+  skip-cert-verify: false
+  tls: true
+  type: vmess
+  udp: true
+  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
+  packet-encoding: xudp
+- type: ss
+  server: 158.173.4.209
+  port: 19999
+  cipher: aes-256-gcm
+  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
+  name: 🇺🇸美国US053 1.83MB/s中性 TG@jcnode
+- alterId: 0
+  cipher: auto
+  name: 🇺🇸美国US054 1.83MB/s纯净 TG@jcnode
+  network: tcp
+  port: 11371
+  server: 176.126.194.33
+  servername: xmfhlpy.com
+  skip-cert-verify: false
+  sub_tag: Anonymous-Multi
+  tls: true
+  type: vmess
+  udp: true
+  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
+  packet-encoding: xudp
+- cipher: aes-256-gcm
+  name: 🇺🇸美国US056 1.82MB/s纯净 TG@jcnode
+  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
+  port: 19999
+  server: 76.9.109.63
+  type: ss
+  udp: true
+- alterId: 0
+  cipher: auto
+  name: 🇺🇸美国US057 1.81MB/s中性 TG@jcnode
+  port: 1270
+  server: 158.173.4.208
+  servername: xmfhlpy.com
+  skip-cert-verify: false
+  sni: xmfhlpy.com
+  tls: true
+  type: vmess
+  udp: true
+  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
+- type: ss
+  server: 76.9.109.54
+  port: 19999
+  cipher: aes-256-gcm
+  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
+  name: 🇺🇸美国US058 1.81MB/s纯净 TG@jcnode
+- client-fingerprint: random
+  flow: xtls-rprx-vision
+  name: 🇺🇸美国US059 1.8MB/s纯净 TG@jcnode
+  network: tcp
+  port: 52014
+  reality-opts:
+    public-key: JUkCK2CiHZ92Em3r49FEwQ8HXflDOnPXYWnrSmDG22s
+    short-id: d4b7e8c1a9f2b3e5
+  server: 176.126.194.25
+  servername: cloudflare.com
+  tls: true
+  type: vless
+  udp: true
+  uuid: 652c1a22-1b2a-42f0-8b01-16de5ca99da3
+  packet-encoding: xudp
+- alterId: 0
+  cipher: auto
+  country: 🇺🇸US
+  delay: 1011
+  h2-opts: {}
+  http-opts: {}
+  name: 🇺🇸美国US060 1.8MB/s纯净 TG@jcnode
+  network: tcp
+  port: 1270
+  server: 173.232.182.143
+  skip-cert-verify: true
+  tls: true
+  type: vmess
+  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
+- alterId: 0
+  cipher: auto
+  country: 🇺🇸US
+  delay: 691
+  h2-opts: {}
+  http-opts: {}
+  name: 🇺🇸美国US061 1.8MB/s纯净 TG@jcnode
+  network: tcp
+  port: 11371
+  server: 76.9.109.33
+  skip-cert-verify: true
+  tls: true
+  type: vmess
+  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
+- type: vmess
+  server: 173.232.182.96
+  port: 11371
+  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
+  alterId: 0
+  cipher: auto
+  tls: true
+  servername: xmfhlpy.com
+  name: 🇺🇸美国US062 1.79MB/s纯净 TG@jcnode
+- client-fingerprint: random
+  encryption: none
+  flow: xtls-rprx-vision
+  name: 🇺🇸美国US063 1.79MB/s纯净 TG@jcnode
+  network: tcp
+  port: 52014
+  reality-opts:
+    public-key: JUkCK2CiHZ92Em3r49FEwQ8HXflDOnPXYWnrSmDG22s
+    short-id: d4b7e8c1a9f2b3e5
+  server: 173.232.182.115
+  servername: cloudflare.com
+  tls: true
+  type: vless
+  udp: true
+  uuid: 652c1a22-1b2a-42f0-8b01-16de5ca99da3
+  packet-encoding: xudp
+- alterId: 0
+  cipher: auto
+  name: 🇺🇸美国US064 1.79MB/s纯净 TG@jcnode
+  network: tcp
+  port: 11371
+  server: 176.126.194.42
+  servername: xmfhlpy.com
+  skip-cert-verify: false
+  tls: true
+  type: vmess
+  udp: true
+  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
+  packet-encoding: xudp
+- alterId: 0
+  cipher: auto
+  name: 🇺🇸美国US065 1.79MB/s纯净 TG@jcnode
+  network: tcp
+  port: 1270
+  server: 76.9.109.17
+  servername: xmfhlpy.com
+  skip-cert-verify: false
+  sub_tag: Anonymous-Multi
+  tls: true
+  type: vmess
+  udp: true
+  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
+  packet-encoding: xudp
+- alterId: 0
+  cipher: auto
+  name: 🇺🇸美国US066 1.78MB/s纯净 TG@jcnode
+  network: tcp
+  port: 1270
+  server: 176.126.194.17
+  servername: xmfhlpy.com
+  skip-cert-verify: false
+  sub_tag: Anonymous-Multi
+  tls: true
+  type: vmess
+  udp: true
+  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
+  packet-encoding: xudp
+- alterId: 0
+  cipher: auto
+  name: 🇺🇸美国US067 1.78MB/s纯净 TG@jcnode
+  port: 1270
+  server: 176.126.194.26
+  servername: xmfhlpy.com
+  skip-cert-verify: true
+  tls: true
+  type: vmess
+  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
+- name: 🇺🇸美国US068 1.78MB/s危险 TG@jcnode
+  port: 9002
+  server: 138.199.35.218
+  skip-cert-verify: true
+  sni: 138.199.35.218
+  tls: true
+  type: http
+- name: 🇺🇸美国US069 1.78MB/s危险 TG@jcnode
+  port: 9002
+  server: 138.199.35.203
+  skip-cert-verify: true
+  sni: 138.199.35.203
+  tls: true
+  type: http
+- cipher: aes-256-gcm
+  name: 🇺🇸美国US070 1.78MB/s纯净 TG@jcnode
+  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
+  port: 19999
+  server: 185.122.130.9
+  type: ss
+  udp: true
+- alterId: 0
+  cipher: auto
+  name: 🇺🇸美国US071 1.77MB/s纯净 TG@jcnode
+  port: 1270
+  server: 176.126.194.17
+  servername: xmfhlpy.com
+  skip-cert-verify: false
+  sni: xmfhlpy.com
+  tls: true
+  type: vmess
+  udp: true
+  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
+- type: vless
+  server: 173.232.182.169
+  port: 52014
+  uuid: 652c1a22-1b2a-42f0-8b01-16de5ca99da3
+  encryption: none
+  flow: xtls-rprx-vision
+  tls: true
+  servername: cloudflare.com
+  client-fingerprint: random
+  reality-opts:
+    public-key: JUkCK2CiHZ92Em3r49FEwQ8HXflDOnPXYWnrSmDG22s
+    short-id: d4b7e8c1a9f2b3e5
+  header-type: none
+  name: 🇺🇸美国US072 1.76MB/s纯净 TG@jcnode
+- client-fingerprint: chrome
+  encryption: none
+  name: 🇺🇸美国US073 1.75MB/s中性 TG@jcnode
+  network: ws
+  port: 8443
+  server: 159.54.182.204
+  servername: gz6pkib1.pages.dev
+  tls: true
+  type: vless
+  udp: true
+  uuid: 82316fb3-a4c6-4546-a257-fdc10097cea6
+  ws-opts:
+    headers:
+      Host: gz6pkib1.pages.dev
+      User-Agent: Mozilla/5.0 (X11; Datanyze; Linux x86_64) AppleWebKit/537.36 (KHTML,
+        like Gecko) Chrome/65.0.3325.181 Safari/537.36
+    path: /?ed=2048
+  packet-encoding: xudp
+- name: 🇺🇸美国US074 1.75MB/s危险 TG@jcnode
+  port: 9002
+  server: 138.199.35.216
+  skip-cert-verify: true
+  sub_tag: R002-260618
+  tls: true
+  type: http
+  udp: true
+- alterId: 0
+  cipher: auto
+  name: 🇺🇸美国US075 1.75MB/s纯净 TG@jcnode
+  network: tcp
+  port: 1270
+  server: 173.232.182.62
+  servername: xmfhlpy.com
+  skip-cert-verify: false
+  tls: true
+  type: vmess
+  udp: true
+  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
+  packet-encoding: xudp
+- alterId: 0
+  cipher: auto
+  name: 🇺🇸美国US077 1.74MB/s纯净 TG@jcnode
+  port: 11371
+  server: 176.126.194.24
+  servername: xmfhlpy.com
+  skip-cert-verify: false
+  sni: xmfhlpy.com
+  tls: true
+  type: vmess
+  udp: true
+  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
+- client-fingerprint: random
+  flow: xtls-rprx-vision
+  name: 🇺🇸美国US078 1.74MB/s纯净 TG@jcnode
+  port: 52014
+  reality-opts:
+    public-key: JUkCK2CiHZ92Em3r49FEwQ8HXflDOnPXYWnrSmDG22s
+    short-id: d4b7e8c1a9f2b3e5
+  server: 173.232.182.79
+  servername: cloudflare.com
+  skip-cert-verify: false
+  sni: cloudflare.com
+  tls: true
+  type: vless
+  udp: true
+  uuid: 652c1a22-1b2a-42f0-8b01-16de5ca99da3
+- client-fingerprint: random
+  flow: xtls-rprx-vision
+  name: 🇺🇸美国US079 1.74MB/s纯净 TG@jcnode
+  port: 52014
+  reality-opts:
+    public-key: JUkCK2CiHZ92Em3r49FEwQ8HXflDOnPXYWnrSmDG22s
+    short-id: d4b7e8c1a9f2b3e5
+  server: 173.232.182.115
+  servername: cloudflare.com
+  skip-cert-verify: false
+  sni: cloudflare.com
+  tls: true
+  type: vless
+  udp: true
+  uuid: 652c1a22-1b2a-42f0-8b01-16de5ca99da3
+- cipher: aes-256-gcm
+  name: 🇺🇸美国US080 1.74MB/s中性 TG@jcnode
+  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
+  port: 19999
+  server: 158.173.6.209
+  type: ss
+  udp: true
+- alterId: 0
+  cipher: auto
+  name: 🇺🇸美国US081 1.74MB/s纯净 TG@jcnode
+  port: 1270
+  server: 76.9.109.17
+  servername: xmfhlpy.com
+  skip-cert-verify: true
+  tls: true
+  type: vmess
+  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
+- name: 🇺🇸美国US082 1.73MB/s危险 TG@jcnode
   password: None
   port: 9002
-  server: 138.199.35.219
+  server: 138.199.35.213
   skip-cert-verify: true
+  sub_tag: P002-260618
   tls: true
   type: http
+  udp: true
+- alterId: 0
+  cipher: auto
+  country: 🇬🇧GB
+  delay: 892
+  h2-opts: {}
+  http-opts: {}
+  name: 🇺🇸美国US083 1.73MB/s纯净 TG@jcnode
+  network: tcp
+  port: 11371
+  server: 176.126.194.24
+  skip-cert-verify: true
+  tls: true
+  type: vmess
+  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
+- alterId: 0
+  cipher: auto
+  name: 🇺🇸美国US084 1.72MB/s纯净 TG@jcnode
+  network: tcp
+  port: 11371
+  server: 176.126.194.6
+  servername: xmfhlpy.com
+  skip-cert-verify: false
+  sub_tag: Anonymous-Multi
+  tls: true
+  type: vmess
+  udp: true
+  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
+  packet-encoding: xudp
+- alterId: 0
+  cipher: auto
+  name: 🇺🇸美国US086 1.72MB/s纯净 TG@jcnode
+  port: 11371
+  server: 173.232.182.123
+  skip-cert-verify: true
+  tls: true
+  type: vmess
+  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
+- client-fingerprint: random
+  flow: xtls-rprx-vision
+  name: 🇺🇸美国US087 1.72MB/s纯净 TG@jcnode
+  network: raw
+  port: 52014
+  reality-opts:
+    public-key: JUkCK2CiHZ92Em3r49FEwQ8HXflDOnPXYWnrSmDG22s
+    short-id: d4b7e8c1a9f2b3e5
+  server: 76.9.109.79
+  servername: cloudflare.com
+  tls: true
+  type: vless
+  udp: true
+  uuid: 652c1a22-1b2a-42f0-8b01-16de5ca99da3
+  packet-encoding: xudp
+- alterId: 0
+  cipher: auto
+  name: 🇺🇸美国US088 1.71MB/s纯净 TG@jcnode
+  network: tcp
+  port: 11371
+  server: 173.232.182.150
+  servername: xmfhlpy.com
+  skip-cert-verify: false
+  sub_tag: Anonymous-Multi
+  tls: true
+  type: vmess
+  udp: true
+  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
+  packet-encoding: xudp
+- name: 🇺🇸美国US090 1.7MB/s危险 TG@jcnode
+  password: 'null'
+  port: 9002
+  server: 138.199.35.212
+  skip-cert-verify: true
+  sub_tag: R002-260618
+  tls: true
+  type: http
+  udp: true
   username: 'null'
-- name: 🇺🇸美国US021 1.94MB/s危险 TG@jcnode
-  port: 8443
-  server: 192.236.244.199
+- type: vless
+  server: 173.232.182.115
+  port: 52014
+  uuid: 652c1a22-1b2a-42f0-8b01-16de5ca99da3
+  encryption: none
+  flow: xtls-rprx-vision
+  tls: true
+  servername: cloudflare.com
+  client-fingerprint: random
+  reality-opts:
+    public-key: JUkCK2CiHZ92Em3r49FEwQ8HXflDOnPXYWnrSmDG22s
+    short-id: d4b7e8c1a9f2b3e5
+  header-type: none
+  name: 🇺🇸美国US091 1.7MB/s纯净 TG@jcnode
+- alterId: 0
+  cipher: auto
+  name: 🇺🇸美国US092 1.7MB/s纯净 TG@jcnode
+  network: raw
+  packet-encoding: xudp
+  port: 11371
+  server: 173.232.182.168
+  servername: xmfhlpy.com
+  skip-cert-verify: false
+  sub_tag: A004-260618
+  tls: true
+  type: vmess
+  udp: true
+  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
+- type: ss
+  server: 158.173.6.9
+  port: 19999
+  cipher: aes-256-gcm
+  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
+  name: 🇺🇸美国US094 1.7MB/s中性 TG@jcnode
+- cipher: aes-256-gcm
+  name: 🇺🇸美国US095 1.7MB/s纯净 TG@jcnode
+  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
+  port: 19999
+  server: 76.9.109.81
+  type: ss
+  udp: true
+- name: 🇺🇸美国US096 1.69MB/s危险 TG@jcnode
+  password: None
+  port: 9002
+  server: 138.199.35.202
   skip-cert-verify: true
+  sub_tag: P002-260618
   tls: true
   type: http
-- name: 🇺🇸美国US023 1.94MB/s危险 TG@jcnode
-  password: ''
+  udp: true
+- name: 🇺🇸美国US097 1.69MB/s危险 TG@jcnode
+  password: 'null'
   port: 9002
   server: 138.199.35.200
   skip-cert-verify: true
   tls: true
   type: http
-  username: ''
-- alpn:
-  - h3
-  auth-str: dongtaiwang.com
-  down: '55'
-  name: 🇺🇸美国US024 1.93MB/s危险 TG@jcnode
-  password: dongtaiwang.com
-  port: 11008
-  server: 38.6.222.132
-  servername: bing.com
-  skip-cert-verify: true
-  sni: bing.com
-  tls: true
-  type: hysteria
-  up: '11'
-  x-toolall-mihomo: true
-- name: 🇺🇸美国US026 1.9MB/s危险 TG@jcnode
-  password: None
-  port: 9002
-  server: 138.199.35.215
-  skip-cert-verify: true
-  sub_tag: P002-260618
-  tls: true
-  type: http
-  udp: true
-- name: 🇺🇸美国US027 1.89MB/s纯净 TG@jcnode
-  password: None
-  port: 443
-  server: 172.64.68.89
-  skip-cert-verify: true
-  sub_tag: P002-260618
-  tls: true
-  type: http
-  udp: true
-  x-toolall-mihomo: true
-- name: 🇺🇸美国US028 1.89MB/s危险 TG@jcnode
-  password: ''
-  port: 9002
-  server: 138.199.35.220
-  skip-cert-verify: true
-  tls: true
-  type: http
-  udp: true
-  username: ''
-- name: 🇺🇸美国US029 1.88MB/s危险 TG@jcnode
-  password: None
-  port: 9002
-  server: 138.199.35.210
-  skip-cert-verify: true
-  sub_tag: P002-260618
-  tls: true
-  type: http
-  udp: true
-  x-toolall-mihomo: true
-- name: 🇺🇸美国US030 1.86MB/s危险 TG@jcnode
-  port: 9002
-  server: 138.199.35.219
-  skip-cert-verify: true
-  tls: true
-  type: http
-- name: 🇺🇸美国US031 1.86MB/s危险 TG@jcnode
-  port: 9002
-  server: 138.199.35.199
-  skip-cert-verify: true
-  sni: 138.199.35.199
-  tls: true
-  type: http
-- name: 🇺🇸美国US032 1.85MB/s危险 TG@jcnode
-  password: ''
-  port: 9002
-  server: 138.199.35.204
-  skip-cert-verify: true
-  tls: true
-  type: http
-  udp: true
-  username: ''
-- name: 🇺🇸美国US033 1.85MB/s危险 TG@jcnode
+  username: 'null'
+- name: 🇺🇸美国US098 1.69MB/s危险 TG@jcnode
   password: 'null'
   port: 9002
-  server: 138.199.35.211
+  server: 138.199.35.207
   skip-cert-verify: true
   sub_tag: P002-260618
   tls: true
   type: http
   udp: true
   username: 'null'
-  x-toolall-mihomo: true
-- name: 🇺🇸美国US034 1.84MB/s危险 TG@jcnode
-  password: None
+- alterId: 0
+  cipher: auto
+  name: 🇺🇸美国US099 1.69MB/s纯净 TG@jcnode
+  port: 11371
+  server: 68.67.199.222
+  servername: xmfhlpy.com
+  skip-cert-verify: true
+  tls: true
+  type: vmess
+  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
+- alterId: 0
+  cipher: auto
+  name: 🇺🇸美国US101 1.69MB/s纯净 TG@jcnode
+  port: 11371
+  server: 173.232.182.168
+  servername: xmfhlpy.com
+  skip-cert-verify: false
+  sni: xmfhlpy.com
+  tls: true
+  type: vmess
+  udp: true
+  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
+- alterId: 0
+  cipher: auto
+  name: 🇺🇸美国US102 1.68MB/s中性 TG@jcnode
+  network: tcp
+  port: 1270
+  server: 158.173.4.208
+  servername: xmfhlpy.com
+  skip-cert-verify: false
+  tls: true
+  type: vmess
+  udp: true
+  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
+  packet-encoding: xudp
+- alterId: 0
+  cipher: auto
+  country: 🇬🇧GB
+  delay: 859
+  h2-opts: {}
+  http-opts: {}
+  name: 🇺🇸美国US103 1.68MB/s纯净 TG@jcnode
+  network: tcp
+  port: 11371
+  server: 176.126.194.6
+  skip-cert-verify: true
+  tls: true
+  type: vmess
+  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
+- alterId: 0
+  cipher: auto
+  name: 🇺🇸美国US104 1.68MB/s纯净 TG@jcnode
+  network: tcp
+  port: 1270
+  server: 176.126.194.17
+  servername: xmfhlpy.com
+  skip-cert-verify: false
+  tls: true
+  type: vmess
+  udp: true
+  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
+  packet-encoding: xudp
+- alterId: 0
+  cipher: auto
+  name: 🇺🇸美国US105 1.68MB/s纯净 TG@jcnode
+  port: 1270
+  server: 176.126.194.26
+  servername: xmfhlpy.com
+  skip-cert-verify: false
+  sni: xmfhlpy.com
+  tls: true
+  type: vmess
+  udp: true
+  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
+- alterId: 0
+  cipher: auto
+  name: 🇺🇸美国US106 1.68MB/s纯净 TG@jcnode
+  network: tcp
+  port: 11371
+  server: 176.126.194.42
+  servername: xmfhlpy.com
+  skip-cert-verify: false
+  sub_tag: Anonymous-Multi
+  tls: true
+  type: vmess
+  udp: true
+  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
+  packet-encoding: xudp
+- name: 🇺🇸美国US107 1.68MB/s危险 TG@jcnode
   port: 9002
-  server: 138.199.35.210
+  server: 138.199.35.195
+  skip-cert-verify: true
+  tls: true
+  type: http
+- alterId: 0
+  cipher: auto
+  name: 🇺🇸美国US108 1.68MB/s纯净 TG@jcnode
+  network: raw
+  port: 11371
+  server: 173.232.182.33
+  servername: xmfhlpy.com
+  skip-cert-verify: false
+  tls: true
+  type: vmess
+  udp: true
+  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
+  packet-encoding: xudp
+- client-fingerprint: chrome
+  flow: xtls-rprx-vision
+  name: 🇺🇸美国US109 1.68MB/s纯净 TG@jcnode
+  network: tcp
+  port: 52014
+  reality-opts:
+    public-key: JUkCK2CiHZ92Em3r49FEwQ8HXflDOnPXYWnrSmDG22s
+    short-id: d4b7e8c1a9f2b3e5
+  server: 176.126.194.43
+  servername: cloudflare.com
+  tls: true
+  type: vless
+  udp: true
+  uuid: 652c1a22-1b2a-42f0-8b01-16de5ca99da3
+  packet-encoding: xudp
+- name: 🇺🇸美国US110 1.68MB/s危险 TG@jcnode
+  password: 'null'
+  port: 9002
+  server: 138.199.35.214
+  skip-cert-verify: true
+  tls: true
+  type: http
+  username: 'null'
+- name: 🇺🇸美国US111 1.68MB/s危险 TG@jcnode
+  password: 'null'
+  port: 9002
+  server: 138.199.35.195
+  skip-cert-verify: true
+  sub_tag: R002-260618
+  tls: true
+  type: http
+  udp: true
+  username: 'null'
+- name: 🇺🇸美国US112 1.67MB/s危险 TG@jcnode
+  password: 'null'
+  port: 9002
+  server: 138.199.35.206
   skip-cert-verify: true
   sub_tag: P002-260618
   tls: true
   type: http
   udp: true
-- name: 🇺🇸美国US035 1.84MB/s危险 TG@jcnode
-  password: None
+  username: 'null'
+- type: vmess
+  server: 176.126.194.15
+  port: 11371
+  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
+  alterId: 0
+  cipher: auto
+  tls: true
+  servername: xmfhlpy.com
+  name: 🇺🇸美国US113 1.67MB/s纯净 TG@jcnode
+- name: 🇺🇸美国US114 1.67MB/s危险 TG@jcnode
+  password: 'null'
   port: 9002
-  server: 138.199.35.205
+  server: 138.199.35.198
   skip-cert-verify: true
-  sni: 138.199.35.205
   tls: true
   type: http
   username: 'null'
-- name: 🇺🇸美国US037 1.83MB/s危险 TG@jcnode
+- client-fingerprint: random
+  flow: xtls-rprx-vision
+  name: 🇺🇸美国US115 1.67MB/s纯净 TG@jcnode
+  network: raw
+  port: 52014
+  reality-opts:
+    public-key: JUkCK2CiHZ92Em3r49FEwQ8HXflDOnPXYWnrSmDG22s
+    short-id: d4b7e8c1a9f2b3e5
+  server: 173.232.182.115
+  servername: cloudflare.com
+  tls: true
+  type: vless
+  udp: true
+  uuid: 652c1a22-1b2a-42f0-8b01-16de5ca99da3
+  packet-encoding: xudp
+- cipher: aes-256-gcm
+  name: 🇺🇸美国US116 1.67MB/s中性 TG@jcnode
+  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
+  port: 19999
+  server: 40.27.216.54
+  type: ss
+  udp: true
+- name: 🇺🇸美国US117 1.66MB/s危险 TG@jcnode
   password: None
   port: 9002
   server: 138.199.35.216
   skip-cert-verify: true
-  sni: 138.199.35.216
-  tls: true
-  type: http
-  username: 'null'
-- name: 🇺🇸美国US038 1.83MB/s危险 TG@jcnode
-  password: ''
-  port: 9002
-  server: 138.199.35.209
-  skip-cert-verify: true
-  tls: true
-  type: http
-  username: ''
-- name: 🇺🇸美国US039 1.83MB/s危险 TG@jcnode
-  password: None
-  port: 9002
-  server: 138.199.35.219
-  skip-cert-verify: true
-  sub_tag: P002-260618
+  sub_tag: R002-260618
   tls: true
   type: http
   udp: true
-- name: 🇺🇸美国US040 1.83MB/s危险 TG@jcnode
-  password: ''
+  username: 'null'
+- name: 🇺🇸美国US118 1.66MB/s危险 TG@jcnode
+  password: 'null'
   port: 9002
-  server: 138.199.35.219
+  server: 138.199.35.213
   skip-cert-verify: true
   tls: true
   type: http
-  username: ''
-- name: 🇺🇸美国US041 1.83MB/s危险 TG@jcnode
+  username: 'null'
+- alterId: 0
+  cipher: auto
+  name: 🇺🇸美国US119 1.66MB/s纯净 TG@jcnode
+  network: raw
+  packet-encoding: xudp
+  port: 11371
+  server: 173.232.182.123
+  servername: xmfhlpy.com
+  skip-cert-verify: false
+  sub_tag: A004-260618
+  tls: true
+  type: vmess
+  udp: true
+  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
+- client-fingerprint: random
+  flow: xtls-rprx-vision
+  name: 🇺🇸美国US120 1.66MB/s纯净 TG@jcnode
+  network: tcp
+  port: 52014
+  reality-opts:
+    public-key: JUkCK2CiHZ92Em3r49FEwQ8HXflDOnPXYWnrSmDG22s
+    short-id: d4b7e8c1a9f2b3e5
+  server: 173.232.182.115
+  servername: cloudflare.com
+  tls: true
+  type: vless
+  udp: true
+  uuid: 652c1a22-1b2a-42f0-8b01-16de5ca99da3
+  packet-encoding: xudp
+- alterId: 0
+  cipher: auto
+  delay: 1936
+  name: 🇺🇸美国US121 1.66MB/s纯净 TG@jcnode
+  network: raw
+  port: 1270
+  server: 173.232.182.161
+  servername: xmfhlpy.com
+  skip-cert-verify: false
+  tls: true
+  type: vmess
+  udp: true
+  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
+- type: ss
+  server: 62.169.132.9
+  port: 19999
+  cipher: aes-256-gcm
+  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
+  name: 🇺🇸美国US122 1.66MB/s中性 TG@jcnode
+- name: 🇺🇸美国US123 1.65MB/s危险 TG@jcnode
   password: 'null'
   port: 9002
   server: 138.199.35.197
@@ -261,224 +1222,177 @@ proxies:
   type: http
   udp: true
   username: 'null'
-- alpn:
-  - h3
-  auth_str: github.com/Alvin9999-newpac/fanqiang
-  down: '55'
-  name: 🇺🇸美国US042 1.82MB/s危险 TG@jcnode
-  port: 22335
-  server: 198.200.57.142
-  skip-cert-verify: true
-  sni: bing.com
-  type: hysteria
-  up: '11'
-- name: 🇺🇸美国US043 1.82MB/s危险 TG@jcnode
-  password: 'null'
-  port: 9002
-  server: 138.199.35.216
-  skip-cert-verify: true
+- alterId: 0
+  cipher: auto
+  name: 🇺🇸美国US124 1.65MB/s纯净 TG@jcnode
+  port: 11371
+  server: 176.126.194.42
+  servername: xmfhlpy.com
+  skip-cert-verify: false
+  sni: xmfhlpy.com
   tls: true
-  type: http
-  username: 'null'
-- name: 🇺🇸美国US044 1.82MB/s危险 TG@jcnode
-  password: 'null'
-  port: 9002
-  server: 138.199.35.204
-  skip-cert-verify: true
+  type: vmess
+  udp: true
+  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
+- cipher: aes-256-gcm
+  name: 🇺🇸美国US125 1.65MB/s纯净 TG@jcnode
+  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
+  port: 19999
+  server: 76.9.109.54
+  type: ss
+  udp: true
+- client-fingerprint: chrome
+  encryption: none
+  flow: xtls-rprx-vision
+  name: 🇺🇸美国US126 1.64MB/s纯净 TG@jcnode
+  network: tcp
+  port: 52014
+  reality-opts:
+    public-key: JUkCK2CiHZ92Em3r49FEwQ8HXflDOnPXYWnrSmDG22s
+    short-id: d4b7e8c1a9f2b3e5
+  server: 173.232.182.178
+  servername: cloudflare.com
   tls: true
-  type: http
-  username: 'null'
-- name: 🇺🇸美国US045 1.82MB/s危险 TG@jcnode
+  type: vless
+  udp: true
+  uuid: 652c1a22-1b2a-42f0-8b01-16de5ca99da3
+  packet-encoding: xudp
+- name: 🇺🇸美国US127 1.64MB/s危险 TG@jcnode
   port: 9002
-  server: 138.199.35.196
+  server: 138.199.35.207
   skip-cert-verify: true
-  sni: 138.199.35.196
-  tls: true
-  type: http
-- name: 🇺🇸美国US046 1.82MB/s危险 TG@jcnode
-  password: 'null'
-  port: 9002
-  server: 138.199.35.211
-  skip-cert-verify: true
-  sub_tag: P002-260618
   tls: true
   type: http
   udp: true
-  username: 'null'
-- name: 🇺🇸美国US047 1.82MB/s危险 TG@jcnode
-  password: None
-  port: 9002
-  server: 138.199.35.219
+  x-toolall-mihomo: true
+- alterId: 0
+  cipher: auto
+  name: 🇺🇸美国US128 1.64MB/s纯净 TG@jcnode
+  port: 11371
+  server: 173.232.182.168
   skip-cert-verify: true
-  sni: 138.199.35.219
   tls: true
-  type: http
-  username: 'null'
-- name: 🇺🇸美国US048 1.82MB/s危险 TG@jcnode
-  password: None
-  port: 9002
-  server: 138.199.35.203
-  skip-cert-verify: true
-  sub_tag: K001-260618
+  type: vmess
+  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
+- alterId: 0
+  cipher: auto
+  name: 🇺🇸美国US129 1.64MB/s中性 TG@jcnode
+  network: ws
+  port: 443
+  server: openai.com
+  servername: raising-brunette-pointing-orbit.trycloudflare.com
+  skip-cert-verify: false
   tls: true
-  type: http
+  type: vmess
   udp: true
-  username: ''
-- name: 🇺🇸美国US049 1.81MB/s危险 TG@jcnode
-  port: 9002
-  server: 138.199.35.196
-  skip-cert-verify: true
+  uuid: e6b39bae-ee37-4565-b8af-8bb35189013b
+  ws-opts:
+    headers:
+      Host: raising-brunette-pointing-orbit.trycloudflare.com
+    path: /e6b39bae-ee37-4565-b8af-8bb35189013b-vmess
+  packet-encoding: xudp
+- alterId: 0
+  cipher: auto
+  name: 🇺🇸美国US130 1.63MB/s中性 TG@jcnode
+  network: tcp
+  port: 1270
+  server: 158.173.4.208
+  servername: xmfhlpy.com
+  skip-cert-verify: false
+  sub_tag: Anonymous-Multi
   tls: true
-  type: http
-- name: 🇺🇸美国US050 1.81MB/s危险 TG@jcnode
-  port: 9002
-  server: 138.199.35.213
-  skip-cert-verify: true
-  tls: true
-  type: http
-- name: 🇺🇸美国US051 1.81MB/s危险 TG@jcnode
+  type: vmess
+  udp: true
+  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
+  packet-encoding: xudp
+- name: 🇺🇸美国US131 1.63MB/s危险 TG@jcnode
   password: ''
   port: 9002
-  server: 138.199.35.208
+  server: 138.199.35.209
   skip-cert-verify: true
   tls: true
   type: http
   username: ''
-- name: 🇺🇸美国US052 1.8MB/s危险 TG@jcnode
+- name: 🇺🇸美国US132 1.63MB/s危险 TG@jcnode
   password: 'null'
   port: 9002
   server: 138.199.35.198
   skip-cert-verify: true
   sni: 138.199.35.198
-  sub_tag: R002-260618
-  tls: true
-  type: http
-  udp: true
-  username: 'null'
-- name: 🇺🇸美国US053 1.8MB/s危险 TG@jcnode
-  password: 'null'
-  port: 9002
-  server: 138.199.35.220
-  skip-cert-verify: true
   tls: true
   type: http
   username: 'null'
-- name: 🇺🇸美国US054 1.8MB/s危险 TG@jcnode
-  port: 9002
-  server: 138.199.35.218
-  skip-cert-verify: true
-  sni: 138.199.35.218
-  sub_tag: R002-260618
+- alterId: 0
+  cipher: auto
+  name: 🇺🇸美国US133 1.63MB/s纯净 TG@jcnode
+  port: 11371
+  server: 76.9.109.69
+  servername: xmfhlpy.com
+  skip-cert-verify: false
+  sni: xmfhlpy.com
   tls: true
-  type: http
+  type: vmess
   udp: true
-  x-toolall-mihomo: true
-- name: 🇺🇸美国US056 1.79MB/s危险 TG@jcnode
-  port: 9002
-  server: 138.199.35.205
-  skip-cert-verify: true
-  sub_tag: R002-260618
-  tls: true
-  type: http
-  udp: true
-  x-toolall-mihomo: true
-- name: 🇺🇸美国US057 1.79MB/s危险 TG@jcnode
-  password: ''
-  port: 9002
-  server: 138.199.35.201
-  skip-cert-verify: true
-  tls: true
-  type: http
-  udp: true
-  username: ''
-  x-toolall-mihomo: true
-- name: 🇺🇸美国US058 1.78MB/s危险 TG@jcnode
+  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
+- name: 🇺🇸美国US134 1.63MB/s危险 TG@jcnode
   password: None
   port: 9002
-  server: 138.199.35.219
+  server: 138.199.35.206
   skip-cert-verify: true
   tls: true
   type: http
+  username: 'null'
+- name: 🇺🇸美国US135 1.63MB/s危险 TG@jcnode
+  password: None
+  port: 9002
+  server: 138.199.35.197
+  skip-cert-verify: true
+  tls: true
+  type: http
+  username: 'null'
+- client-fingerprint: random
+  flow: xtls-rprx-vision
+  name: 🇺🇸美国US136 1.63MB/s纯净 TG@jcnode
+  network: tcp
+  port: 52014
+  reality-opts:
+    public-key: JUkCK2CiHZ92Em3r49FEwQ8HXflDOnPXYWnrSmDG22s
+    short-id: d4b7e8c1a9f2b3e5
+  server: 173.232.182.7
+  servername: cloudflare.com
+  tls: true
+  type: vless
   udp: true
-  username: 'null'
-- name: 🇺🇸美国US060 1.78MB/s危险 TG@jcnode
-  password: 'null'
-  port: 9002
-  server: 138.199.35.217
-  skip-cert-verify: true
-  sni: 138.199.35.217
-  sub_tag: R002-260618
-  tls: true
-  type: http
-  udp: true
-  username: 'null'
-  x-toolall-mihomo: true
-- name: 🇺🇸美国US061 1.77MB/s危险 TG@jcnode
-  password: 'null'
-  port: 9002
-  server: 138.199.35.195
-  skip-cert-verify: true
-  sni: 138.199.35.195
-  tls: true
-  type: http
-  username: 'null'
-- name: 🇺🇸美国US063 1.76MB/s危险 TG@jcnode
-  password: 'null'
-  port: 9002
-  server: 138.199.35.209
-  skip-cert-verify: true
-  sub_tag: P002-260618
-  tls: true
-  type: http
-  udp: true
-  username: 'null'
-- name: 🇺🇸美国US064 1.76MB/s危险 TG@jcnode
-  port: 9002
-  server: 138.199.35.203
-  skip-cert-verify: true
-  sni: 138.199.35.203
-  tls: true
-  type: http
-- name: 🇺🇸美国US065 1.76MB/s危险 TG@jcnode
-  password: 'null'
-  port: 9002
-  server: 138.199.35.209
-  skip-cert-verify: true
-  tls: true
-  type: http
-  username: 'null'
-- name: 🇺🇸美国US066 1.75MB/s危险 TG@jcnode
+  uuid: 652c1a22-1b2a-42f0-8b01-16de5ca99da3
+  packet-encoding: xudp
+- name: 🇺🇸美国US137 1.62MB/s危险 TG@jcnode
   password: ''
   port: 9002
-  server: 138.199.35.203
+  server: 138.199.35.215
   skip-cert-verify: true
   tls: true
   type: http
-  udp: true
   username: ''
-- name: 🇺🇸美国US067 1.75MB/s危险 TG@jcnode
-  password: 'null'
-  port: 9002
-  server: 138.199.35.210
-  skip-cert-verify: true
-  sub_tag: R002-260618
-  tls: true
-  type: http
-  udp: true
-  username: 'null'
-- name: 🇺🇸美国US068 1.75MB/s危险 TG@jcnode
-  password: 'null'
-  port: 9002
-  server: 138.199.35.198
+- alterId: 0
+  cipher: auto
+  country: 🇺🇸US
+  delay: 1920
+  h2-opts: {}
+  http-opts: {}
+  name: 🇺🇸美国US138 1.62MB/s纯净 TG@jcnode
+  network: tcp
+  port: 11371
+  server: 173.232.182.150
   skip-cert-verify: true
   tls: true
-  type: http
-  username: 'null'
-- name: 🇺🇸美国US069 1.75MB/s危险 TG@jcnode
+  type: vmess
+  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
+- name: 🇺🇸美国US139 1.62MB/s危险 TG@jcnode
   password: ''
   port: 9002
-  server: 138.199.35.218
+  server: 138.199.35.207
   skip-cert-verify: true
+  sub_tag: R002-260618
   tls: true
   type: http
   udp: true
@@ -486,7 +1400,7 @@ proxies:
   x-toolall-mihomo: true
 - alterId: 0
   cipher: auto
-  name: 🇺🇸美国US070 1.75MB/s纯净 TG@jcnode
+  name: 🇺🇸美国US140 1.62MB/s纯净 TG@jcnode
   network: tcp
   port: 11371
   server: 173.232.182.168
@@ -498,31 +1412,387 @@ proxies:
   udp: true
   uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
   packet-encoding: xudp
-- name: 🇺🇸美国US071 1.75MB/s危险 TG@jcnode
+- type: ss
+  server: 158.173.6.209
+  port: 19999
+  cipher: aes-256-gcm
+  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
+  name: 🇺🇸美国US141 1.62MB/s中性 TG@jcnode
+- name: 🇺🇸美国US142 1.62MB/s危险 TG@jcnode
+  password: None
+  port: 9002
+  server: 138.199.35.219
+  skip-cert-verify: true
+  sub_tag: R002-260618
+  tls: true
+  type: http
+  udp: true
+  username: 'null'
+  x-toolall-mihomo: true
+- name: 🇺🇸美国US143 1.61MB/s危险 TG@jcnode
+  port: 9002
+  server: 138.199.35.204
+  skip-cert-verify: true
+  sub_tag: R002-260618
+  tls: true
+  type: http
+  udp: true
+- name: 🇺🇸美国US144 1.61MB/s危险 TG@jcnode
+  password: None
+  port: 9002
+  server: 138.199.35.209
+  skip-cert-verify: true
+  sni: 138.199.35.209
+  tls: true
+  type: http
+  username: 'null'
+- client-fingerprint: firefox
+  flow: xtls-rprx-vision
+  name: 🇺🇸美国US145 1.61MB/s纯净 TG@jcnode
+  network: tcp
+  port: 52014
+  reality-opts:
+    public-key: JUkCK2CiHZ92Em3r49FEwQ8HXflDOnPXYWnrSmDG22s
+    short-id: d4b7e8c1a9f2b3e5
+  server: 176.126.194.34
+  servername: cloudflare.com
+  tls: true
+  type: vless
+  udp: true
+  uuid: 652c1a22-1b2a-42f0-8b01-16de5ca99da3
+  packet-encoding: xudp
+- client-fingerprint: random
+  flow: xtls-rprx-vision
+  name: 🇺🇸美国US146 1.61MB/s纯净 TG@jcnode
+  network: tcp
+  port: 52014
+  reality-opts:
+    public-key: JUkCK2CiHZ92Em3r49FEwQ8HXflDOnPXYWnrSmDG22s
+    short-id: d4b7e8c1a9f2b3e5
+  server: 76.9.109.25
+  servername: cloudflare.com
+  tls: true
+  type: vless
+  udp: true
+  uuid: 652c1a22-1b2a-42f0-8b01-16de5ca99da3
+  packet-encoding: xudp
+- name: 🇺🇸美国US147 1.61MB/s危险 TG@jcnode
   port: 9002
   server: 138.199.35.208
   skip-cert-verify: true
   sni: 138.199.35.208
   tls: true
   type: http
-- name: 🇺🇸美国US072 1.75MB/s危险 TG@jcnode
-  port: 9002
-  server: 138.199.35.209
+- alterId: 0
+  cipher: auto
+  name: 🇺🇸美国US148 1.61MB/s纯净 TG@jcnode
+  port: 1270
+  server: 173.232.182.143
+  servername: xmfhlpy.com
   skip-cert-verify: true
-  sub_tag: R002-260618
   tls: true
-  type: http
-  udp: true
-- name: 🇺🇸美国US073 1.75MB/s危险 TG@jcnode
+  type: vmess
+  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
+- alterId: 0
+  cipher: auto
+  name: 🇺🇸美国US149 1.61MB/s纯净 TG@jcnode
+  port: 11371
+  server: 173.232.182.87
+  servername: xmfhlpy.com
+  skip-cert-verify: true
+  tls: true
+  type: vmess
+  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
+- cipher: aes-256-gcm
+  country: 🇩🇰 DK
+  delay: 582
+  name: 🇺🇸美国US150 1.61MB/s中性 TG@jcnode
+  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
+  port: 19999
+  server: 158.173.6.9
+  type: ss
+- name: 🇺🇸美国US152 1.6MB/s危险 TG@jcnode
   password: None
   port: 9002
-  server: 138.199.35.206
+  server: 138.199.35.216
   skip-cert-verify: true
   sub_tag: P002-260618
   tls: true
   type: http
   udp: true
-- name: 🇺🇸美国US074 1.74MB/s危险 TG@jcnode
+- name: 🇺🇸美国US153 1.6MB/s危险 TG@jcnode
+  password: 'null'
+  port: 9002
+  server: 138.199.35.211
+  skip-cert-verify: true
+  sub_tag: P002-260618
+  tls: true
+  type: http
+  udp: true
+  username: 'null'
+- alterId: 0
+  cipher: auto
+  country: 🇺🇸US
+  delay: 704
+  h2-opts: {}
+  http-opts: {}
+  name: 🇺🇸美国US154 1.6MB/s纯净 TG@jcnode
+  network: tcp
+  port: 11371
+  server: 173.232.182.132
+  skip-cert-verify: true
+  tls: true
+  type: vmess
+  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
+- name: 🇺🇸美国US155 1.59MB/s危险 TG@jcnode
+  password: ''
+  port: 9002
+  server: 138.199.35.208
+  skip-cert-verify: true
+  tls: true
+  type: http
+  username: ''
+- name: 🇺🇸美国US156 1.59MB/s危险 TG@jcnode
+  password: None
+  port: 9002
+  server: 138.199.35.205
+  skip-cert-verify: true
+  sub_tag: P002-260618
+  tls: true
+  type: http
+  udp: true
+- client-fingerprint: random
+  flow: xtls-rprx-vision
+  name: 🇺🇸美国US157 1.59MB/s纯净 TG@jcnode
+  port: 52014
+  reality-opts:
+    public-key: JUkCK2CiHZ92Em3r49FEwQ8HXflDOnPXYWnrSmDG22s
+    short-id: d4b7e8c1a9f2b3e5
+  server: 76.9.109.79
+  servername: cloudflare.com
+  skip-cert-verify: false
+  sni: cloudflare.com
+  tls: true
+  type: vless
+  udp: true
+  uuid: 652c1a22-1b2a-42f0-8b01-16de5ca99da3
+- name: 🇺🇸美国US158 1.59MB/s危险 TG@jcnode
+  password: ''
+  port: 9002
+  server: 138.199.35.204
+  skip-cert-verify: true
+  tls: true
+  type: http
+  udp: true
+  username: ''
+- client-fingerprint: random
+  flow: xtls-rprx-vision
+  name: 🇺🇸美国US159 1.59MB/s纯净 TG@jcnode
+  network: raw
+  port: 52014
+  reality-opts:
+    public-key: JUkCK2CiHZ92Em3r49FEwQ8HXflDOnPXYWnrSmDG22s
+    short-id: d4b7e8c1a9f2b3e5
+  server: 173.232.182.43
+  servername: cloudflare.com
+  tls: true
+  type: vless
+  udp: true
+  uuid: 652c1a22-1b2a-42f0-8b01-16de5ca99da3
+  packet-encoding: xudp
+- name: 🇺🇸美国US160 1.58MB/s危险 TG@jcnode
+  password: 'null'
+  port: 9002
+  server: 138.199.35.217
+  skip-cert-verify: true
+  sni: 138.199.35.217
+  sub_tag: R002-260618
+  tls: true
+  type: http
+  udp: true
+  username: 'null'
+  x-toolall-mihomo: true
+- name: 🇺🇸美国US161 1.58MB/s危险 TG@jcnode
+  port: 9002
+  server: 138.199.35.213
+  skip-cert-verify: true
+  sub_tag: R002-260618
+  tls: true
+  type: http
+  udp: true
+- name: 🇺🇸美国US162 1.58MB/s危险 TG@jcnode
+  password: 'null'
+  port: 9002
+  server: 138.199.35.216
+  skip-cert-verify: true
+  tls: true
+  type: http
+  username: 'null'
+- client-fingerprint: chrome
+  flow: xtls-rprx-vision
+  name: 🇺🇸美国US163 1.58MB/s纯净 TG@jcnode
+  port: 52014
+  reality-opts:
+    public-key: JUkCK2CiHZ92Em3r49FEwQ8HXflDOnPXYWnrSmDG22s
+    short-id: d4b7e8c1a9f2b3e5
+  server: 176.126.194.25
+  servername: cloudflare.com
+  skip-cert-verify: false
+  sni: cloudflare.com
+  tls: true
+  type: vless
+  udp: true
+  uuid: 652c1a22-1b2a-42f0-8b01-16de5ca99da3
+- alterId: 0
+  cipher: auto
+  country: 🇺🇸US
+  delay: 1715
+  h2-opts: {}
+  http-opts: {}
+  name: 🇺🇸美国US164 1.58MB/s纯净 TG@jcnode
+  network: tcp
+  port: 11371
+  server: 173.232.182.96
+  skip-cert-verify: true
+  tls: true
+  type: vmess
+  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
+- name: 🇺🇸美国US165 1.58MB/s危险 TG@jcnode
+  password: None
+  port: 9002
+  server: 138.199.35.210
+  skip-cert-verify: true
+  sub_tag: P002-260618
+  tls: true
+  type: http
+  udp: true
+- name: 🇺🇸美国US166 1.58MB/s危险 TG@jcnode
+  password: 'null'
+  port: 9002
+  server: 138.199.35.218
+  skip-cert-verify: true
+  sub_tag: P002-260618
+  tls: true
+  type: http
+  udp: true
+  username: 'null'
+- alterId: 0
+  cipher: auto
+  name: 🇺🇸美国US167 1.58MB/s纯净 TG@jcnode
+  network: tcp
+  port: 11371
+  server: 173.232.182.78
+  servername: xmfhlpy.com
+  skip-cert-verify: false
+  tls: true
+  type: vmess
+  udp: true
+  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
+  packet-encoding: xudp
+- name: 🇺🇸美国US168 1.58MB/s危险 TG@jcnode
+  password: None
+  port: 9002
+  server: 138.199.35.198
+  skip-cert-verify: true
+  tls: true
+  type: http
+  username: 'null'
+- alterId: 0
+  cipher: auto
+  name: 🇺🇸美国US170 1.58MB/s纯净 TG@jcnode
+  port: 1270
+  server: 173.232.182.161
+  servername: xmfhlpy.com
+  skip-cert-verify: false
+  sni: xmfhlpy.com
+  tls: true
+  type: vmess
+  udp: true
+  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
+- alterId: 0
+  cipher: auto
+  name: 🇺🇸美国US171 1.58MB/s纯净 TG@jcnode
+  network: tcp
+  port: 1270
+  server: 173.232.182.161
+  servername: xmfhlpy.com
+  skip-cert-verify: false
+  sub_tag: Anonymous-Multi
+  tls: true
+  type: vmess
+  udp: true
+  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
+  packet-encoding: xudp
+- alterId: 0
+  cipher: auto
+  name: 🇺🇸美国US172 1.57MB/s纯净 TG@jcnode
+  port: 11371
+  server: 173.232.182.123
+  servername: xmfhlpy.com
+  skip-cert-verify: false
+  sni: xmfhlpy.com
+  tls: true
+  type: vmess
+  udp: true
+  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
+- name: 🇺🇸美国US173 1.56MB/s危险 TG@jcnode
+  port: 9002
+  server: 138.199.35.215
+  skip-cert-verify: true
+  sni: 138.199.35.215
+  sub_tag: R002-260618
+  tls: true
+  type: http
+  udp: true
+- name: 🇺🇸美国US174 1.56MB/s危险 TG@jcnode
+  password: None
+  port: 9002
+  server: 138.199.35.203
+  skip-cert-verify: true
+  sub_tag: K001-260618
+  tls: true
+  type: http
+  udp: true
+  username: ''
+- name: 🇺🇸美国US175 1.56MB/s危险 TG@jcnode
+  password: 'null'
+  port: 9002
+  server: 138.199.35.210
+  skip-cert-verify: true
+  tls: true
+  type: http
+  username: 'null'
+- alterId: 0
+  cipher: auto
+  name: 🇺🇸美国US176 1.56MB/s纯净 TG@jcnode
+  port: 11371
+  server: 176.126.194.6
+  servername: xmfhlpy.com
+  skip-cert-verify: false
+  sni: xmfhlpy.com
+  tls: true
+  type: vmess
+  udp: true
+  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
+- name: 🇺🇸美国US178 1.55MB/s纯净 TG@jcnode
+  password: ''
+  port: 443
+  server: 172.64.68.89
+  skip-cert-verify: true
+  tls: true
+  type: http
+  udp: true
+  username: ''
+- name: 🇺🇸美国US179 1.55MB/s危险 TG@jcnode
+  password: None
+  port: 9002
+  server: 138.199.35.198
+  skip-cert-verify: true
+  sub_tag: P002-260618
+  tls: true
+  type: http
+  udp: true
+- name: 🇺🇸美国US180 1.55MB/s危险 TG@jcnode
   port: 9002
   server: 138.199.35.218
   skip-cert-verify: true
@@ -531,100 +1801,93 @@ proxies:
   tls: true
   type: http
   udp: true
-- name: 🇺🇸美国US075 1.74MB/s危险 TG@jcnode
-  password: None
-  port: 9002
-  server: 138.199.35.216
-  skip-cert-verify: true
-  sub_tag: P002-260618
-  tls: true
-  type: http
-  udp: true
-- name: 🇺🇸美国US076 1.74MB/s危险 TG@jcnode
-  password: ''
-  port: 9002
-  server: 138.199.35.207
-  skip-cert-verify: true
-  sub_tag: R002-260618
-  tls: true
-  type: http
-  udp: true
-  username: ''
   x-toolall-mihomo: true
-- name: 🇺🇸美国US077 1.74MB/s危险 TG@jcnode
-  password: ''
+- client-fingerprint: random
+  encryption: none
+  flow: xtls-rprx-vision
+  name: 🇺🇸美国US181 1.55MB/s纯净 TG@jcnode
+  network: tcp
+  port: 52014
+  reality-opts:
+    public-key: JUkCK2CiHZ92Em3r49FEwQ8HXflDOnPXYWnrSmDG22s
+    short-id: d4b7e8c1a9f2b3e5
+  server: 173.232.182.79
+  servername: cloudflare.com
+  tls: true
+  type: vless
+  udp: true
+  uuid: 652c1a22-1b2a-42f0-8b01-16de5ca99da3
+  packet-encoding: xudp
+- client-fingerprint: chrome
+  flow: xtls-rprx-vision
+  name: 🇺🇸美国US182 1.55MB/s纯净 TG@jcnode
+  network: tcp
+  port: 52014
+  reality-opts:
+    public-key: JUkCK2CiHZ92Em3r49FEwQ8HXflDOnPXYWnrSmDG22s
+    short-id: d4b7e8c1a9f2b3e5
+  server: 173.232.182.160
+  servername: cloudflare.com
+  tls: true
+  type: vless
+  udp: true
+  uuid: 652c1a22-1b2a-42f0-8b01-16de5ca99da3
+  packet-encoding: xudp
+- name: 🇺🇸美国US183 1.55MB/s危险 TG@jcnode
   port: 9002
   server: 138.199.35.215
   skip-cert-verify: true
+  sni: 138.199.35.215
   tls: true
   type: http
-  username: ''
-- name: 🇺🇸美国US078 1.74MB/s危险 TG@jcnode
-  password: 'null'
-  port: 9002
-  server: 138.199.35.218
-  skip-cert-verify: true
-  sub_tag: P002-260618
-  tls: true
-  type: http
-  udp: true
-  username: 'null'
-- name: 🇺🇸美国US079 1.73MB/s危险 TG@jcnode
-  password: 'null'
-  port: 9002
-  server: 138.199.35.219
-  skip-cert-verify: true
-  sni: 138.199.35.219
-  sub_tag: R002-260618
-  tls: true
-  type: http
-  udp: true
-  username: 'null'
-- name: 🇺🇸美国US080 1.73MB/s危险 TG@jcnode
-  port: 9002
-  server: 138.199.35.206
-  skip-cert-verify: true
-  sub_tag: R002-260618
-  tls: true
-  type: http
-  udp: true
-- name: 🇺🇸美国US081 1.72MB/s危险 TG@jcnode
+- name: 🇺🇸美国US184 1.55MB/s危险 TG@jcnode
   password: None
   port: 9002
-  server: 138.199.35.218
+  server: 138.199.35.211
   skip-cert-verify: true
-  sub_tag: P002-260618
-  tls: true
-  type: http
-  udp: true
-  x-toolall-mihomo: true
-- name: 🇺🇸美国US082 1.72MB/s危险 TG@jcnode
-  port: 9002
-  server: 138.199.35.195
-  skip-cert-verify: true
-  sub_tag: R002-260618
-  tls: true
-  type: http
-  udp: true
-- name: 🇺🇸美国US083 1.72MB/s危险 TG@jcnode
-  password: 'null'
-  port: 9002
-  server: 138.199.35.219
-  skip-cert-verify: true
-  sni: 138.199.35.219
   sub_tag: R002-260618
   tls: true
   type: http
   udp: true
   username: 'null'
-  x-toolall-mihomo: true
-- name: 🇺🇸美国US084 1.72MB/s危险 TG@jcnode
+- cipher: aes-256-gcm
+  name: 🇺🇸美国US186 1.55MB/s中性 TG@jcnode
+  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
+  port: 19999
+  server: 40.27.216.81
+  type: ss
+  udp: true
+- name: 🇺🇸美国US187 1.54MB/s危险 TG@jcnode
   port: 9002
   server: 138.199.35.217
   skip-cert-verify: true
+  sub_tag: R002-260618
   tls: true
   type: http
-- name: 🇺🇸美国US085 1.72MB/s危险 TG@jcnode
+  udp: true
+- name: 🇺🇸美国US188 1.54MB/s危险 TG@jcnode
+  port: 9002
+  server: 138.199.35.220
+  skip-cert-verify: true
+  sni: 138.199.35.220
+  tls: true
+  type: http
+- client-fingerprint: chrome
+  flow: xtls-rprx-vision
+  name: 🇺🇸美国US189 1.54MB/s纯净 TG@jcnode
+  network: tcp
+  port: 52014
+  reality-opts:
+    public-key: JUkCK2CiHZ92Em3r49FEwQ8HXflDOnPXYWnrSmDG22s
+    short-id: d4b7e8c1a9f2b3e5
+  server: 173.232.182.34
+  servername: cloudflare.com
+  tls: true
+  type: vless
+  udp: true
+  uuid: 652c1a22-1b2a-42f0-8b01-16de5ca99da3
+  packet-encoding: xudp
+- name: 🇺🇸美国US190 1.53MB/s危险 TG@jcnode
   password: 'null'
   port: 9002
   server: 138.199.35.212
@@ -633,100 +1896,7 @@ proxies:
   type: http
   udp: true
   username: 'null'
-- name: 🇺🇸美国US086 1.72MB/s纯净 TG@jcnode
-  port: 443
-  server: 172.64.69.89
-  skip-cert-verify: true
-  tls: true
-  type: http
-  udp: true
-- name: 🇺🇸美国US087 1.72MB/s危险 TG@jcnode
-  password: None
-  port: 9002
-  server: 138.199.35.198
-  skip-cert-verify: true
-  tls: true
-  type: http
-  username: 'null'
-- name: 🇺🇸美国US088 1.72MB/s危险 TG@jcnode
-  password: 'null'
-  port: 9002
-  server: 138.199.35.213
-  skip-cert-verify: true
-  tls: true
-  type: http
-  username: 'null'
-- name: 🇺🇸美国US089 1.71MB/s危险 TG@jcnode
-  password: 'null'
-  port: 9002
-  server: 138.199.35.219
-  skip-cert-verify: true
-  sub_tag: P002-260618
-  tls: true
-  type: http
-  udp: true
-  username: 'null'
-- name: 🇺🇸美国US090 1.71MB/s危险 TG@jcnode
-  password: None
-  port: 9002
-  server: 138.199.35.213
-  skip-cert-verify: true
-  sub_tag: P002-260618
-  tls: true
-  type: http
-  udp: true
-- name: 🇺🇸美国US091 1.71MB/s危险 TG@jcnode
-  password: ''
-  port: 9002
-  server: 138.199.35.195
-  skip-cert-verify: true
-  tls: true
-  type: http
-  username: ''
-- name: 🇺🇸美国US092 1.7MB/s纯净 TG@jcnode
-  port: 443
-  server: 172.64.68.89
-  skip-cert-verify: true
-  tls: true
-  type: http
-- name: 🇺🇸美国US093 1.7MB/s危险 TG@jcnode
-  password: ''
-  port: 9002
-  server: 138.199.35.218
-  skip-cert-verify: true
-  tls: true
-  type: http
-  udp: true
-  username: ''
-- name: 🇺🇸美国US094 1.7MB/s危险 TG@jcnode
-  password: ''
-  port: 9002
-  server: 138.199.35.219
-  skip-cert-verify: true
-  tls: true
-  type: http
-  udp: true
-  username: ''
-- name: 🇺🇸美国US095 1.7MB/s危险 TG@jcnode
-  password: None
-  port: 9002
-  server: 138.199.35.198
-  skip-cert-verify: true
-  sub_tag: P002-260618
-  tls: true
-  type: http
-  udp: true
-- name: 🇺🇸美国US096 1.7MB/s危险 TG@jcnode
-  password: 'null'
-  port: 9002
-  server: 138.199.35.214
-  skip-cert-verify: true
-  sub_tag: R002-260618
-  tls: true
-  type: http
-  udp: true
-  username: 'null'
-- name: 🇺🇸美国US097 1.7MB/s危险 TG@jcnode
+- name: 🇺🇸美国US191 1.53MB/s危险 TG@jcnode
   password: ''
   port: 9002
   server: 138.199.35.206
@@ -734,104 +1904,7 @@ proxies:
   tls: true
   type: http
   username: ''
-- name: 🇺🇸美国US098 1.7MB/s危险 TG@jcnode
-  password: None
-  port: 9002
-  server: 138.199.35.206
-  skip-cert-verify: true
-  tls: true
-  type: http
-  username: 'null'
-- name: 🇺🇸美国US099 1.7MB/s危险 TG@jcnode
-  password: None
-  port: 9002
-  server: 138.199.35.204
-  skip-cert-verify: true
-  sub_tag: P002-260618
-  tls: true
-  type: http
-  udp: true
-- name: 🇺🇸美国US100 1.7MB/s危险 TG@jcnode
-  password: ''
-  port: 9002
-  server: 138.199.35.210
-  skip-cert-verify: true
-  sub_tag: P002-260618
-  tls: true
-  type: http
-  udp: true
-  username: ''
-- name: 🇺🇸美国US101 1.7MB/s危险 TG@jcnode
-  password: ''
-  port: 9002
-  server: 138.199.35.211
-  skip-cert-verify: true
-  tls: true
-  type: http
-  username: ''
-- name: 🇺🇸美国US102 1.7MB/s危险 TG@jcnode
-  port: 9002
-  server: 138.199.35.201
-  skip-cert-verify: true
-  sub_tag: R002-260618
-  tls: true
-  type: http
-  udp: true
-  x-toolall-mihomo: true
-- name: 🇺🇸美国US103 1.69MB/s危险 TG@jcnode
-  password: 'null'
-  port: 9002
-  server: 138.199.35.218
-  skip-cert-verify: true
-  tls: true
-  type: http
-  username: 'null'
-- name: 🇺🇸美国US104 1.69MB/s危险 TG@jcnode
-  password: None
-  port: 9002
-  server: 138.199.35.216
-  skip-cert-verify: true
-  tls: true
-  type: http
-  username: 'null'
-- name: 🇺🇸美国US105 1.69MB/s危险 TG@jcnode
-  password: None
-  port: 9002
-  server: 138.199.35.201
-  skip-cert-verify: true
-  sub_tag: R002-260618
-  tls: true
-  type: http
-  udp: true
-- name: 🇺🇸美国US106 1.69MB/s危险 TG@jcnode
-  password: 'null'
-  port: 9002
-  server: 138.199.35.202
-  skip-cert-verify: true
-  sni: 138.199.35.202
-  tls: true
-  type: http
-  username: 'null'
-- name: 🇺🇸美国US107 1.68MB/s危险 TG@jcnode
-  password: 'null'
-  port: 9002
-  server: 138.199.35.216
-  skip-cert-verify: true
-  sub_tag: R002-260618
-  tls: true
-  type: http
-  udp: true
-  username: 'null'
-  x-toolall-mihomo: true
-- name: 🇺🇸美国US108 1.68MB/s危险 TG@jcnode
-  port: 9002
-  server: 138.199.35.204
-  skip-cert-verify: true
-  sub_tag: R002-260618
-  tls: true
-  type: http
-  udp: true
-- name: 🇺🇸美国US109 1.68MB/s危险 TG@jcnode
+- name: 🇺🇸美国US192 1.53MB/s危险 TG@jcnode
   password: ''
   port: 9002
   server: 138.199.35.205
@@ -839,116 +1912,134 @@ proxies:
   tls: true
   type: http
   username: ''
-- name: 🇺🇸美国US111 1.68MB/s危险 TG@jcnode
-  password: 'null'
-  port: 9002
-  server: 138.199.35.218
+- client-fingerprint: chrome
+  flow: xtls-rprx-vision
+  name: 🇺🇸美国US193 1.53MB/s纯净 TG@jcnode
+  network: tcp
+  port: 52014
+  reality-opts:
+    public-key: JUkCK2CiHZ92Em3r49FEwQ8HXflDOnPXYWnrSmDG22s
+    short-id: d4b7e8c1a9f2b3e5
+  server: 173.232.182.88
+  servername: cloudflare.com
+  tls: true
+  type: vless
+  udp: true
+  uuid: 652c1a22-1b2a-42f0-8b01-16de5ca99da3
+  packet-encoding: xudp
+- alpn:
+  - h3
+  auth-str: github.com/Alvin9999-newpac/fanqiang
+  down: '55'
+  name: 🇺🇸美国US194 1.53MB/s危险 TG@jcnode
+  port: 22335
+  server: 198.200.57.142
   skip-cert-verify: true
-  sub_tag: P002-260618
+  type: hysteria
+  up: '11'
+  x-toolall-mihomo: true
+- name: 🇺🇸美国US195 1.52MB/s危险 TG@jcnode
+  port: 9002
+  server: 138.199.35.197
+  skip-cert-verify: true
+  tls: true
+  type: http
+- client-fingerprint: firefox
+  flow: xtls-rprx-vision
+  name: 🇺🇸美国US196 1.52MB/s纯净 TG@jcnode
+  network: tcp
+  port: 52014
+  reality-opts:
+    public-key: JUkCK2CiHZ92Em3r49FEwQ8HXflDOnPXYWnrSmDG22s
+    short-id: d4b7e8c1a9f2b3e5
+  server: 176.126.194.16
+  servername: cloudflare.com
+  tls: true
+  type: vless
+  udp: true
+  uuid: 652c1a22-1b2a-42f0-8b01-16de5ca99da3
+  packet-encoding: xudp
+- name: 🇺🇸美国US197 1.52MB/s危险 TG@jcnode
+  port: 9002
+  server: 138.199.35.200
+  skip-cert-verify: true
+  sub_tag: R002-260618
   tls: true
   type: http
   udp: true
-  username: 'null'
+- alterId: 0
+  cipher: auto
+  name: 🇺🇸美国US198 1.52MB/s有风险 TG@jcnode
+  port: 1270
+  server: 158.173.4.8
+  servername: xmfhlpy.com
+  skip-cert-verify: false
+  sni: xmfhlpy.com
+  tls: true
+  type: vmess
+  udp: true
+  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
+- alterId: 0
+  cipher: auto
+  name: 🇺🇸美国US200 1.52MB/s纯净 TG@jcnode
+  network: raw
+  port: 11371
+  server: 173.232.182.123
+  servername: xmfhlpy.com
+  skip-cert-verify: false
+  tls: true
+  type: vmess
+  udp: true
+  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
+  packet-encoding: xudp
+- alterId: 0
+  cipher: auto
+  name: 🇺🇸美国US201 1.52MB/s纯净 TG@jcnode
+  network: raw
+  port: 11371
+  server: 173.232.182.168
+  servername: xmfhlpy.com
+  skip-cert-verify: false
+  tls: true
+  type: vmess
+  udp: true
+  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
+  packet-encoding: xudp
+- alpn:
+  - h3
+  auth-str: dongtaiwang.com
+  down: '55'
+  name: 🇺🇸美国US203 1.51MB/s危险 TG@jcnode
+  port: 11008
+  server: 38.6.222.132
+  skip-cert-verify: true
+  type: hysteria
+  up: '11'
   x-toolall-mihomo: true
 - alterId: 0
   cipher: auto
-  name: 🇺🇸美国US112 1.68MB/s纯净 TG@jcnode
+  country: 🇺🇸US
+  delay: 718
+  h2-opts: {}
+  http-opts: {}
+  name: 🇺🇸美国US204 1.51MB/s纯净 TG@jcnode
+  network: tcp
   port: 11371
-  server: 207.210.125.24
-  servername: xmfhlpy.com
+  server: 173.232.182.87
   skip-cert-verify: true
   tls: true
   type: vmess
   uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
-- name: 🇺🇸美国US113 1.67MB/s危险 TG@jcnode
-  password: ''
-  port: 9002
-  server: 138.199.35.196
-  skip-cert-verify: true
+- type: vmess
+  server: 158.173.4.8
+  port: 1270
+  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
+  alterId: 0
+  cipher: auto
   tls: true
-  type: http
-  udp: true
-  username: ''
-- name: 🇺🇸美国US114 1.67MB/s危险 TG@jcnode
-  port: 9002
-  server: 138.199.35.207
-  skip-cert-verify: true
-  tls: true
-  type: http
-  udp: true
-  x-toolall-mihomo: true
-- name: 🇺🇸美国US115 1.67MB/s危险 TG@jcnode
-  password: ''
-  port: 9002
-  server: 138.199.35.198
-  skip-cert-verify: true
-  tls: true
-  type: http
-  username: ''
-- name: 🇺🇸美国US116 1.67MB/s危险 TG@jcnode
-  password: 'null'
-  port: 9002
-  server: 138.199.35.207
-  skip-cert-verify: true
-  tls: true
-  type: http
-  username: 'null'
-- name: 🇺🇸美国US117 1.66MB/s纯净 TG@jcnode
-  password: ''
-  port: 443
-  server: 172.64.69.89
-  skip-cert-verify: true
-  tls: true
-  type: http
-  username: ''
-- name: 🇺🇸美国US118 1.66MB/s危险 TG@jcnode
-  port: 9002
-  server: 138.199.35.195
-  skip-cert-verify: true
-  sni: 138.199.35.195
-  tls: true
-  type: http
-- name: 🇺🇸美国US119 1.66MB/s危险 TG@jcnode
-  password: 'null'
-  port: 9002
-  server: 138.199.35.207
-  skip-cert-verify: true
-  sub_tag: P002-260618
-  tls: true
-  type: http
-  udp: true
-  username: 'null'
-- name: 🇺🇸美国US120 1.65MB/s危险 TG@jcnode
-  password: 'null'
-  port: 9002
-  server: 138.199.35.206
-  skip-cert-verify: true
-  tls: true
-  type: http
-  username: 'null'
-- name: 🇺🇸美国US121 1.65MB/s危险 TG@jcnode
-  port: 9002
-  server: 138.199.35.213
-  skip-cert-verify: true
-  sub_tag: R002-260618
-  tls: true
-  type: http
-  udp: true
-- name: 🇺🇸美国US122 1.65MB/s危险 TG@jcnode
-  port: 9002
-  server: 138.199.35.216
-  skip-cert-verify: true
-  sub_tag: R002-260618
-  tls: true
-  type: http
-  udp: true
-- name: 🇺🇸美国US123 1.65MB/s危险 TG@jcnode
-  port: 9002
-  server: 138.199.35.205
-  skip-cert-verify: true
-  tls: true
-  type: http
-- name: 🇺🇸美国US124 1.64MB/s危险 TG@jcnode
+  servername: xmfhlpy.com
+  name: 🇺🇸美国US205 1.5MB/s有风险 TG@jcnode
+- name: 🇺🇸美国US206 1.5MB/s危险 TG@jcnode
   password: ''
   port: 9002
   server: 138.199.35.197
@@ -958,7 +2049,233 @@ proxies:
   udp: true
   username: ''
   x-toolall-mihomo: true
-- name: 🇺🇸美国US126 1.64MB/s危险 TG@jcnode
+- alterId: 0
+  cipher: auto
+  name: 🇺🇸美国US207 1.5MB/s纯净 TG@jcnode
+  port: 11371
+  server: 173.232.182.33
+  servername: xmfhlpy.com
+  skip-cert-verify: true
+  tls: true
+  type: vmess
+  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
+- name: 🇺🇸美国US208 1.5MB/s危险 TG@jcnode
+  password: 'null'
+  port: 9002
+  server: 138.199.35.207
+  skip-cert-verify: true
+  sub_tag: R002-260618
+  tls: true
+  type: http
+  udp: true
+  username: 'null'
+  x-toolall-mihomo: true
+- alterId: 0
+  cipher: auto
+  name: 🇺🇸美国US209 1.5MB/s纯净 TG@jcnode
+  network: tcp
+  port: 11371
+  server: 173.232.182.33
+  servername: xmfhlpy.com
+  skip-cert-verify: false
+  tls: true
+  type: vmess
+  udp: true
+  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
+  packet-encoding: xudp
+- client-fingerprint: random
+  flow: xtls-rprx-vision
+  name: 🇺🇸美国US210 1.5MB/s纯净 TG@jcnode
+  network: raw
+  port: 52014
+  reality-opts:
+    public-key: JUkCK2CiHZ92Em3r49FEwQ8HXflDOnPXYWnrSmDG22s
+    short-id: d4b7e8c1a9f2b3e5
+  server: 173.232.182.34
+  servername: cloudflare.com
+  tls: true
+  type: vless
+  udp: true
+  uuid: 652c1a22-1b2a-42f0-8b01-16de5ca99da3
+  packet-encoding: xudp
+- name: 🇺🇸美国US211 1.49MB/s危险 TG@jcnode
+  port: 9002
+  server: 138.199.35.196
+  skip-cert-verify: true
+  sni: 138.199.35.196
+  tls: true
+  type: http
+- name: 🇺🇸美国US212 1.49MB/s危险 TG@jcnode
+  password: 'null'
+  port: 9002
+  server: 138.199.35.209
+  skip-cert-verify: true
+  sub_tag: P002-260618
+  tls: true
+  type: http
+  udp: true
+  username: 'null'
+- name: 🇺🇸美国US213 1.49MB/s危险 TG@jcnode
+  port: 9002
+  server: 138.199.35.217
+  skip-cert-verify: true
+  tls: true
+  type: http
+- type: ss
+  server: 40.27.216.81
+  port: 19999
+  cipher: aes-256-gcm
+  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
+  name: 🇺🇸美国US214 1.49MB/s中性 TG@jcnode
+- type: ss
+  server: 185.155.103.9
+  port: 19999
+  cipher: aes-256-gcm
+  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
+  name: 🇺🇸美国US215 1.49MB/s中性 TG@jcnode
+- type: vmess
+  server: 176.126.194.33
+  port: 11371
+  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
+  alterId: 0
+  cipher: auto
+  tls: true
+  servername: xmfhlpy.com
+  name: 🇺🇸美国US216 1.48MB/s纯净 TG@jcnode
+- name: 🇺🇸美国US217 1.48MB/s危险 TG@jcnode
+  password: ''
+  port: 9002
+  server: 138.199.35.196
+  skip-cert-verify: true
+  tls: true
+  type: http
+  username: ''
+- name: 🇺🇸美国US219 1.48MB/s危险 TG@jcnode
+  port: 9002
+  server: 138.199.35.199
+  skip-cert-verify: true
+  sni: 138.199.35.199
+  tls: true
+  type: http
+- name: 🇺🇸美国US220 1.48MB/s危险 TG@jcnode
+  password: None
+  port: 9002
+  server: 138.199.35.206
+  skip-cert-verify: true
+  sub_tag: R002-260618
+  tls: true
+  type: http
+  udp: true
+  username: 'null'
+- name: 🇺🇸美国US221 1.48MB/s危险 TG@jcnode
+  password: None
+  port: 9002
+  server: 138.199.35.219
+  skip-cert-verify: true
+  sni: 138.199.35.219
+  tls: true
+  type: http
+  username: 'null'
+- name: 🇺🇸美国US222 1.48MB/s危险 TG@jcnode
+  port: 9002
+  server: 138.199.35.218
+  skip-cert-verify: true
+  sni: 138.199.35.218
+  sub_tag: R002-260618
+  tls: true
+  type: http
+  udp: true
+- alterId: 0
+  cipher: auto
+  name: 🇺🇸美国US223 1.48MB/s纯净 TG@jcnode
+  network: tcp
+  port: 11371
+  server: 173.232.182.123
+  skip-cert-verify: true
+  sub_tag: R002-260618
+  tls: true
+  type: vmess
+  udp: true
+  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
+- name: 🇺🇸美国US224 1.48MB/s危险 TG@jcnode
+  password: ''
+  port: 9002
+  server: 138.199.35.218
+  skip-cert-verify: true
+  tls: true
+  type: http
+  udp: true
+  username: ''
+  x-toolall-mihomo: true
+- name: 🇺🇸美国US225 1.48MB/s危险 TG@jcnode
+  password: ''
+  port: 9002
+  server: 138.199.35.196
+  skip-cert-verify: true
+  tls: true
+  type: http
+  udp: true
+  username: ''
+- alterId: 0
+  cipher: auto
+  name: 🇺🇸美国US226 1.48MB/s中性 TG@jcnode
+  network: tcp
+  port: 1270
+  server: 158.173.6.8
+  servername: xmfhlpy.com
+  skip-cert-verify: false
+  tls: true
+  type: vmess
+  udp: true
+  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
+  packet-encoding: xudp
+- name: 🇺🇸美国US227 1.47MB/s危险 TG@jcnode
+  password: None
+  port: 9002
+  server: 138.199.35.206
+  skip-cert-verify: true
+  sub_tag: P002-260618
+  tls: true
+  type: http
+  udp: true
+- name: 🇺🇸美国US228 1.47MB/s危险 TG@jcnode
+  password: 'null'
+  port: 9002
+  server: 138.199.35.202
+  skip-cert-verify: true
+  sni: 138.199.35.202
+  sub_tag: R002-260618
+  tls: true
+  type: http
+  udp: true
+  username: 'null'
+- name: 🇺🇸美国US229 1.46MB/s危险 TG@jcnode
+  password: 'null'
+  port: 9002
+  server: 138.199.35.219
+  skip-cert-verify: true
+  sni: 138.199.35.219
+  tls: true
+  type: http
+  username: 'null'
+- name: 🇺🇸美国US231 1.46MB/s危险 TG@jcnode
+  password: 'null'
+  port: 9002
+  server: 138.199.35.205
+  skip-cert-verify: true
+  tls: true
+  type: http
+  username: 'null'
+- name: 🇺🇸美国US232 1.45MB/s危险 TG@jcnode
+  port: 9002
+  server: 138.199.35.206
+  skip-cert-verify: true
+  sub_tag: R002-260618
+  tls: true
+  type: http
+  udp: true
+  x-toolall-mihomo: true
+- name: 🇺🇸美国US233 1.45MB/s危险 TG@jcnode
   port: 9002
   server: 138.199.35.196
   skip-cert-verify: true
@@ -968,63 +2285,70 @@ proxies:
   type: http
   udp: true
   x-toolall-mihomo: true
-- name: 🇺🇸美国US127 1.64MB/s危险 TG@jcnode
-  password: ''
-  port: 9002
-  server: 138.199.35.217
-  skip-cert-verify: true
-  tls: true
-  type: http
-  username: ''
-- name: 🇺🇸美国US128 1.63MB/s危险 TG@jcnode
+- name: 🇺🇸美国US234 1.45MB/s危险 TG@jcnode
   password: 'null'
   port: 9002
-  server: 138.199.35.195
+  server: 138.199.35.210
   skip-cert-verify: true
   sub_tag: R002-260618
   tls: true
   type: http
   udp: true
   username: 'null'
-  x-toolall-mihomo: true
-- name: 🇺🇸美国US129 1.63MB/s危险 TG@jcnode
+- name: 🇺🇸美国US235 1.45MB/s危险 TG@jcnode
+  password: 'null'
   port: 9002
-  server: 138.199.35.215
+  server: 138.199.35.220
   skip-cert-verify: true
-  sni: 138.199.35.215
-  sub_tag: R002-260618
-  tls: true
-  type: http
-  udp: true
-  x-toolall-mihomo: true
-- name: 🇺🇸美国US130 1.63MB/s危险 TG@jcnode
-  password: None
-  port: 9002
-  server: 138.199.35.209
-  skip-cert-verify: true
-  sni: 138.199.35.209
   tls: true
   type: http
   username: 'null'
-- name: 🇺🇸美国US131 1.63MB/s危险 TG@jcnode
+- alterId: 0
+  cipher: auto
+  name: 🇺🇸美国US236 1.45MB/s中性 TG@jcnode
+  port: 1270
+  server: 40.27.216.26
+  servername: xmfhlpy.com
+  skip-cert-verify: true
+  tls: true
+  type: vmess
+  udp: true
+  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
+- alterId: 0
+  cipher: auto
+  name: 🇺🇸美国US237 1.45MB/s中性 TG@jcnode
+  network: tcp
+  port: 1270
+  server: 40.27.216.53
+  servername: xmfhlpy.com
+  skip-cert-verify: false
+  sub_tag: Anonymous-Multi
+  tls: true
+  type: vmess
+  udp: true
+  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
+  packet-encoding: xudp
+- name: 🇺🇸美国US238 1.44MB/s危险 TG@jcnode
+  password: 'null'
+  port: 9002
+  server: 138.199.35.219
+  skip-cert-verify: true
+  sub_tag: P002-260618
+  tls: true
+  type: http
+  udp: true
+  username: 'null'
+- name: 🇺🇸美国US239 1.43MB/s危险 TG@jcnode
   password: ''
   port: 9002
   server: 138.199.35.201
   skip-cert-verify: true
-  sub_tag: R002-260618
   tls: true
   type: http
   udp: true
   username: ''
-- name: 🇺🇸美国US132 1.63MB/s危险 TG@jcnode
-  password: 'null'
-  port: 9002
-  server: 138.199.35.195
-  skip-cert-verify: true
-  tls: true
-  type: http
-  username: 'null'
-- name: 🇺🇸美国US133 1.63MB/s危险 TG@jcnode
+  x-toolall-mihomo: true
+- name: 🇺🇸美国US240 1.43MB/s危险 TG@jcnode
   password: ''
   port: 9002
   server: 138.199.35.212
@@ -1034,25 +2358,110 @@ proxies:
   udp: true
   username: ''
   x-toolall-mihomo: true
-- name: 🇺🇸美国US134 1.62MB/s危险 TG@jcnode
-  password: 'null'
+- name: 🇺🇸美国US241 1.43MB/s危险 TG@jcnode
   port: 9002
-  server: 138.199.35.202
+  server: 138.199.35.206
   skip-cert-verify: true
+  sub_tag: R002-260618
   tls: true
   type: http
   udp: true
+- name: 🇺🇸美国US242 1.43MB/s危险 TG@jcnode
+  port: 9002
+  server: 138.199.35.216
+  skip-cert-verify: true
+  tls: true
+  type: http
+- name: 🇺🇸美国US243 1.43MB/s危险 TG@jcnode
+  password: 'null'
+  port: 9002
+  server: 138.199.35.219
+  skip-cert-verify: true
+  tls: true
+  type: http
   username: 'null'
-- name: 🇺🇸美国US135 1.61MB/s危险 TG@jcnode
+- client-fingerprint: chrome
+  encryption: none
+  flow: xtls-rprx-vision
+  name: 🇺🇸美国US244 1.43MB/s中性 TG@jcnode
+  network: tcp
+  port: 52014
+  reality-opts:
+    public-key: JUkCK2CiHZ92Em3r49FEwQ8HXflDOnPXYWnrSmDG22s
+    short-id: d4b7e8c1a9f2b3e5
+  server: 40.27.216.16
+  servername: cloudflare.com
+  tls: true
+  type: vless
+  udp: true
+  uuid: 652c1a22-1b2a-42f0-8b01-16de5ca99da3
+  packet-encoding: xudp
+- name: 🇺🇸美国US245 1.42MB/s危险 TG@jcnode
+  password: ''
+  port: 9002
+  server: 138.199.35.195
+  skip-cert-verify: true
+  tls: true
+  type: http
+  username: ''
+- name: 🇺🇸美国US246 1.42MB/s危险 TG@jcnode
   password: None
   port: 9002
   server: 138.199.35.205
+  skip-cert-verify: true
+  sni: 138.199.35.205
+  tls: true
+  type: http
+  username: 'null'
+- name: 🇺🇸美国US247 1.42MB/s危险 TG@jcnode
+  port: 9002
+  server: 138.199.35.214
+  skip-cert-verify: true
+  sub_tag: R002-260618
+  tls: true
+  type: http
+  udp: true
+- name: 🇺🇸美国US248 1.42MB/s危险 TG@jcnode
+  port: 9002
+  server: 138.199.35.196
+  skip-cert-verify: true
+  tls: true
+  type: http
+- client-fingerprint: random
+  flow: xtls-rprx-vision
+  name: 🇺🇸美国US249 1.42MB/s纯净 TG@jcnode
+  port: 52014
+  reality-opts:
+    public-key: JUkCK2CiHZ92Em3r49FEwQ8HXflDOnPXYWnrSmDG22s
+    short-id: d4b7e8c1a9f2b3e5
+  server: 173.232.182.88
+  servername: cloudflare.com
+  skip-cert-verify: false
+  sni: cloudflare.com
+  tls: true
+  type: vless
+  udp: true
+  uuid: 652c1a22-1b2a-42f0-8b01-16de5ca99da3
+- name: 🇺🇸美国US250 1.41MB/s危险 TG@jcnode
+  password: None
+  port: 9002
+  server: 138.199.35.219
   skip-cert-verify: true
   sub_tag: P002-260618
   tls: true
   type: http
   udp: true
-- name: 🇺🇸美国US136 1.6MB/s危险 TG@jcnode
+- name: 🇺🇸美国US251 1.41MB/s危险 TG@jcnode
+  password: 'null'
+  port: 9002
+  server: 138.199.35.202
+  skip-cert-verify: true
+  sub_tag: P002-260618
+  tls: true
+  type: http
+  udp: true
+  username: 'null'
+- name: 🇺🇸美国US252 1.4MB/s危险 TG@jcnode
   password: 'null'
   port: 9002
   server: 138.199.35.209
@@ -1063,75 +2472,7 @@ proxies:
   type: http
   udp: true
   username: 'null'
-- name: 🇺🇸美国US137 1.6MB/s危险 TG@jcnode
-  password: 'null'
-  port: 9002
-  server: 138.199.35.198
-  skip-cert-verify: true
-  sni: 138.199.35.198
-  tls: true
-  type: http
-  username: 'null'
-- name: 🇺🇸美国US138 1.59MB/s危险 TG@jcnode
-  password: None
-  port: 9002
-  server: 138.199.35.217
-  skip-cert-verify: true
-  sub_tag: P002-260618
-  tls: true
-  type: http
-  udp: true
-- name: 🇺🇸美国US139 1.58MB/s纯净 TG@jcnode
-  password: 'null'
-  port: 443
-  server: 172.64.69.89
-  skip-cert-verify: true
-  tls: true
-  type: http
-  udp: true
-  username: 'null'
-- name: 🇺🇸美国US140 1.58MB/s危险 TG@jcnode
-  password: 'null'
-  port: 9002
-  server: 138.199.35.198
-  skip-cert-verify: true
-  sub_tag: P002-260618
-  tls: true
-  type: http
-  udp: true
-  username: 'null'
-- name: 🇺🇸美国US141 1.58MB/s危险 TG@jcnode
-  port: 9002
-  server: 138.199.35.198
-  skip-cert-verify: true
-  tls: true
-  type: http
-- name: 🇺🇸美国US142 1.58MB/s危险 TG@jcnode
-  port: 9002
-  server: 138.199.35.204
-  skip-cert-verify: true
-  sub_tag: R002-260618
-  tls: true
-  type: http
-  udp: true
-  x-toolall-mihomo: true
-- name: 🇺🇸美国US144 1.57MB/s危险 TG@jcnode
-  password: 'null'
-  port: 9002
-  server: 138.199.35.214
-  skip-cert-verify: true
-  tls: true
-  type: http
-  username: 'null'
-- name: 🇺🇸美国US145 1.57MB/s危险 TG@jcnode
-  password: 'null'
-  port: 9002
-  server: 138.199.35.219
-  skip-cert-verify: true
-  tls: true
-  type: http
-  username: 'null'
-- name: 🇺🇸美国US146 1.57MB/s危险 TG@jcnode
+- name: 🇺🇸美国US253 1.4MB/s危险 TG@jcnode
   password: ''
   port: 9002
   server: 138.199.35.207
@@ -1141,158 +2482,66 @@ proxies:
   udp: true
   username: ''
   x-toolall-mihomo: true
-- name: 🇺🇸美国US147 1.57MB/s危险 TG@jcnode
+- name: 🇺🇸美国US254 1.4MB/s危险 TG@jcnode
+  port: 9002
+  server: 138.199.35.195
+  skip-cert-verify: true
+  sub_tag: R002-260618
+  tls: true
+  type: http
+  udp: true
+- name: 🇺🇸美国US255 1.4MB/s危险 TG@jcnode
+  password: 'null'
+  port: 9002
+  server: 138.199.35.211
+  skip-cert-verify: true
+  sub_tag: P002-260618
+  tls: true
+  type: http
+  udp: true
+  username: 'null'
+  x-toolall-mihomo: true
+- name: 🇺🇸美国US256 1.4MB/s危险 TG@jcnode
   password: ''
   port: 9002
-  server: 138.199.35.196
+  server: 138.199.35.219
   skip-cert-verify: true
   tls: true
   type: http
   username: ''
-- name: 🇺🇸美国US148 1.57MB/s危险 TG@jcnode
+- name: 🇺🇸美国US257 1.4MB/s危险 TG@jcnode
+  password: ''
   port: 9002
-  server: 138.199.35.195
+  server: 138.199.35.199
   skip-cert-verify: true
   tls: true
   type: http
-- name: 🇺🇸美国US149 1.56MB/s危险 TG@jcnode
-  password: 'null'
-  port: 9002
-  server: 138.199.35.217
-  skip-cert-verify: true
-  sub_tag: P002-260618
+  username: ''
+- client-fingerprint: chrome
+  flow: xtls-rprx-vision
+  name: 🇺🇸美国US259 1.4MB/s中性 TG@jcnode
+  port: 52014
+  reality-opts:
+    public-key: JUkCK2CiHZ92Em3r49FEwQ8HXflDOnPXYWnrSmDG22s
+    short-id: d4b7e8c1a9f2b3e5
+  server: 40.27.216.16
+  servername: cloudflare.com
+  skip-cert-verify: false
+  sni: cloudflare.com
   tls: true
-  type: http
+  type: vless
   udp: true
-  username: 'null'
-- name: 🇺🇸美国US150 1.56MB/s危险 TG@jcnode
-  password: 'null'
+  uuid: 652c1a22-1b2a-42f0-8b01-16de5ca99da3
+- name: 🇺🇸美国US260 1.39MB/s危险 TG@jcnode
   port: 9002
-  server: 138.199.35.197
-  skip-cert-verify: true
-  sni: 138.199.35.197
-  tls: true
-  type: http
-  username: 'null'
-- name: 🇺🇸美国US151 1.55MB/s危险 TG@jcnode
-  password: 'null'
-  port: 9002
-  server: 138.199.35.219
-  skip-cert-verify: true
-  sni: 138.199.35.219
-  tls: true
-  type: http
-  username: 'null'
-- name: 🇺🇸美国US152 1.55MB/s危险 TG@jcnode
-  password: 'null'
-  port: 9002
-  server: 138.199.35.206
-  skip-cert-verify: true
-  sub_tag: P002-260618
-  tls: true
-  type: http
-  udp: true
-  username: 'null'
-- name: 🇺🇸美国US153 1.55MB/s危险 TG@jcnode
-  port: 9002
-  server: 138.199.35.197
-  skip-cert-verify: true
-  tls: true
-  type: http
-- name: 🇺🇸美国US154 1.55MB/s危险 TG@jcnode
-  password: 'null'
-  port: 9002
-  server: 138.199.35.195
-  skip-cert-verify: true
-  sni: 138.199.35.195
-  sub_tag: R002-260618
-  tls: true
-  type: http
-  udp: true
-  username: 'null'
-  x-toolall-mihomo: true
-- name: 🇺🇸美国US155 1.55MB/s危险 TG@jcnode
-  password: 'null'
-  port: 9002
-  server: 138.199.35.212
-  skip-cert-verify: true
-  sub_tag: R002-260618
-  tls: true
-  type: http
-  udp: true
-  username: 'null'
-- name: 🇺🇸美国US156 1.55MB/s危险 TG@jcnode
-  password: None
-  port: 9002
-  server: 138.199.35.202
-  skip-cert-verify: true
-  sub_tag: P002-260618
-  tls: true
-  type: http
-  udp: true
-- name: 🇺🇸美国US157 1.55MB/s危险 TG@jcnode
-  password: None
-  port: 9002
-  server: 138.199.35.205
-  skip-cert-verify: true
-  tls: true
-  type: http
-  username: 'null'
-- name: 🇺🇸美国US159 1.54MB/s危险 TG@jcnode
-  password: None
-  port: 9002
-  server: 138.199.35.200
-  skip-cert-verify: true
-  sub_tag: R002-260618
-  tls: true
-  type: http
-  udp: true
-- name: 🇺🇸美国US161 1.54MB/s危险 TG@jcnode
-  password: 'null'
-  port: 9002
-  server: 138.199.35.205
-  skip-cert-verify: true
-  sub_tag: R002-260618
-  tls: true
-  type: http
-  udp: true
-  username: 'null'
-- name: 🇺🇸美国US162 1.52MB/s危险 TG@jcnode
-  port: 9002
-  server: 138.199.35.215
-  skip-cert-verify: true
-  tls: true
-  type: http
-- alterId: 0
-  cipher: auto
-  name: 🇺🇸美国US163 1.52MB/s纯净 TG@jcnode
-  port: 11371
-  server: 207.210.125.33
-  servername: xmfhlpy.com
-  skip-cert-verify: true
-  tls: true
-  type: vmess
-  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
-- alterId: 0
-  cipher: auto
-  name: 🇺🇸美国US164 1.52MB/s中性 TG@jcnode
-  port: 1270
-  server: 139.64.165.6
-  servername: xmfhlpy.com
-  skip-cert-verify: true
-  tls: true
-  type: vmess
-  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
-- name: 🇺🇸美国US165 1.51MB/s危险 TG@jcnode
-  port: 9002
-  server: 138.199.35.206
+  server: 138.199.35.201
   skip-cert-verify: true
   sub_tag: R002-260618
   tls: true
   type: http
   udp: true
   x-toolall-mihomo: true
-- name: 🇺🇸美国US166 1.51MB/s危险 TG@jcnode
+- name: 🇺🇸美国US261 1.39MB/s危险 TG@jcnode
   password: 'null'
   port: 9002
   server: 138.199.35.202
@@ -1304,17 +2553,146 @@ proxies:
   udp: true
   username: 'null'
   x-toolall-mihomo: true
-- name: 🇺🇸美国US167 1.51MB/s危险 TG@jcnode
+- name: 🇺🇸美国US262 1.39MB/s危险 TG@jcnode
   port: 9002
-  server: 138.199.35.200
+  server: 138.199.35.195
   skip-cert-verify: true
+  sni: 138.199.35.195
   sub_tag: R002-260618
   tls: true
   type: http
   udp: true
 - alterId: 0
   cipher: auto
-  name: 🇺🇸美国US168 1.51MB/s纯净 TG@jcnode
+  name: 🇺🇸美国US263 1.39MB/s纯净 TG@jcnode
+  network: tcp
+  port: 1270
+  server: 173.232.182.98
+  servername: xmfhlpy.com
+  skip-cert-verify: false
+  tls: true
+  type: vmess
+  udp: true
+  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
+  packet-encoding: xudp
+- client-fingerprint: chrome
+  flow: xtls-rprx-vision
+  name: 🇺🇸美国US264 1.39MB/s中性 TG@jcnode
+  network: tcp
+  port: 52014
+  reality-opts:
+    public-key: JUkCK2CiHZ92Em3r49FEwQ8HXflDOnPXYWnrSmDG22s
+    short-id: d4b7e8c1a9f2b3e5
+  server: 40.27.216.34
+  servername: cloudflare.com
+  tls: true
+  type: vless
+  udp: true
+  uuid: 652c1a22-1b2a-42f0-8b01-16de5ca99da3
+  packet-encoding: xudp
+- name: 🇺🇸美国US266 1.38MB/s危险 TG@jcnode
+  password: None
+  port: 9002
+  server: 138.199.35.218
+  skip-cert-verify: true
+  sub_tag: P002-260618
+  tls: true
+  type: http
+  udp: true
+  x-toolall-mihomo: true
+- name: 🇺🇸美国US267 1.37MB/s危险 TG@jcnode
+  password: None
+  port: 9002
+  server: 138.199.35.219
+  skip-cert-verify: true
+  tls: true
+  type: http
+  udp: true
+  username: 'null'
+- name: 🇺🇸美国US268 1.37MB/s危险 TG@jcnode
+  port: 9002
+  server: 138.199.35.215
+  skip-cert-verify: true
+  tls: true
+  type: http
+- name: 🇺🇸美国US269 1.37MB/s危险 TG@jcnode
+  password: 'null'
+  port: 9002
+  server: 138.199.35.217
+  skip-cert-verify: true
+  sub_tag: P002-260618
+  tls: true
+  type: http
+  udp: true
+  username: 'null'
+- name: 🇺🇸美国US270 1.37MB/s危险 TG@jcnode
+  password: 'null'
+  port: 9002
+  server: 138.199.35.195
+  skip-cert-verify: true
+  sub_tag: R002-260618
+  tls: true
+  type: http
+  udp: true
+  username: 'null'
+  x-toolall-mihomo: true
+- name: 🇺🇸美国US271 1.37MB/s危险 TG@jcnode
+  password: None
+  port: 9002
+  server: 138.199.35.204
+  skip-cert-verify: true
+  sub_tag: P002-260618
+  tls: true
+  type: http
+  udp: true
+- name: 🇺🇸美国US272 1.37MB/s危险 TG@jcnode
+  port: 9002
+  server: 138.199.35.213
+  skip-cert-verify: true
+  tls: true
+  type: http
+- name: 🇺🇸美国US273 1.37MB/s危险 TG@jcnode
+  password: ''
+  port: 9002
+  server: 138.199.35.212
+  skip-cert-verify: true
+  tls: true
+  type: http
+  username: ''
+- name: 🇺🇸美国US275 1.37MB/s中性 TG@jcnode
+  port: 443
+  server: 3.224.225.34
+  skip-cert-verify: true
+  tls: true
+  type: http
+- name: 🇺🇸美国US276 1.36MB/s危险 TG@jcnode
+  port: 9002
+  server: 138.199.35.205
+  skip-cert-verify: true
+  sub_tag: R002-260618
+  tls: true
+  type: http
+  udp: true
+- name: 🇺🇸美国US277 1.36MB/s危险 TG@jcnode
+  port: 9002
+  server: 138.199.35.196
+  skip-cert-verify: true
+  sub_tag: R002-260618
+  tls: true
+  type: http
+  udp: true
+- name: 🇺🇸美国US278 1.36MB/s危险 TG@jcnode
+  password: 'null'
+  port: 9002
+  server: 138.199.35.214
+  skip-cert-verify: true
+  sni: 138.199.35.214
+  tls: true
+  type: http
+  username: 'null'
+- alterId: 0
+  cipher: auto
+  name: 🇺🇸美国US279 1.36MB/s纯净 TG@jcnode
   network: tcp
   port: 11371
   server: 173.232.182.123
@@ -1326,193 +2704,594 @@ proxies:
   udp: true
   uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
   packet-encoding: xudp
-- name: 🇺🇸美国US169 1.5MB/s危险 TG@jcnode
+- name: 🇺🇸美国US280 1.36MB/s危险 TG@jcnode
   password: 'null'
   port: 9002
-  server: 138.199.35.214
+  server: 138.199.35.204
   skip-cert-verify: true
-  sni: 138.199.35.214
   tls: true
   type: http
   username: 'null'
-- name: 🇺🇸美国US170 1.49MB/s危险 TG@jcnode
-  password: ''
-  port: 9002
-  server: 138.199.35.200
-  skip-cert-verify: true
+- client-fingerprint: firefox
+  flow: xtls-rprx-vision
+  name: 🇺🇸美国US281 1.36MB/s中性 TG@jcnode
+  port: 52014
+  reality-opts:
+    public-key: JUkCK2CiHZ92Em3r49FEwQ8HXflDOnPXYWnrSmDG22s
+    short-id: d4b7e8c1a9f2b3e5
+  server: 40.27.216.34
+  servername: cloudflare.com
+  skip-cert-verify: false
+  sni: cloudflare.com
   tls: true
-  type: http
+  type: vless
   udp: true
-  username: ''
-  x-toolall-mihomo: true
-- name: 🇺🇸美国US171 1.48MB/s危险 TG@jcnode
-  password: 'null'
+  uuid: 652c1a22-1b2a-42f0-8b01-16de5ca99da3
+- name: 🇺🇸美国US282 1.35MB/s危险 TG@jcnode
   port: 9002
-  server: 138.199.35.210
+  server: 138.199.35.198
   skip-cert-verify: true
   tls: true
   type: http
-  username: 'null'
-- name: 🇺🇸美国US172 1.45MB/s危险 TG@jcnode
-  password: 'null'
-  port: 9002
-  server: 138.199.35.200
-  skip-cert-verify: true
-  tls: true
-  type: http
-  username: 'null'
-- name: 🇺🇸美国US173 1.45MB/s危险 TG@jcnode
-  password: None
-  port: 9002
-  server: 138.199.35.211
-  skip-cert-verify: true
-  tls: true
-  type: http
-  username: 'null'
-- alterId: 0
-  cipher: auto
-  name: 🇺🇸美国US174 1.45MB/s中性 TG@jcnode
-  port: 1270
-  server: 162.251.60.11
-  servername: xmfhlpy.com
-  skip-cert-verify: true
-  tls: true
-  type: vmess
-  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
-- name: 🇺🇸美国US175 1.44MB/s危险 TG@jcnode
+- name: 🇺🇸美国US283 1.35MB/s危险 TG@jcnode
   password: None
   port: 9002
   server: 138.199.35.216
   skip-cert-verify: true
+  sni: 138.199.35.216
+  tls: true
+  type: http
+  username: 'null'
+- cipher: aes-256-gcm
+  name: 🇺🇸美国US284 1.35MB/s中性 TG@jcnode
+  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
+  port: 19999
+  server: 40.27.216.9
+  type: ss
+  udp: true
+- alterId: 0
+  cipher: auto
+  country: 🇺🇸US
+  delay: 1124
+  h2-opts: {}
+  http-opts: {}
+  name: 🇺🇸美国US285 1.35MB/s中性 TG@jcnode
+  network: tcp
+  port: 11371
+  server: 40.27.216.69
+  skip-cert-verify: true
+  tls: true
+  type: vmess
+  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
+- name: 🇺🇸美国US286 1.34MB/s危险 TG@jcnode
+  password: 'null'
+  port: 9002
+  server: 138.199.35.198
+  skip-cert-verify: true
+  sni: 138.199.35.198
   sub_tag: R002-260618
   tls: true
   type: http
   udp: true
   username: 'null'
+- name: 🇺🇸美国US287 1.33MB/s危险 TG@jcnode
+  password: None
+  port: 9002
+  server: 138.199.35.200
+  skip-cert-verify: true
+  sub_tag: R002-260618
+  tls: true
+  type: http
+  udp: true
+- name: 🇺🇸美国US288 1.33MB/s危险 TG@jcnode
+  port: 9002
+  server: 138.199.35.209
+  skip-cert-verify: true
+  sub_tag: R002-260618
+  tls: true
+  type: http
+  udp: true
+- client-fingerprint: firefox
+  flow: xtls-rprx-vision
+  name: 🇺🇸美国US289 1.33MB/s中性 TG@jcnode
+  network: tcp
+  port: 52014
+  reality-opts:
+    public-key: JUkCK2CiHZ92Em3r49FEwQ8HXflDOnPXYWnrSmDG22s
+    short-id: d4b7e8c1a9f2b3e5
+  server: 185.155.103.207
+  servername: cloudflare.com
+  tls: true
+  type: vless
+  udp: true
+  uuid: 652c1a22-1b2a-42f0-8b01-16de5ca99da3
+  packet-encoding: xudp
+- name: 🇺🇸美国US290 1.32MB/s危险 TG@jcnode
+  port: 9002
+  server: 138.199.35.219
+  skip-cert-verify: true
+  tls: true
+  type: http
+- client-fingerprint: random
+  flow: xtls-rprx-vision
+  name: 🇺🇸美国US291 1.32MB/s纯净 TG@jcnode
+  network: tcp
+  port: 52014
+  reality-opts:
+    public-key: JUkCK2CiHZ92Em3r49FEwQ8HXflDOnPXYWnrSmDG22s
+    short-id: d4b7e8c1a9f2b3e5
+  server: 173.232.182.16
+  servername: cloudflare.com
+  tls: true
+  type: vless
+  udp: true
+  uuid: 652c1a22-1b2a-42f0-8b01-16de5ca99da3
+  packet-encoding: xudp
+- name: 🇺🇸美国US292 1.32MB/s危险 TG@jcnode
+  password: ''
+  port: 9002
+  server: 138.199.35.210
+  skip-cert-verify: true
+  sub_tag: P002-260618
+  tls: true
+  type: http
+  udp: true
+  username: ''
 - alterId: 0
   cipher: auto
-  name: 🇺🇸美国US176 1.43MB/s中性 TG@jcnode
-  port: 1270
-  server: 38.121.43.125
+  name: 🇺🇸美国US293 1.32MB/s中性 TG@jcnode
+  port: 11371
+  server: 45.86.48.6
   servername: xmfhlpy.com
   skip-cert-verify: true
   tls: true
   type: vmess
   uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
-- name: 🇺🇸美国US178 1.42MB/s危险 TG@jcnode
-  port: 9002
-  server: 138.199.35.215
-  skip-cert-verify: true
-  sni: 138.199.35.215
-  tls: true
-  type: http
-- name: 🇺🇸美国US179 1.41MB/s危险 TG@jcnode
+- name: 🇺🇸美国US294 1.31MB/s危险 TG@jcnode
   password: 'null'
   port: 9002
   server: 138.199.35.202
+  skip-cert-verify: true
+  tls: true
+  type: http
+  udp: true
+  username: 'null'
+- name: 🇺🇸美国US295 1.31MB/s危险 TG@jcnode
+  password: None
+  port: 9002
+  server: 138.199.35.210
+  skip-cert-verify: true
+  sub_tag: P002-260618
+  tls: true
+  type: http
+  udp: true
+  x-toolall-mihomo: true
+- cipher: aes-256-gcm
+  name: 🇺🇸美国US296 1.31MB/s中性 TG@jcnode
+  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
+  port: 19999
+  server: 185.155.103.9
+  skip-cert-verify: false
+  tls: false
+  type: ss
+  udp: true
+- name: 🇺🇸美国US298 1.3MB/s危险 TG@jcnode
+  password: ''
+  port: 9002
+  server: 138.199.35.220
+  skip-cert-verify: true
+  tls: true
+  type: http
+  udp: true
+  username: ''
+- name: 🇺🇸美国US299 1.3MB/s危险 TG@jcnode
+  password: 'null'
+  port: 9002
+  server: 138.199.35.209
+  skip-cert-verify: true
+  tls: true
+  type: http
+  username: 'null'
+- client-fingerprint: chrome
+  flow: xtls-rprx-vision
+  name: 🇺🇸美国US302 1.3MB/s中性 TG@jcnode
+  port: 52014
+  reality-opts:
+    public-key: JUkCK2CiHZ92Em3r49FEwQ8HXflDOnPXYWnrSmDG22s
+    short-id: d4b7e8c1a9f2b3e5
+  server: 40.27.216.43
+  servername: cloudflare.com
+  skip-cert-verify: false
+  sni: cloudflare.com
+  tls: true
+  type: vless
+  udp: true
+  uuid: 652c1a22-1b2a-42f0-8b01-16de5ca99da3
+- name: 🇺🇸美国US303 1.29MB/s危险 TG@jcnode
+  password: ''
+  port: 9002
+  server: 138.199.35.198
+  skip-cert-verify: true
+  tls: true
+  type: http
+  username: ''
+- name: 🇺🇸美国US304 1.28MB/s危险 TG@jcnode
+  password: 'null'
+  port: 9002
+  server: 138.199.35.218
   skip-cert-verify: true
   sub_tag: P002-260618
   tls: true
   type: http
   udp: true
   username: 'null'
-- alterId: 0
-  cipher: auto
-  name: 🇺🇸美国US181 1.4MB/s中性 TG@jcnode
-  port: 1270
-  server: 38.22.17.112
-  servername: xmfhlpy.com
-  skip-cert-verify: true
-  tls: true
-  type: vmess
-  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
-- name: 🇺🇸美国US182 1.39MB/s危险 TG@jcnode
-  port: 9002
-  server: 138.199.35.214
-  skip-cert-verify: true
-  sub_tag: R002-260618
-  tls: true
-  type: http
-  udp: true
-- name: 🇺🇸美国US183 1.39MB/s危险 TG@jcnode
-  password: None
-  port: 9002
-  server: 138.199.35.197
-  skip-cert-verify: true
-  tls: true
-  type: http
-  username: 'null'
-- alterId: 0
-  cipher: auto
-  name: 🇺🇸美国US186 1.36MB/s中性 TG@jcnode
-  port: 1270
-  server: 38.121.43.39
-  servername: xmfhlpy.com
-  skip-cert-verify: true
-  tls: true
-  type: vmess
-  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
-- cipher: aes-256-gcm
-  name: 🇺🇸美国US188 1.34MB/s中性 TG@jcnode
-  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
-  port: 19999
-  server: 62.169.132.209
-  type: ss
-  udp: true
-- alterId: 0
-  cipher: auto
-  name: 🇺🇸美国US189 1.33MB/s中性 TG@jcnode
-  port: 1270
-  server: 38.68.135.46
-  servername: xmfhlpy.com
-  skip-cert-verify: true
-  tls: true
-  type: vmess
-  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
-- alterId: 0
-  cipher: auto
-  name: 🇺🇸美国US193 1.27MB/s纯净 TG@jcnode
-  port: 11371
-  server: 151.245.168.3
-  servername: xmfhlpy.com
-  skip-cert-verify: true
-  tls: true
-  type: vmess
-  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
-- alterId: 0
-  cipher: auto
-  name: 🇺🇸美国US194 1.26MB/s中性 TG@jcnode
-  port: 1270
-  server: 167.88.62.9
-  servername: xmfhlpy.com
-  skip-cert-verify: true
-  tls: true
-  type: vmess
-  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
-- client-fingerprint: random
+  x-toolall-mihomo: true
+- client-fingerprint: chrome
   flow: xtls-rprx-vision
-  name: 🇺🇸美国US199 1.23MB/s中性 TG@jcnode
+  name: 🇺🇸美国US305 1.28MB/s中性 TG@jcnode
   network: tcp
   port: 52014
   reality-opts:
     public-key: JUkCK2CiHZ92Em3r49FEwQ8HXflDOnPXYWnrSmDG22s
     short-id: d4b7e8c1a9f2b3e5
-  server: 173.232.186.7
+  server: 40.27.216.70
   servername: cloudflare.com
   tls: true
   type: vless
+  udp: true
   uuid: 652c1a22-1b2a-42f0-8b01-16de5ca99da3
+  packet-encoding: xudp
 - alterId: 0
   cipher: auto
-  name: 🇺🇸美国US205 1.18MB/s中性 TG@jcnode
-  port: 1270
-  server: 185.204.92.17
+  name: 🇺🇸美国US306 1.27MB/s纯净 TG@jcnode
+  port: 11371
+  server: 173.232.182.150
   servername: xmfhlpy.com
+  skip-cert-verify: false
+  sni: xmfhlpy.com
+  tls: true
+  type: vmess
+  udp: true
+  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
+- name: 🇺🇸美国US307 1.27MB/s危险 TG@jcnode
+  password: ''
+  port: 9002
+  server: 138.199.35.211
+  skip-cert-verify: true
+  tls: true
+  type: http
+  username: ''
+- client-fingerprint: firefox
+  flow: xtls-rprx-vision
+  name: 🇺🇸美国US309 1.27MB/s中性 TG@jcnode
+  network: tcp
+  port: 52014
+  reality-opts:
+    public-key: JUkCK2CiHZ92Em3r49FEwQ8HXflDOnPXYWnrSmDG22s
+    short-id: d4b7e8c1a9f2b3e5
+  server: 40.27.216.34
+  servername: cloudflare.com
+  tls: true
+  type: vless
+  udp: true
+  uuid: 652c1a22-1b2a-42f0-8b01-16de5ca99da3
+  packet-encoding: xudp
+- alterId: 0
+  cipher: auto
+  name: 🇺🇸美国US310 1.27MB/s中性 TG@jcnode
+  network: tcp
+  port: 1270
+  server: 40.27.216.17
+  servername: xmfhlpy.com
+  skip-cert-verify: false
+  sub_tag: Anonymous-Multi
+  tls: true
+  type: vmess
+  udp: true
+  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
+  packet-encoding: xudp
+- name: 🇺🇸美国US311 1.26MB/s危险 TG@jcnode
+  password: None
+  port: 9002
+  server: 138.199.35.216
+  skip-cert-verify: true
+  tls: true
+  type: http
+  username: 'null'
+- name: 🇺🇸美国US312 1.26MB/s危险 TG@jcnode
+  password: ''
+  port: 9002
+  server: 138.199.35.218
+  skip-cert-verify: true
+  tls: true
+  type: http
+  udp: true
+  username: ''
+- type: vmess
+  server: 40.27.216.69
+  port: 11371
+  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
+  alterId: 0
+  cipher: auto
+  tls: true
+  servername: xmfhlpy.com
+  name: 🇺🇸美国US313 1.26MB/s中性 TG@jcnode
+- alterId: 0
+  cipher: auto
+  country: 🇬🇧GB
+  delay: 2749
+  h2-opts: {}
+  http-opts: {}
+  name: 🇺🇸美国US315 1.25MB/s纯净 TG@jcnode
+  network: tcp
+  port: 11371
+  server: 176.126.194.15
   skip-cert-verify: true
   tls: true
   type: vmess
   uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
-- name: 🇺🇸美国US208 1.16MB/s中性 TG@jcnode
+- cipher: aes-256-gcm
+  name: 🇺🇸美国US317 1.25MB/s中性 TG@jcnode
+  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
+  port: 19999
+  server: 40.27.216.72
+  sub_tag: Anonymous-Multi
+  type: ss
+  udp: true
+- alterId: 0
+  cipher: auto
+  country: 🇺🇸US
+  delay: 1817
+  h2-opts: {}
+  http-opts: {}
+  name: 🇺🇸美国US319 1.25MB/s中性 TG@jcnode
+  network: tcp
+  port: 1270
+  server: 40.27.216.53
+  skip-cert-verify: true
+  tls: true
+  type: vmess
+  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
+- alterId: 0
+  cipher: auto
+  name: 🇺🇸美国US323 1.23MB/s中性 TG@jcnode
+  network: tcp
+  port: 11371
+  server: 40.27.216.60
+  servername: xmfhlpy.com
+  skip-cert-verify: false
+  tls: true
+  type: vmess
+  udp: true
+  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
+  packet-encoding: xudp
+- cipher: aes-256-gcm
+  name: 🇺🇸美国US324 1.23MB/s中性 TG@jcnode
+  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
+  port: 19999
+  server: 40.27.216.9
+  type: ss
+- name: 🇺🇸美国US326 1.22MB/s危险 TG@jcnode
+  port: 9002
+  server: 138.199.35.205
+  skip-cert-verify: true
+  tls: true
+  type: http
+- name: 🇺🇸美国US327 1.22MB/s危险 TG@jcnode
+  password: 'null'
+  port: 9002
+  server: 138.199.35.206
+  skip-cert-verify: true
+  tls: true
+  type: http
+  username: 'null'
+- client-fingerprint: chrome
+  flow: xtls-rprx-vision
+  name: 🇺🇸美国US328 1.22MB/s纯净 TG@jcnode
+  port: 52014
+  reality-opts:
+    public-key: JUkCK2CiHZ92Em3r49FEwQ8HXflDOnPXYWnrSmDG22s
+    short-id: d4b7e8c1a9f2b3e5
+  server: 173.232.182.97
+  servername: cloudflare.com
+  skip-cert-verify: false
+  sni: cloudflare.com
+  tls: true
+  type: vless
+  udp: true
+  uuid: 652c1a22-1b2a-42f0-8b01-16de5ca99da3
+- alterId: 0
+  cipher: auto
+  name: 🇺🇸美国US329 1.22MB/s中性 TG@jcnode
+  network: tcp
+  port: 11371
+  server: 40.27.216.6
+  servername: xmfhlpy.com
+  skip-cert-verify: false
+  sub_tag: Anonymous-Multi
+  tls: true
+  type: vmess
+  udp: true
+  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
+  packet-encoding: xudp
+- alterId: 0
+  cipher: auto
+  name: 🇺🇸美国US330 1.21MB/s中性 TG@jcnode
+  network: tcp
+  port: 11371
+  server: 40.27.216.69
+  servername: xmfhlpy.com
+  skip-cert-verify: false
+  sub_tag: Anonymous-Multi
+  tls: true
+  type: vmess
+  udp: true
+  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
+  packet-encoding: xudp
+- alterId: 0
+  cipher: auto
+  name: 🇺🇸美国US331 1.2MB/s中性 TG@jcnode
+  network: tcp
+  port: 1270
+  server: 185.155.103.208
+  servername: xmfhlpy.com
+  skip-cert-verify: false
+  tls: true
+  type: vmess
+  udp: true
+  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
+  packet-encoding: xudp
+- client-fingerprint: random
+  flow: xtls-rprx-vision
+  name: 🇺🇸美国US332 1.19MB/s纯净 TG@jcnode
+  network: raw
+  port: 52014
+  reality-opts:
+    public-key: JUkCK2CiHZ92Em3r49FEwQ8HXflDOnPXYWnrSmDG22s
+    short-id: d4b7e8c1a9f2b3e5
+  server: 173.232.182.160
+  servername: cloudflare.com
+  tls: true
+  type: vless
+  udp: true
+  uuid: 652c1a22-1b2a-42f0-8b01-16de5ca99da3
+  packet-encoding: xudp
+- name: 🇺🇸美国US333 1.19MB/s危险 TG@jcnode
+  port: 9002
+  server: 138.199.35.204
+  skip-cert-verify: true
+  sub_tag: R002-260618
+  tls: true
+  type: http
+  udp: true
+  x-toolall-mihomo: true
+- alterId: 0
+  cipher: auto
+  name: 🇺🇸美国US334 1.19MB/s中性 TG@jcnode
+  port: 11371
+  server: 40.27.216.78
+  servername: xmfhlpy.com
+  skip-cert-verify: false
+  sni: xmfhlpy.com
+  tls: true
+  type: vmess
+  udp: true
+  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
+- name: 🇺🇸美国US336 1.18MB/s危险 TG@jcnode
+  password: None
+  port: 9002
+  server: 138.199.35.215
+  skip-cert-verify: true
+  sub_tag: P002-260618
+  tls: true
+  type: http
+  udp: true
+- name: 🇺🇸美国US337 1.18MB/s危险 TG@jcnode
+  password: ''
+  port: 9002
+  server: 138.199.35.203
+  skip-cert-verify: true
+  tls: true
+  type: http
+  udp: true
+  username: ''
+- alterId: 0
+  cipher: auto
+  name: 🇺🇸美国US338 1.18MB/s纯净 TG@jcnode
+  network: tcp
+  port: 11371
+  server: 76.9.109.33
+  servername: xmfhlpy.com
+  skip-cert-verify: false
+  sub_tag: Anonymous-Multi
+  tls: true
+  type: vmess
+  udp: true
+  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
+  packet-encoding: xudp
+- alterId: 0
+  cipher: auto
+  name: 🇺🇸美国US339 1.18MB/s纯净 TG@jcnode
+  network: raw
+  port: 1270
+  server: 76.9.109.17
+  servername: xmfhlpy.com
+  skip-cert-verify: false
+  tls: true
+  type: vmess
+  udp: true
+  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
+  packet-encoding: xudp
+- alterId: 0
+  cipher: auto
+  name: 🇺🇸美国US343 1.17MB/s中性 TG@jcnode
+  network: tcp
+  port: 1270
+  server: 62.169.132.8
+  servername: xmfhlpy.com
+  skip-cert-verify: false
+  tls: true
+  type: vmess
+  udp: true
+  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
+  packet-encoding: xudp
+- alterId: 0
+  cipher: auto
+  name: 🇺🇸美国US344 1.17MB/s中性 TG@jcnode
+  network: tcp
+  port: 11371
+  server: 185.155.103.6
+  servername: xmfhlpy.com
+  skip-cert-verify: false
+  sub_tag: Anonymous-Multi
+  tls: true
+  type: vmess
+  udp: true
+  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
+  packet-encoding: xudp
+- name: 🇺🇸美国US345 1.16MB/s危险 TG@jcnode
+  password: ''
+  port: 9002
+  server: 138.199.35.200
+  skip-cert-verify: true
+  tls: true
+  type: http
+  username: ''
+- name: 🇺🇸美国US346 1.14MB/s危险 TG@jcnode
+  password: 'null'
+  port: 9002
+  server: 138.199.35.198
+  skip-cert-verify: true
+  sub_tag: P002-260618
+  tls: true
+  type: http
+  udp: true
+  username: 'null'
+- name: 🇺🇸美国US347 1.13MB/s危险 TG@jcnode
+  password: None
+  port: 9002
+  server: 138.199.35.201
+  skip-cert-verify: true
+  sub_tag: R002-260618
+  tls: true
+  type: http
+  udp: true
+- name: 🇺🇸美国US348 1.13MB/s危险 TG@jcnode
+  port: 9002
+  server: 138.199.35.195
+  skip-cert-verify: true
+  sni: 138.199.35.195
+  tls: true
+  type: http
+- name: 🇺🇸美国US349 1.13MB/s危险 TG@jcnode
+  password: None
+  port: 9002
+  server: 138.199.35.205
+  skip-cert-verify: true
+  tls: true
+  type: http
+  username: 'null'
+- name: 🇺🇸美国US350 1.13MB/s中性 TG@jcnode
   port: 443
   server: 35.233.232.48
   skip-cert-verify: true
@@ -1522,203 +3301,368 @@ proxies:
   type: http
   udp: true
   x-toolall-mihomo: true
-- client-fingerprint: firefox
-  name: 🇺🇸美国US211 1.15MB/s中性 TG@jcnode
-  network: raw
-  port: 443
-  reality-opts:
-    public-key: tuLBt4v2Pt7rkiijfn6gDpOuAdtahtG6RaF3zqYtZzk
-    short-id: 3dcc6404ece5a71c
-  server: 79.182.72.72
-  servername: 05e8cdt.us17.tidalnest.shop
+- alterId: 0
+  cipher: auto
+  name: 🇺🇸美国US351 1.12MB/s中性 TG@jcnode
+  port: 11371
+  server: 40.27.216.6
+  servername: xmfhlpy.com
+  skip-cert-verify: false
+  sni: xmfhlpy.com
   tls: true
-  type: vless
+  type: vmess
   udp: true
-  uuid: cd4d6821-8096-4f63-b853-9e587d72dadc
-  packet-encoding: xudp
-- alpn:
-  - h3
-  auth-str: github.com/Alvin9999-newpac/fanqiang
-  down: '55'
-  name: 🇺🇸美国US212 1.1MB/s危险 TG@jcnode
-  port: 22335
-  protocol: udp
-  server: 198.200.57.142
-  skip-cert-verify: true
-  type: hysteria
-  up: '11'
-  x-toolall-mihomo: true
-- name: 🇺🇸美国US214 1.1MB/s危险 TG@jcnode
-  password: None
-  port: 443
-  server: 23.133.176.14
-  skip-cert-verify: true
-  sub_tag: P002-260618
-  tls: true
-  type: http
+  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
+- cipher: aes-256-gcm
+  name: 🇺🇸美国US352 1.11MB/s中性 TG@jcnode
+  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
+  port: 19999
+  server: 40.27.216.63
+  type: ss
   udp: true
-  x-toolall-mihomo: true
-- client-fingerprint: firefox
-  name: 🇺🇸美国US215 1.1MB/s中性 TG@jcnode
-  network: raw
-  port: 443
-  reality-opts:
-    public-key: tuLBt4v2Pt7rkiijfn6gDpOuAdtahtG6RaF3zqYtZzk
-    short-id: 3dcc6404ece5a71c
-  server: 05e8cdt.us17.tidalnest.shop
-  servername: 05e8cdt.us17.tidalnest.shop
-  tls: true
-  type: vless
-  udp: true
-  uuid: cd4d6821-8096-4f63-b853-9e587d72dadc
-  packet-encoding: xudp
-- type: vless
-  server: 153.56.230.6
-  port: 443
-  uuid: cda0862a-0f87-4be9-8ed8-1d0c9e382839
-  encryption: none
-  tls: true
-  servername: 0592efg.us8.h1clayd.click
-  client-fingerprint: edge
-  reality-opts:
-    public-key: cO3wYHISTeorXcM8ffaDCDdqZ-olBQL-GyZqb-W7rTk
-    short-id: bd8f712209a9c283
-  network: grpc
-  grpc-opts:
-    grpc-service-name: 99f2107b03f8
-  name: 🇺🇸美国US216 1.1MB/s中性 TG@jcnode
-- name: 🇺🇸美国US219 1.07MB/s危险 TG@jcnode
-  port: 8090
-  server: 209.148.53.153
-  skip-cert-verify: true
-  tls: true
-  type: http
-- name: 🇺🇸美国US224 1MB/s危险 TG@jcnode
-  port: 8090
-  server: 50.184.176.222
-  skip-cert-verify: true
-  sni: 50.184.176.222
-  tls: true
-  type: http
-- type: vless
-  server: 153.56.230.6
-  port: 443
-  uuid: cda0862a-0f87-4be9-8ed8-1d0c9e382839
-  encryption: none
-  tls: true
-  servername: 0592efg.us8.h1clayd.click
-  client-fingerprint: chrome
-  reality-opts:
-    public-key: cO3wYHISTeorXcM8ffaDCDdqZ-olBQL-GyZqb-W7rTk
-    short-id: bd8f712209a9c283
-  network: grpc
-  grpc-opts:
-    grpc-service-name: 99f2107b03f8
-  name: 🇺🇸美国US226 0.98MB/s中性 TG@jcnode
-- name: 🇺🇸美国US232 0.91MB/s危险 TG@jcnode
-  password: None
-  port: 443
-  server: 23.133.176.14
-  skip-cert-verify: true
-  sub_tag: P002-260618
-  tls: true
-  type: http
-  udp: true
-- name: 🇺🇸美国US233 0.87MB/s危险 TG@jcnode
+- name: 🇺🇸美国US353 1.1MB/s危险 TG@jcnode
   password: 'null'
-  port: 443
-  server: 23.133.176.14
+  port: 9002
+  server: 138.199.35.195
   skip-cert-verify: true
+  sni: 138.199.35.195
   tls: true
   type: http
   username: 'null'
-- name: 🇺🇸美国US238 0.79MB/s危险 TG@jcnode
-  port: 443
-  server: 23.133.176.14
-  skip-cert-verify: true
-  tls: true
-  type: http
-- client-fingerprint: firefox
-  encryption: none
-  name: 🇺🇸美国US239 0.79MB/s中性 TG@jcnode
-  network: tcp
-  port: 443
-  reality-opts:
-    public-key: tuLBt4v2Pt7rkiijfn6gDpOuAdtahtG6RaF3zqYtZzk
-    short-id: 3dcc6404ece5a71c
-  server: 05e8cdt.us17.tidalnest.shop
-  servername: 05e8cdt.us17.tidalnest.shop
-  tls: true
-  type: vless
-  udp: true
-  uuid: cd4d6821-8096-4f63-b853-9e587d72dadc
-  packet-encoding: xudp
-- name: 🇺🇸美国US242 0.75MB/s危险 TG@jcnode
-  password: ''
-  port: 443
-  server: 23.133.176.14
-  skip-cert-verify: true
-  tls: true
-  type: http
-  username: ''
-- name: 🇺🇸美国US243 0.75MB/s危险 TG@jcnode
-  password: 'null'
-  port: 443
-  server: 23.133.176.14
-  skip-cert-verify: true
-  sni: 23.133.176.14
-  tls: true
-  type: http
-  username: 'null'
-- name: 🇺🇸美国US244 0.73MB/s危险 TG@jcnode
+- name: 🇺🇸美国US355 1.09MB/s危险 TG@jcnode
   password: ''
   port: 9002
-  server: 138.199.35.212
+  server: 138.199.35.200
   skip-cert-verify: true
   tls: true
   type: http
+  udp: true
   username: ''
-- name: 🇺🇸美国US245 0.7MB/s中性 TG@jcnode
-  password: test123
-  port: 1080
-  server: 23.158.200.158
-  type: socks5
-  username: test123
-- name: 🇺🇸美国US246 0.69MB/s危险 TG@jcnode
-  port: 8090
-  server: 50.184.176.222
+  x-toolall-mihomo: true
+- alterId: 0
+  cipher: auto
+  name: 🇺🇸美国US356 1.09MB/s中性 TG@jcnode
+  network: tcp
+  port: 11371
+  server: 40.27.216.42
+  servername: xmfhlpy.com
+  skip-cert-verify: false
+  tls: true
+  type: vmess
+  udp: true
+  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
+  packet-encoding: xudp
+- alterId: 0
+  cipher: auto
+  name: 🇺🇸美国US357 1.09MB/s中性 TG@jcnode
+  network: tcp
+  port: 11371
+  server: 185.155.103.6
+  servername: xmfhlpy.com
+  skip-cert-verify: false
+  tls: true
+  type: vmess
+  udp: true
+  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
+  packet-encoding: xudp
+- alterId: 0
+  cipher: auto
+  name: 🇺🇸美国US358 1.08MB/s中性 TG@jcnode
+  port: 11371
+  server: 40.27.216.6
+  servername: xmfhlpy.com
   skip-cert-verify: true
-  sni: 50.184.176.222
+  tls: true
+  type: vmess
+  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
+- name: 🇺🇸美国US361 1.07MB/s危险 TG@jcnode
+  port: 9002
+  server: 138.199.35.215
+  skip-cert-verify: true
+  sni: 138.199.35.215
   sub_tag: R002-260618
   tls: true
   type: http
   udp: true
   x-toolall-mihomo: true
-- name: 🇺🇸美国US248 0.61MB/s危险 TG@jcnode
+- name: 🇺🇸美国US362 1.07MB/s中性 TG@jcnode
+  password: freeuser1
+  port: 9251
+  server: dl1-us.freeconnect.link
+  tls: true
+  type: http
+  username: freeuser1
+- name: 🇺🇸美国US363 1.05MB/s危险 TG@jcnode
+  password: 'null'
+  port: 9002
+  server: 138.199.35.207
+  skip-cert-verify: true
+  tls: true
+  type: http
+  username: 'null'
+- type: vmess
+  server: 40.27.216.53
+  port: 1270
+  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
+  alterId: 0
+  cipher: auto
+  tls: true
+  servername: xmfhlpy.com
+  name: 🇺🇸美国US364 1.05MB/s中性 TG@jcnode
+- name: 🇺🇸美国US367 1.04MB/s危险 TG@jcnode
+  password: 'null'
+  port: 9002
+  server: 138.199.35.216
+  skip-cert-verify: true
+  sub_tag: R002-260618
+  tls: true
+  type: http
+  udp: true
+  username: 'null'
+  x-toolall-mihomo: true
+- name: 🇺🇸美国US368 1.03MB/s危险 TG@jcnode
+  password: 'null'
+  port: 9002
+  server: 138.199.35.219
+  skip-cert-verify: true
+  sni: 138.199.35.219
+  sub_tag: R002-260618
+  tls: true
+  type: http
+  udp: true
+  username: 'null'
+- alterId: 0
+  cipher: auto
+  name: 🇺🇸美国US369 1.03MB/s中性 TG@jcnode
+  network: tcp
+  port: 11371
+  server: 40.27.216.15
+  servername: xmfhlpy.com
+  skip-cert-verify: false
+  tls: true
+  type: vmess
+  udp: true
+  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
+  packet-encoding: xudp
+- name: 🇺🇸美国US374 1.01MB/s危险 TG@jcnode
+  password: None
+  port: 443
+  server: 23.133.176.14
+  skip-cert-verify: true
+  sub_tag: P002-260618
+  tls: true
+  type: http
+  udp: true
+- name: 🇺🇸美国US375 1.01MB/s危险 TG@jcnode
   password: 'null'
   port: 443
   server: 23.133.176.14
   skip-cert-verify: true
   tls: true
   type: http
-  udp: true
   username: 'null'
+- alterId: 0
+  cipher: auto
+  name: 🇺🇸美国US376 1.01MB/s纯净 TG@jcnode
+  network: tcp
+  port: 1270
+  server: 76.9.109.17
+  servername: xmfhlpy.com
+  skip-cert-verify: false
+  tls: true
+  type: vmess
+  udp: true
+  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
+  packet-encoding: xudp
+- name: 🇺🇸美国US379 0.99MB/s危险 TG@jcnode
+  password: None
+  port: 9002
+  server: 138.199.35.217
+  skip-cert-verify: true
+  sub_tag: P002-260618
+  tls: true
+  type: http
+  udp: true
+- name: 🇺🇸美国US380 0.99MB/s危险 TG@jcnode
+  password: 'null'
+  port: 9002
+  server: 138.199.35.218
+  skip-cert-verify: true
+  tls: true
+  type: http
+  username: 'null'
+- cipher: aes-256-gcm
+  delay: 1588
+  name: 🇺🇸美国US381 0.99MB/s中性 TG@jcnode
+  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
+  port: 19999
+  server: 40.27.216.81
+  type: ss
+  udp: true
 - alpn:
   - h3
   auth-str: dongtaiwang.com
-  down: '20'
-  name: 🇺🇸美国US251 0.57MB/s危险 TG@jcnode
-  password: dongtaiwang.com
-  port: 20022
-  server: 137.175.82.42
-  servername: bing.com
+  down: '55'
+  name: 🇺🇸美国US383 0.98MB/s危险 TG@jcnode
+  port: 11008
+  protocol: udp
+  server: 38.6.222.131
   skip-cert-verify: true
-  sni: bing.com
-  tls: true
   type: hysteria
-  up: '20'
+  up: '11'
   x-toolall-mihomo: true
-- name: 🇺🇸美国US252 0.51MB/s危险 TG@jcnode
+- client-fingerprint: chrome
+  encryption: none
+  name: 🇺🇸美国US385 0.97MB/s中性 TG@jcnode
+  network: ws
+  port: 443
+  server: 74.208.191.104
+  servername: 5mnwt1op.pages.dev
+  tls: true
+  type: vless
+  udp: true
+  uuid: 4b861d6f-7b40-4be7-9364-f4afe9aa7d71
+  ws-opts:
+    headers:
+      Host: 5mnwt1op.pages.dev
+      User-Agent: Mozilla/5.0 (Linux; Android 7.1.2; Redmi 4X Build/N2G47H) AppleWebKit/537.36
+        (KHTML, like Gecko) Chrome/63.0.3239.111 Mobile Safari/537.36
+    path: /4b861d6f-7b40-4be7-9364-f4afe9aa7d71?ed=2048
+  packet-encoding: xudp
+- name: 🇺🇸美国US387 0.94MB/s危险 TG@jcnode
+  password: 'null'
+  port: 9002
+  server: 138.199.35.219
+  skip-cert-verify: true
+  sni: 138.199.35.219
+  sub_tag: R002-260618
+  tls: true
+  type: http
+  udp: true
+  username: 'null'
+  x-toolall-mihomo: true
+- type: ss
+  server: 40.27.216.63
+  port: 19999
+  cipher: aes-256-gcm
+  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
+  name: 🇺🇸美国US388 0.93MB/s中性 TG@jcnode
+- name: 🇺🇸美国US389 0.92MB/s危险 TG@jcnode
+  password: 'null'
+  port: 9002
+  server: 138.199.35.214
+  skip-cert-verify: true
+  sub_tag: R002-260618
+  tls: true
+  type: http
+  udp: true
+  username: 'null'
+- alterId: 0
+  cipher: auto
+  name: 🇺🇸美国US390 0.92MB/s中性 TG@jcnode
+  network: tcp
+  port: 11371
+  server: 40.27.216.78
+  servername: xmfhlpy.com
+  skip-cert-verify: false
+  sub_tag: Anonymous-Multi
+  tls: true
+  type: vmess
+  udp: true
+  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
+  packet-encoding: xudp
+- alterId: 0
+  cipher: auto
+  name: 🇺🇸美国US391 0.92MB/s中性 TG@jcnode
+  port: 1270
+  server: 45.129.133.208
+  servername: xmfhlpy.com
+  skip-cert-verify: true
+  tls: true
+  type: vmess
+  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
+- name: 🇺🇸美国US392 0.9MB/s中性 TG@jcnode
+  port: 443
+  server: 35.233.232.48
+  skip-cert-verify: true
+  sni: 35.233.232.48
+  sub_tag: R002-260618
+  tls: true
+  type: http
+  udp: true
+- type: vmess
+  server: 40.27.216.6
+  port: 11371
+  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
+  alterId: 0
+  cipher: auto
+  tls: true
+  servername: xmfhlpy.com
+  name: 🇺🇸美国US393 0.89MB/s中性 TG@jcnode
+- alterId: 0
+  cipher: auto
+  name: 🇺🇸美国US394 0.88MB/s纯净 TG@jcnode
+  port: 11371
+  server: 173.232.182.168
+  servername: xmfhlpy.com
+  tls: true
+  type: vmess
+  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
+- name: 🇺🇸美国US397 0.86MB/s危险 TG@jcnode
+  password: 'null'
+  port: 9002
+  server: 138.199.35.202
+  skip-cert-verify: true
+  sni: 138.199.35.202
+  tls: true
+  type: http
+  username: 'null'
+- client-fingerprint: chrome
+  encryption: none
+  name: 🇺🇸美国US399 0.85MB/s中性 TG@jcnode
+  network: ws
+  port: 8443
+  server: 144.225.6.170
+  servername: 5mnwt1op.pages.dev
+  tls: true
+  type: vless
+  udp: true
+  uuid: 4b861d6f-7b40-4be7-9364-f4afe9aa7d71
+  ws-opts:
+    headers:
+      Host: 5mnwt1op.pages.dev
+      User-Agent: Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML,
+        like Gecko) Chrome/60.0.3112.101 Safari/537.36
+    path: /4b861d6f-7b40-4be7-9364-f4afe9aa7d71?ed=2048
+  packet-encoding: xudp
+- name: 🇺🇸美国US400 0.83MB/s危险 TG@jcnode
+  password: ''
+  port: 9002
+  server: 138.199.35.219
+  skip-cert-verify: true
+  tls: true
+  type: http
+  udp: true
+  username: ''
+- name: 🇺🇸美国US402 0.82MB/s危险 TG@jcnode
+  password: ''
+  port: 443
+  server: 23.133.176.14
+  skip-cert-verify: true
+  tls: true
+  type: http
+  username: ''
+- name: 🇺🇸美国US403 0.81MB/s危险 TG@jcnode
+  password: 'null'
+  port: 443
+  server: 23.133.176.14
+  skip-cert-verify: true
+  sub_tag: K001-260618
+  tls: true
+  type: http
+  udp: true
+  username: 'null'
+- name: 🇺🇸美国US404 0.8MB/s危险 TG@jcnode
   password: 'null'
   port: 8090
   server: 24.142.229.178
@@ -1729,146 +3673,159 @@ proxies:
   udp: true
   username: 'null'
   x-toolall-mihomo: true
-- alpn:
-  - h3
-  auth_str: dongtaiwang.com
-  down: '55'
-  name: 🇺🇸美国US253 0.47MB/s危险 TG@jcnode
-  port: 20022
-  server: 137.175.82.41
+- name: 🇺🇸美国US406 0.78MB/s危险 TG@jcnode
+  port: 9002
+  server: 138.199.35.205
   skip-cert-verify: true
-  sni: bing.com
-  type: hysteria
-  up: '11'
-- name: 🇺🇸美国US255 0.45MB/s中性 TG@jcnode
-  password: ''
+  sub_tag: R002-260618
+  tls: true
+  type: http
+  udp: true
+  x-toolall-mihomo: true
+- name: 🇺🇸美国US408 0.77MB/s危险 TG@jcnode
+  password: 'null'
+  port: 9002
+  server: 138.199.35.195
+  skip-cert-verify: true
+  sni: 138.199.35.195
+  sub_tag: R002-260618
+  tls: true
+  type: http
+  udp: true
+  username: 'null'
+  x-toolall-mihomo: true
+- name: 🇺🇸美国US409 0.77MB/s危险 TG@jcnode
+  password: None
   port: 443
-  server: 162.217.114.50
+  server: 23.133.176.14
+  skip-cert-verify: true
+  sub_tag: P002-260618
+  tls: true
+  type: http
+  udp: true
+  x-toolall-mihomo: true
+- alterId: 0
+  cipher: auto
+  name: 🇺🇸美国US410 0.77MB/s纯净 TG@jcnode
+  port: 11371
+  server: 173.232.182.96
+  servername: xmfhlpy.com
+  skip-cert-verify: false
+  sni: xmfhlpy.com
+  tls: true
+  type: vmess
+  udp: true
+  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
+- name: 🇺🇸美国US411 0.77MB/s危险 TG@jcnode
+  password: None
+  port: 9002
+  server: 138.199.35.211
   skip-cert-verify: true
   tls: true
   type: http
-  username: ''
-- alpn:
-  - h3
-  auth-str: dongtaiwang.com
-  down: '20'
-  name: 🇺🇸美国US256 0.44MB/s危险 TG@jcnode
-  port: 20022
-  protocol: udp
-  server: 137.175.82.43
+  username: 'null'
+- alterId: 0
+  cipher: auto
+  country: 🇺🇸US
+  delay: 1217
+  h2-opts: {}
+  http-opts: {}
+  name: 🇺🇸美国US412 0.77MB/s中性 TG@jcnode
+  network: tcp
+  port: 11371
+  server: 40.27.216.78
   skip-cert-verify: true
-  type: hysteria
-  up: '20'
-  x-toolall-mihomo: true
-- type: vless
-  server: 104.17.155.135
-  port: 2096
-  uuid: 51a0af77-a60c-4d9b-81a4-f50e1b38d90b
-  encryption: none
-  packet-encoding: xudp
   tls: true
-  servername: alphefedo7865.pages.dev
-  client-fingerprint: chrome
-  network: ws
-  ws-opts:
-    path: /
-    headers:
-      Host: alphefedo7865.pages.dev
-  udp: true
-  name: 🇺🇸美国US290 测速未知中性 TG@jcnode
-- type: vless
-  server: 104.17.145.43
-  port: 2053
-  uuid: 51a0af77-a60c-4d9b-81a4-f50e1b38d90b
-  encryption: none
-  packet-encoding: xudp
+  type: vmess
+  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
+- name: 🇺🇸美国US413 0.76MB/s危险 TG@jcnode
+  password: 'null'
+  port: 9002
+  server: 138.199.35.205
+  skip-cert-verify: true
+  sub_tag: R002-260618
   tls: true
-  servername: alphefedo7865.pages.dev
-  client-fingerprint: chrome
-  network: ws
-  ws-opts:
-    path: /
-    headers:
-      Host: alphefedo7865.pages.dev
+  type: http
   udp: true
-  name: 🇺🇸美国US335 测速未知中性 TG@jcnode
-- name: 🇺🇸美国US346 测速未知危险 TG@jcnode
+  username: 'null'
+- name: 🇺🇸美国US414 0.75MB/s危险 TG@jcnode
   password: ''
   port: 9002
-  server: 138.199.35.199
+  server: 138.199.35.201
+  skip-cert-verify: true
+  sub_tag: R002-260618
+  tls: true
+  type: http
+  udp: true
+  username: ''
+- name: 🇺🇸美国US415 0.75MB/s危险 TG@jcnode
+  password: 'null'
+  port: 443
+  server: 23.133.176.14
   skip-cert-verify: true
   tls: true
   type: http
-  username: ''
-- type: vless
-  server: 104.17.145.43
-  port: 2096
-  uuid: 51a0af77-a60c-4d9b-81a4-f50e1b38d90b
-  encryption: none
-  packet-encoding: xudp
-  tls: true
-  servername: alphefedo7865.pages.dev
-  client-fingerprint: chrome
-  network: ws
-  ws-opts:
-    path: /
-    headers:
-      Host: alphefedo7865.pages.dev
   udp: true
-  name: 🇺🇸美国US405 测速未知中性 TG@jcnode
-- type: vless
-  server: 104.17.145.145
-  port: 8443
-  uuid: 51a0af77-a60c-4d9b-81a4-f50e1b38d90b
-  encryption: none
-  packet-encoding: xudp
+  username: 'null'
+- name: 🇺🇸美国US416 0.75MB/s危险 TG@jcnode
+  password: 'null'
+  port: 9002
+  server: 138.199.35.195
+  skip-cert-verify: true
   tls: true
-  servername: alphefedo7865.pages.dev
-  client-fingerprint: chrome
-  network: ws
-  ws-opts:
-    path: /
-    headers:
-      Host: alphefedo7865.pages.dev
-  udp: true
-  name: 🇺🇸美国US414 测速未知中性 TG@jcnode
-- type: vless
-  server: 104.17.155.135
-  port: 8443
-  uuid: 51a0af77-a60c-4d9b-81a4-f50e1b38d90b
-  encryption: none
-  packet-encoding: xudp
+  type: http
+  username: 'null'
+- name: 🇺🇸美国US417 0.74MB/s危险 TG@jcnode
+  password: 'null'
+  port: 9002
+  server: 138.199.35.197
+  skip-cert-verify: true
+  sni: 138.199.35.197
   tls: true
-  servername: alphefedo7865.pages.dev
-  client-fingerprint: chrome
-  network: ws
-  ws-opts:
-    path: /
-    headers:
-      Host: alphefedo7865.pages.dev
-  udp: true
-  name: 🇺🇸美国US418 测速未知中性 TG@jcnode
-- type: vless
-  server: 104.17.130.17
-  port: 8443
-  uuid: 51a0af77-a60c-4d9b-81a4-f50e1b38d90b
-  encryption: none
-  packet-encoding: xudp
+  type: http
+  username: 'null'
+- alterId: 0
+  cipher: auto
+  name: 🇺🇸美国US418 0.74MB/s中性 TG@jcnode
+  network: tcp
+  port: 11371
+  server: 40.27.216.6
+  servername: xmfhlpy.com
+  skip-cert-verify: false
   tls: true
-  servername: alphefedo7865.pages.dev
-  client-fingerprint: chrome
-  network: ws
-  ws-opts:
-    path: /
-    headers:
-      Host: alphefedo7865.pages.dev
+  type: vmess
   udp: true
-  name: 🇺🇸美国US460 测速未知中性 TG@jcnode
+  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
+  packet-encoding: xudp
+- name: 🇺🇸美国US420 0.69MB/s危险 TG@jcnode
+  port: 8090
+  server: 50.184.176.222
+  skip-cert-verify: true
+  sni: 50.184.176.222
+  sub_tag: R002-260618
+  tls: true
+  type: http
+  udp: true
+  x-toolall-mihomo: true
+- cipher: aes-256-gcm
+  delay: 621
+  name: 🇺🇸美国US421 0.68MB/s中性 TG@jcnode
+  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
+  port: 19999
+  server: 40.27.216.54
+  type: ss
+  udp: true
+- name: 🇺🇸美国US422 0.61MB/s危险 TG@jcnode
+  port: 443
+  server: 23.133.176.14
+  skip-cert-verify: true
+  tls: true
+  type: http
 - alpn:
   - h3
   auth-str: dongtaiwang.com
   down: '55'
-  name: 🇺🇸美国US462 测速未知危险 TG@jcnode
+  name: 🇺🇸美国US424 0.52MB/s危险 TG@jcnode
   password: dongtaiwang.com
   port: 20022
   server: 137.175.82.41
@@ -1879,236 +3836,163 @@ proxies:
   type: hysteria
   up: '11'
   x-toolall-mihomo: true
-- client-fingerprint: chrome
-  name: 🇺🇸美国US512 测速未知中性 TG@jcnode
-  network: ws
-  port: 2096
-  server: 104.17.138.73
-  servername: alphefedo7865.pages.dev
-  tls: true
-  type: vless
-  udp: true
-  uuid: 51a0af77-a60c-4d9b-81a4-f50e1b38d90b
-  ws-opts:
-    headers:
-      Host: alphefedo7865.pages.dev
-      User-Agent: Mozilla/5.0 (Windows NT 6.1) AppleWebKit/537.36 (KHTML, like Gecko)
-        Chrome/57.0.2987.133 Safari/537.36
-    path: /
-  packet-encoding: xudp
-- name: 🇺🇸美国US525 测速未知危险 TG@jcnode
-  port: 443
-  server: 137.175.22.41
+- name: 🇺🇸美国US427 0.48MB/s危险 TG@jcnode
+  port: 8090
+  server: 50.184.176.222
   skip-cert-verify: true
+  sni: 50.184.176.222
   sub_tag: R002-260618
   tls: true
   type: http
   udp: true
-  x-toolall-mihomo: true
-- client-fingerprint: chrome
-  name: 🇺🇸美国US534 测速未知中性 TG@jcnode
-  network: ws
-  port: 443
-  server: 141.98.41.28
-  servername: cj1-e06.pages.dev
-  tls: true
-  type: vless
-  udp: true
-  uuid: 9be9e1e4-d1fc-4423-b22d-cd07a4381acb
-  ws-opts:
-    headers:
-      Host: cj1-e06.pages.dev
-      User-Agent: Mozilla/5.0 (Windows NT 6.1; Win64; x64) AppleWebKit/537.36 (KHTML,
-        like Gecko) Chrome/70.0.3538.110 Safari/537.36
-    path: /?ed=2560fp=random
-  packet-encoding: xudp
-- name: 🇺🇸美国US552 测速未知危险 TG@jcnode
-  port: 443
-  server: 137.175.22.88
-  skip-cert-verify: true
-  sni: 137.175.22.88
-  sub_tag: R002-260618
-  tls: true
-  type: http
-  udp: true
-  x-toolall-mihomo: true
-- name: 🇺🇸美国US555 测速未知危险 TG@jcnode
-  password: 'null'
-  port: 443
-  server: fan.365747.xyz
-  skip-cert-verify: true
-  sni: fan.365747.xyz
-  tls: true
-  type: http
-  username: 'null'
-- type: vless
-  server: 104.17.145.145
-  port: 2096
-  uuid: 51a0af77-a60c-4d9b-81a4-f50e1b38d90b
-  encryption: none
-  packet-encoding: xudp
-  tls: true
-  servername: alphefedo7865.pages.dev
-  client-fingerprint: chrome
-  network: ws
-  ws-opts:
-    path: /
-    headers:
-      Host: alphefedo7865.pages.dev
-  udp: true
-  name: 🇺🇸美国US585 测速未知中性 TG@jcnode
-- type: vless
-  server: 104.17.145.43
-  port: 8443
-  uuid: 51a0af77-a60c-4d9b-81a4-f50e1b38d90b
-  encryption: none
-  packet-encoding: xudp
-  tls: true
-  servername: alphefedo7865.pages.dev
-  client-fingerprint: chrome
-  network: ws
-  ws-opts:
-    path: /
-    headers:
-      Host: alphefedo7865.pages.dev
-  udp: true
-  name: 🇺🇸美国US590 测速未知中性 TG@jcnode
-- type: vless
-  server: 104.17.145.145
-  port: 2053
-  uuid: 51a0af77-a60c-4d9b-81a4-f50e1b38d90b
-  encryption: none
-  packet-encoding: xudp
-  tls: true
-  servername: alphefedo7865.pages.dev
-  client-fingerprint: chrome
-  network: ws
-  ws-opts:
-    path: /
-    headers:
-      Host: alphefedo7865.pages.dev
-  udp: true
-  name: 🇺🇸美国US608 测速未知中性 TG@jcnode
 - alpn:
   - h3
   auth_str: dongtaiwang.com
   down: '20'
-  name: 🇺🇸美国US629 测速未知危险 TG@jcnode
+  name: 🇺🇸美国US428 0.47MB/s危险 TG@jcnode
   port: 20022
   server: 137.175.82.42
   skip-cert-verify: true
   sni: bing.com
   type: hysteria
   up: '20'
-- name: 🇺🇸美国US641 测速未知 TG@jcnode
-  password: tta09q3b
-  port: 62000
-  server: 23.230.200.136
+- name: 🇺🇸美国US429 0.46MB/s危险 TG@jcnode
+  password: None
+  port: 9002
+  server: 138.199.35.219
   skip-cert-verify: true
-  type: socks5
-  username: uqywawrz
-- name: 🇺🇸美国US653 测速未知危险 TG@jcnode
-  port: 443
-  server: 137.175.22.40
-  skip-cert-verify: true
-  sub_tag: R002-260618
   tls: true
   type: http
-  udp: true
-  x-toolall-mihomo: true
-- type: vless
-  server: 104.17.130.17
-  port: 2096
-  uuid: 51a0af77-a60c-4d9b-81a4-f50e1b38d90b
-  encryption: none
-  packet-encoding: xudp
-  tls: true
-  servername: alphefedo7865.pages.dev
-  client-fingerprint: chrome
-  network: ws
-  ws-opts:
-    path: /
-    headers:
-      Host: alphefedo7865.pages.dev
-  udp: true
-  name: 🇺🇸美国US686 测速未知中性 TG@jcnode
-- name: 🇺🇸美国US696 测速未知危险 TG@jcnode
-  port: 443
-  server: 23.133.176.14
-  skip-cert-verify: true
-  sub_tag: R002-260618
-  tls: true
-  type: http
-  udp: true
-- name: 🇺🇸美国US727 测速未知中性 TG@jcnode
-  password: 78745ba8-bdb1-40bb-a0cb-8b9b0df6c9ad
-  port: 26558
-  server: see.dongliyun.click
-  skip-cert-verify: true
-  type: anytls
-  udp: true
-- name: 🇺🇸美国US774 测速未知危险 TG@jcnode
-  password: 'null'
-  port: 443
-  server: 23.133.176.14
-  skip-cert-verify: true
-  sub_tag: K001-260618
-  tls: true
-  type: http
-  udp: true
   username: 'null'
-- client-fingerprint: random
-  name: 🇺🇸美国US783 测速未知中性 TG@jcnode
-  network: ws
-  port: 443
-  server: 64.176.230.50
-  servername: cj1-e06.pages.dev
+- client-fingerprint: chrome
+  flow: xtls-rprx-vision
+  name: 🇺🇸美国US430 0.46MB/s中性 TG@jcnode
+  network: tcp
+  port: 52014
+  reality-opts:
+    public-key: JUkCK2CiHZ92Em3r49FEwQ8HXflDOnPXYWnrSmDG22s
+    short-id: d4b7e8c1a9f2b3e5
+  server: 185.155.103.7
+  servername: cloudflare.com
   tls: true
   type: vless
   udp: true
-  uuid: 9be9e1e4-d1fc-4423-b22d-cd07a4381acb
-  ws-opts:
-    headers:
-      Host: cj1-e06.pages.dev
-      User-Agent: Mozilla/5.0 (Windows NT 10.0) AppleWebKit/537.36 (KHTML, like Gecko)
-        Chrome/70.0.3538.67 Safari/537.36
-    path: /?ed=2560
+  uuid: 652c1a22-1b2a-42f0-8b01-16de5ca99da3
   packet-encoding: xudp
-- client-fingerprint: random
-  encryption: none
-  name: 🇺🇸美国US791 测速未知中性 TG@jcnode
-  network: ws
-  port: 443
-  server: 155.103.71.111
-  servername: cj1-e06.pages.dev
+- name: 🇺🇸美国US431 0.46MB/s危险 TG@jcnode
+  port: 8090
+  server: 50.184.176.222
+  skip-cert-verify: true
+  sni: 50.184.176.222
   tls: true
-  type: vless
+  type: http
+- name: 🇺🇸美国US432 0.45MB/s中性 TG@jcnode
+  password: ''
+  port: 443
+  server: 162.217.114.50
+  skip-cert-verify: true
+  tls: true
+  type: http
+  username: ''
+- name: 🇺🇸美国US433 0.44MB/s中性 TG@jcnode
+  port: 443
+  server: 35.233.232.48
+  skip-cert-verify: true
+  sni: 35.233.232.48
+  tls: true
+  type: http
+- name: 🇺🇸美国US434 0.43MB/s危险 TG@jcnode
+  port: 443
+  server: 23.133.176.14
+  skip-cert-verify: true
+  sub_tag: R002-260618
+  tls: true
+  type: http
   udp: true
-  uuid: 9be9e1e4-d1fc-4423-b22d-cd07a4381acb
-  ws-opts:
-    headers:
-      Host: cj1-e06.pages.dev
-      User-Agent: Mozilla/5.0 (Windows NT 10.0; WOW64) AppleWebKit/537.36 (KHTML,
-        like Gecko) Chrome/70.0.3538.102 Safari/537.36
-    path: /?ed=2560
-  packet-encoding: xudp
+- name: 🇺🇸美国US435 0.42MB/s危险 TG@jcnode
+  port: 443
+  server: 24.225.10.211
+  skip-cert-verify: true
+  tls: true
+  type: http
+- name: 🇺🇸美国US444 测速未知危险 TG@jcnode
+  password: ''
+  port: 443
+  server: fan.365747.xyz
+  skip-cert-verify: true
+  tls: true
+  type: http
+  username: ''
+- name: 🇺🇸美国US447 测速未知危险 TG@jcnode
+  port: 443
+  server: 38.28.185.166
+  skip-cert-verify: true
+  sub_tag: R002-260618
+  tls: true
+  type: http
+  udp: true
+- name: 🇺🇸美国US453 测速未知危险 TG@jcnode
+  password: ''
+  port: 443
+  server: 137.175.22.45
+  skip-cert-verify: true
+  tls: true
+  type: http
+  username: ''
 - type: vless
-  server: 104.18.33.250
-  port: 2096
-  uuid: 51a0af77-a60c-4d9b-81a4-f50e1b38d90b
+  server: 104.17.145.43
+  port: 443
+  uuid: bf20cf5a-30c1-4022-9bcb-ba798ad51531
   encryption: none
   packet-encoding: xudp
   tls: true
-  servername: alphefedo7865.pages.dev
+  servername: wallweb7.pages.dev
   client-fingerprint: chrome
   network: ws
   ws-opts:
     path: /
     headers:
-      Host: alphefedo7865.pages.dev
+      Host: wallweb7.pages.dev
   udp: true
-  name: 🇺🇸美国US823 测速未知中性 TG@jcnode
-- name: 🇺🇸美国US878 测速未知危险 TG@jcnode
+  name: 🇺🇸美国US480 测速未知中性 TG@jcnode
+- alpn:
+  - h3
+  auth-str: dongtaiwang.com
+  down: '20'
+  name: 🇺🇸美国US489 测速未知危险 TG@jcnode
+  port: 20022
+  server: 137.175.82.42
+  skip-cert-verify: true
+  type: hysteria
+  up: '20'
+  x-toolall-mihomo: true
+- alpn:
+  - h3
+  auth_str: dongtaiwang.com
+  down: '55'
+  name: 🇺🇸美国US499 测速未知危险 TG@jcnode
+  port: 20022
+  server: 137.175.82.44
+  skip-cert-verify: true
+  sni: bing.com
+  type: hysteria
+  up: '11'
+- client-fingerprint: random
+  flow: xtls-rprx-vision
+  name: 🇺🇸美国US515 测速未知纯净 TG@jcnode
+  port: 52014
+  reality-opts:
+    public-key: JUkCK2CiHZ92Em3r49FEwQ8HXflDOnPXYWnrSmDG22s
+    short-id: d4b7e8c1a9f2b3e5
+  server: 173.232.182.169
+  servername: cloudflare.com
+  skip-cert-verify: false
+  sni: cloudflare.com
+  tls: true
+  type: vless
+  udp: true
+  uuid: 652c1a22-1b2a-42f0-8b01-16de5ca99da3
+- name: 🇺🇸美国US516 测速未知危险 TG@jcnode
   port: 443
   server: 38.28.185.247
   skip-cert-verify: true
@@ -2117,46 +4001,268 @@ proxies:
   type: http
   udp: true
   x-toolall-mihomo: true
-- name: 🇺🇸美国US879 测速未知中性 TG@jcnode
+- name: 🇺🇸美国US520 测速未知危险 TG@jcnode
   port: 443
-  server: 35.233.232.48
+  server: 137.175.22.40
   skip-cert-verify: true
-  sni: 35.233.232.48
+  sub_tag: R002-260618
   tls: true
   type: http
-- client-fingerprint: random
-  encryption: none
-  name: 🇺🇸美国US883 测速未知中性 TG@jcnode
+  udp: true
+- alpn:
+  - h3
+  auth-str: dongtaiwang.com
+  down: '20'
+  name: 🇺🇸美国US521 测速未知危险 TG@jcnode
+  port: 20022
+  protocol: udp
+  server: 137.175.82.43
+  skip-cert-verify: true
+  type: hysteria
+  up: '20'
+  x-toolall-mihomo: true
+- alpn:
+  - h3
+  auth-str: dongtaiwang.com
+  down: '55'
+  name: 🇺🇸美国US554 测速未知危险 TG@jcnode
+  port: 20022
+  protocol: udp
+  server: 137.175.82.44
+  skip-cert-verify: true
+  type: hysteria
+  up: '11'
+  x-toolall-mihomo: true
+- alpn:
+  - h3
+  auth-str: dongtaiwang.com
+  down: '55'
+  name: 🇺🇸美国US568 测速未知危险 TG@jcnode
+  port: 20022
+  protocol: udp
+  server: 137.175.82.41
+  skip-cert-verify: true
+  type: hysteria
+  up: '11'
+  x-toolall-mihomo: true
+- client-fingerprint: chrome
+  name: 🇺🇸美国US572 测速未知中性 TG@jcnode
   network: ws
   port: 443
-  server: 23.165.105.160
-  servername: cj1-e06.pages.dev
+  server: 104.17.147.22
+  servername: wallweb7.pages.dev
   tls: true
   type: vless
   udp: true
-  uuid: 9be9e1e4-d1fc-4423-b22d-cd07a4381acb
+  uuid: bf20cf5a-30c1-4022-9bcb-ba798ad51531
   ws-opts:
     headers:
-      Host: cj1-e06.pages.dev
-      User-Agent: Mozilla/5.0 (Windows NT 6.1; Win64; x64) AppleWebKit/537.36 (KHTML,
-        like Gecko) Chrome/56.0.2924.87 Safari/537.36
+      Host: wallweb7.pages.dev
+      User-Agent: Mozilla/5.0 (Windows NT 6.1) AppleWebKit/537.36 (KHTML, like Gecko)
+        Chrome/68.0.3440.106 Safari/537.36
     path: /
   packet-encoding: xudp
-- name: 🇺🇸美国US887 测速未知危险 TG@jcnode
+- name: 🇺🇸美国US595 测速未知危险 TG@jcnode
+  password: ''
   port: 443
-  server: fan.226278.xyz
+  server: 137.175.22.98
+  skip-cert-verify: true
   tls: true
   type: http
-- name: 🇺🇸美国US890 测速未知危险 TG@jcnode
+  username: ''
+- name: 🇺🇸美国US596 测速未知危险 TG@jcnode
+  port: 443
+  server: fan.596189.xyz
+  sni: fan.596189.xyz
+  sub_tag: R002-260618
+  tls: true
+  type: http
+  udp: true
+  username: bnVsbDpudWxs
+- client-fingerprint: chrome
+  name: 🇺🇸美国US597 测速未知中性 TG@jcnode
+  network: ws
+  packet-encoding: xudp
+  port: 443
+  server: 104.17.147.22
+  servername: wallweb7.pages.dev
+  sub_tag: M003-260806
+  tls: true
+  type: vless
+  udp: true
+  uuid: bf20cf5a-30c1-4022-9bcb-ba798ad51531
+  ws-opts:
+    headers:
+      Host: wallweb7.pages.dev
+      User-Agent: Mozilla/5.0 (Windows NT 6.1; Win64; x64) AppleWebKit/537.36 (KHTML,
+        like Gecko) Chrome/65.0.3325.181 Safari/537.36
+    path: /
+- name: 🇺🇸美国US603 测速未知危险 TG@jcnode
   password: 'null'
   port: 443
-  server: 38.28.193.188
+  server: 23.133.176.14
   skip-cert-verify: true
+  sni: 23.133.176.14
   tls: true
   type: http
   username: 'null'
 - client-fingerprint: chrome
-  name: 🇺🇸美国US896 测速未知纯净 TG@jcnode
+  flow: xtls-rprx-vision
+  name: 🇺🇸美国US605 测速未知中性 TG@jcnode
+  network: tcp
+  port: 10105
+  reality-opts:
+    public-key: o1D-9s7_1YruUbZCI-n-Js0ajm8tRhg7Z7OY0UOlKDg
+    short-id: c6c33208
+  server: r9g4vj23e.szf-1ebtukit4v5o-node.552213.xyz
+  servername: makona.is
+  tls: true
+  type: vless
+  udp: true
+  uuid: a7c5d30b-ce9b-4e34-b5cb-66f8308790ef
+  packet-encoding: xudp
+- type: ss
+  server: 40.27.216.27
+  port: 19999
+  cipher: aes-256-gcm
+  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
+  name: 🇺🇸美国US629 测速未知中性 TG@jcnode
+- name: 🇺🇸美国US646 测速未知危险 TG@jcnode
+  port: 8090
+  server: 209.148.53.153
+  skip-cert-verify: true
+  tls: true
+  type: http
+- alpn:
+  - h3
+  auth-str: dongtaiwang.com
+  down: '20'
+  name: 🇺🇸美国US652 测速未知危险 TG@jcnode
+  password: dongtaiwang.com
+  port: 20022
+  server: 137.175.82.42
+  servername: bing.com
+  skip-cert-verify: true
+  sni: bing.com
+  tls: true
+  type: hysteria
+  up: '20'
+  x-toolall-mihomo: true
+- name: 🇺🇸美国US658 测速未知危险 TG@jcnode
+  port: 443
+  server: fan.596189.xyz
+  tls: true
+  type: http
+  username: bnVsbDpudWxs
+- type: ss
+  server: 40.27.216.54
+  port: 19999
+  cipher: aes-256-gcm
+  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
+  name: 🇺🇸美国US666 测速未知中性 TG@jcnode
+- cipher: aes-256-gcm
+  name: 🇺🇸美国US669 测速未知中性 TG@jcnode
+  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
+  port: 19999
+  server: 185.155.103.209
+  type: ss
+  udp: true
+- name: 🇺🇸美国US676 测速未知纯净 TG@jcnode
+  password: ''
+  port: 8443
+  server: 45.145.73.240
+  skip-cert-verify: true
+  tls: true
+  type: http
+  username: ''
+- client-fingerprint: chrome
+  flow: xtls-rprx-vision
+  name: 🇺🇸美国US684 测速未知中性 TG@jcnode
+  port: 52014
+  reality-opts:
+    public-key: JUkCK2CiHZ92Em3r49FEwQ8HXflDOnPXYWnrSmDG22s
+    short-id: d4b7e8c1a9f2b3e5
+  server: 40.27.216.79
+  servername: cloudflare.com
+  skip-cert-verify: false
+  sni: cloudflare.com
+  tls: true
+  type: vless
+  udp: true
+  uuid: 652c1a22-1b2a-42f0-8b01-16de5ca99da3
+- client-fingerprint: chrome
+  encryption: none
+  name: 🇺🇸美国US702 测速未知中性 TG@jcnode
+  network: ws
+  port: 443
+  server: 144.202.123.69
+  servername: byyzz.pages.dev
+  tls: true
+  type: vless
+  udp: true
+  uuid: 0c492b73-98de-4ad2-bbe9-eb25661d17ac
+  ws-opts:
+    headers:
+      Host: byyzz.pages.dev
+      User-Agent: Mozilla/5.0 (Windows NT 6.0; Win64; x64) AppleWebKit/537.36 (KHTML,
+        like Gecko) Chrome/60.0.3112.90 Safari/537.36
+    path: /?proxyip=proxyip.oracle.cmliussss.net
+  packet-encoding: xudp
+- cipher: aes-256-gcm
+  name: 🇺🇸美国US713 测速未知中性 TG@jcnode
+  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
+  port: 19999
+  server: 62.169.132.9
+  sub_tag: Anonymous-Multi
+  type: ss
+  udp: true
+- cipher: aes-256-gcm
+  name: 🇺🇸美国US716 测速未知中性 TG@jcnode
+  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
+  port: 19999
+  server: 40.27.216.45
+  type: ss
+  udp: true
+- client-fingerprint: chrome
+  flow: xtls-rprx-vision
+  name: 🇺🇸美国US748 测速未知中性 TG@jcnode
+  network: tcp
+  port: 10105
+  reality-opts:
+    public-key: o1D-9s7_1YruUbZCI-n-Js0ajm8tRhg7Z7OY0UOlKDg
+    short-id: c6c33208
+  server: 70hdi71te.szf-1ebtukit4v5o-node.552213.xyz
+  servername: makona.is
+  tls: true
+  type: vless
+  udp: true
+  uuid: a7c5d30b-ce9b-4e34-b5cb-66f8308790ef
+  packet-encoding: xudp
+- name: 🇺🇸美国US757 测速未知危险 TG@jcnode
+  port: 443
+  server: 38.28.185.166
+  skip-cert-verify: true
+  tls: true
+  type: http
+- name: 🇺🇸美国US763 测速未知危险 TG@jcnode
+  port: 443
+  server: 38.28.193.39
+  skip-cert-verify: true
+  sni: 38.28.193.39
+  tls: true
+  type: http
+- alterId: 0
+  cipher: auto
+  name: 🇺🇸美国US767 测速未知中性 TG@jcnode
+  port: 11371
+  server: 185.155.103.6
+  servername: xmfhlpy.com
+  skip-cert-verify: true
+  tls: true
+  type: vmess
+  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
+- client-fingerprint: chrome
+  name: 🇺🇸美国US768 测速未知纯净 TG@jcnode
   network: raw
   port: 443
   server: 216.167.115.108
@@ -2166,27 +4272,52 @@ proxies:
   udp: true
   uuid: 3fa19440-0e1f-468d-ba4b-fcc5f08d4573
   packet-encoding: xudp
-- client-fingerprint: firefox
-  name: 🇺🇸美国US898 测速未知中性 TG@jcnode
+- type: vmess
+  server: 40.27.216.78
+  port: 11371
+  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
+  alterId: 0
+  cipher: auto
+  tls: true
+  servername: xmfhlpy.com
+  name: 🇺🇸美国US770 测速未知中性 TG@jcnode
+- client-fingerprint: chrome
+  flow: xtls-rprx-vision
+  name: 🇺🇸美国US772 测速未知中性 TG@jcnode
   network: tcp
-  port: 443
+  port: 10105
   reality-opts:
-    public-key: tuLBt4v2Pt7rkiijfn6gDpOuAdtahtG6RaF3zqYtZzk
-    short-id: 3dcc6404ece5a71c
-  server: 79.182.72.72
-  servername: 05e8cdt.us17.tidalnest.shop
+    public-key: o1D-9s7_1YruUbZCI-n-Js0ajm8tRhg7Z7OY0UOlKDg
+    short-id: c6c33208
+  server: whfnd6vre.szf-1ebtukit4v5o-node.552213.xyz
+  servername: makona.is
   tls: true
   type: vless
   udp: true
-  uuid: cd4d6821-8096-4f63-b853-9e587d72dadc
+  uuid: a7c5d30b-ce9b-4e34-b5cb-66f8308790ef
   packet-encoding: xudp
-- name: 🇺🇸美国US901 测速未知危险 TG@jcnode
+- client-fingerprint: chrome
+  flow: xtls-rprx-vision
+  name: 🇺🇸美国US787 测速未知中性 TG@jcnode
+  network: tcp
+  port: 52014
+  reality-opts:
+    public-key: JUkCK2CiHZ92Em3r49FEwQ8HXflDOnPXYWnrSmDG22s
+    short-id: d4b7e8c1a9f2b3e5
+  server: 40.27.216.52
+  servername: cloudflare.com
+  tls: true
+  type: vless
+  udp: true
+  uuid: 652c1a22-1b2a-42f0-8b01-16de5ca99da3
+  packet-encoding: xudp
+- name: 🇺🇸美国US788 测速未知危险 TG@jcnode
   port: 443
-  server: 38.28.185.166
+  server: 38.28.193.188
   skip-cert-verify: true
   tls: true
   type: http
-- name: 🇺🇸美国US929 测速未知危险 TG@jcnode
+- name: 🇺🇸美国US789 测速未知危险 TG@jcnode
   port: 443
   server: fan.226278.xyz
   sni: fan.226278.xyz
@@ -2194,7 +4325,12 @@ proxies:
   tls: true
   type: http
   udp: true
-  x-toolall-mihomo: true
+- name: 🇺🇸美国US790 测速未知危险 TG@jcnode
+  port: 443
+  server: 38.28.193.71
+  skip-cert-verify: true
+  tls: true
+  type: http
 proxy-groups:
 - name: ☁️ 代理选择
   type: select
@@ -2205,464 +4341,842 @@ proxy-groups:
   type: select
   proxies:
   - 🇺🇸 美国自动
-  - 🇺🇸美国US002 2.27MB/s纯净 TG@jcnode
-  - 🇺🇸美国US003 2.27MB/s纯净 TG@jcnode
-  - 🇺🇸美国US004 2.21MB/s纯净 TG@jcnode
-  - 🇺🇸美国US005 2.21MB/s纯净 TG@jcnode
-  - 🇺🇸美国US010 2.04MB/s危险 TG@jcnode
-  - 🇺🇸美国US014 2MB/s纯净 TG@jcnode
-  - 🇺🇸美国US015 1.99MB/s危险 TG@jcnode
-  - 🇺🇸美国US017 1.95MB/s纯净 TG@jcnode
-  - 🇺🇸美国US018 1.95MB/s危险 TG@jcnode
-  - 🇺🇸美国US019 1.95MB/s危险 TG@jcnode
-  - 🇺🇸美国US021 1.94MB/s危险 TG@jcnode
-  - 🇺🇸美国US023 1.94MB/s危险 TG@jcnode
-  - 🇺🇸美国US024 1.93MB/s危险 TG@jcnode
-  - 🇺🇸美国US026 1.9MB/s危险 TG@jcnode
-  - 🇺🇸美国US027 1.89MB/s纯净 TG@jcnode
-  - 🇺🇸美国US028 1.89MB/s危险 TG@jcnode
-  - 🇺🇸美国US029 1.88MB/s危险 TG@jcnode
-  - 🇺🇸美国US030 1.86MB/s危险 TG@jcnode
-  - 🇺🇸美国US031 1.86MB/s危险 TG@jcnode
-  - 🇺🇸美国US032 1.85MB/s危险 TG@jcnode
-  - 🇺🇸美国US033 1.85MB/s危险 TG@jcnode
-  - 🇺🇸美国US034 1.84MB/s危险 TG@jcnode
-  - 🇺🇸美国US035 1.84MB/s危险 TG@jcnode
-  - 🇺🇸美国US037 1.83MB/s危险 TG@jcnode
-  - 🇺🇸美国US038 1.83MB/s危险 TG@jcnode
-  - 🇺🇸美国US039 1.83MB/s危险 TG@jcnode
-  - 🇺🇸美国US040 1.83MB/s危险 TG@jcnode
-  - 🇺🇸美国US041 1.83MB/s危险 TG@jcnode
-  - 🇺🇸美国US042 1.82MB/s危险 TG@jcnode
-  - 🇺🇸美国US043 1.82MB/s危险 TG@jcnode
-  - 🇺🇸美国US044 1.82MB/s危险 TG@jcnode
-  - 🇺🇸美国US045 1.82MB/s危险 TG@jcnode
-  - 🇺🇸美国US046 1.82MB/s危险 TG@jcnode
-  - 🇺🇸美国US047 1.82MB/s危险 TG@jcnode
-  - 🇺🇸美国US048 1.82MB/s危险 TG@jcnode
-  - 🇺🇸美国US049 1.81MB/s危险 TG@jcnode
-  - 🇺🇸美国US050 1.81MB/s危险 TG@jcnode
-  - 🇺🇸美国US051 1.81MB/s危险 TG@jcnode
-  - 🇺🇸美国US052 1.8MB/s危险 TG@jcnode
-  - 🇺🇸美国US053 1.8MB/s危险 TG@jcnode
-  - 🇺🇸美国US054 1.8MB/s危险 TG@jcnode
-  - 🇺🇸美国US056 1.79MB/s危险 TG@jcnode
-  - 🇺🇸美国US057 1.79MB/s危险 TG@jcnode
-  - 🇺🇸美国US058 1.78MB/s危险 TG@jcnode
-  - 🇺🇸美国US060 1.78MB/s危险 TG@jcnode
-  - 🇺🇸美国US061 1.77MB/s危险 TG@jcnode
-  - 🇺🇸美国US063 1.76MB/s危险 TG@jcnode
-  - 🇺🇸美国US064 1.76MB/s危险 TG@jcnode
-  - 🇺🇸美国US065 1.76MB/s危险 TG@jcnode
-  - 🇺🇸美国US066 1.75MB/s危险 TG@jcnode
-  - 🇺🇸美国US067 1.75MB/s危险 TG@jcnode
-  - 🇺🇸美国US068 1.75MB/s危险 TG@jcnode
-  - 🇺🇸美国US069 1.75MB/s危险 TG@jcnode
-  - 🇺🇸美国US070 1.75MB/s纯净 TG@jcnode
-  - 🇺🇸美国US071 1.75MB/s危险 TG@jcnode
-  - 🇺🇸美国US072 1.75MB/s危险 TG@jcnode
-  - 🇺🇸美国US073 1.75MB/s危险 TG@jcnode
-  - 🇺🇸美国US074 1.74MB/s危险 TG@jcnode
-  - 🇺🇸美国US075 1.74MB/s危险 TG@jcnode
-  - 🇺🇸美国US076 1.74MB/s危险 TG@jcnode
-  - 🇺🇸美国US077 1.74MB/s危险 TG@jcnode
-  - 🇺🇸美国US078 1.74MB/s危险 TG@jcnode
-  - 🇺🇸美国US079 1.73MB/s危险 TG@jcnode
-  - 🇺🇸美国US080 1.73MB/s危险 TG@jcnode
-  - 🇺🇸美国US081 1.72MB/s危险 TG@jcnode
-  - 🇺🇸美国US082 1.72MB/s危险 TG@jcnode
-  - 🇺🇸美国US083 1.72MB/s危险 TG@jcnode
-  - 🇺🇸美国US084 1.72MB/s危险 TG@jcnode
-  - 🇺🇸美国US085 1.72MB/s危险 TG@jcnode
+  - 🇺🇸美国US001 2.44MB/s中性 TG@jcnode
+  - 🇺🇸美国US002 2.42MB/s纯净 TG@jcnode
+  - 🇺🇸美国US003 2.34MB/s纯净 TG@jcnode
+  - 🇺🇸美国US004 2.32MB/s中性 TG@jcnode
+  - 🇺🇸美国US005 2.3MB/s纯净 TG@jcnode
+  - 🇺🇸美国US006 2.27MB/s纯净 TG@jcnode
+  - 🇺🇸美国US007 2.18MB/s纯净 TG@jcnode
+  - 🇺🇸美国US008 2.18MB/s中性 TG@jcnode
+  - 🇺🇸美国US009 2.18MB/s纯净 TG@jcnode
+  - 🇺🇸美国US010 2.12MB/s纯净 TG@jcnode
+  - 🇺🇸美国US011 2.12MB/s纯净 TG@jcnode
+  - 🇺🇸美国US012 2.11MB/s纯净 TG@jcnode
+  - 🇺🇸美国US013 2.08MB/s纯净 TG@jcnode
+  - 🇺🇸美国US014 2.05MB/s纯净 TG@jcnode
+  - 🇺🇸美国US017 2MB/s纯净 TG@jcnode
+  - 🇺🇸美国US018 1.99MB/s纯净 TG@jcnode
+  - 🇺🇸美国US019 1.99MB/s纯净 TG@jcnode
+  - 🇺🇸美国US020 1.99MB/s中性 TG@jcnode
+  - 🇺🇸美国US021 1.98MB/s纯净 TG@jcnode
+  - 🇺🇸美国US022 1.98MB/s纯净 TG@jcnode
+  - 🇺🇸美国US024 1.98MB/s纯净 TG@jcnode
+  - 🇺🇸美国US025 1.96MB/s纯净 TG@jcnode
+  - 🇺🇸美国US026 1.95MB/s纯净 TG@jcnode
+  - 🇺🇸美国US027 1.95MB/s纯净 TG@jcnode
+  - 🇺🇸美国US028 1.95MB/s纯净 TG@jcnode
+  - 🇺🇸美国US029 1.95MB/s纯净 TG@jcnode
+  - 🇺🇸美国US030 1.94MB/s纯净 TG@jcnode
+  - 🇺🇸美国US031 1.93MB/s纯净 TG@jcnode
+  - 🇺🇸美国US032 1.93MB/s纯净 TG@jcnode
+  - 🇺🇸美国US033 1.92MB/s有风险 TG@jcnode
+  - 🇺🇸美国US034 1.9MB/s纯净 TG@jcnode
+  - 🇺🇸美国US035 1.9MB/s纯净 TG@jcnode
+  - 🇺🇸美国US036 1.9MB/s纯净 TG@jcnode
+  - 🇺🇸美国US037 1.9MB/s纯净 TG@jcnode
+  - 🇺🇸美国US038 1.89MB/s纯净 TG@jcnode
+  - 🇺🇸美国US039 1.88MB/s纯净 TG@jcnode
+  - 🇺🇸美国US040 1.88MB/s纯净 TG@jcnode
+  - 🇺🇸美国US041 1.88MB/s纯净 TG@jcnode
+  - 🇺🇸美国US042 1.88MB/s纯净 TG@jcnode
+  - 🇺🇸美国US044 1.86MB/s纯净 TG@jcnode
+  - 🇺🇸美国US045 1.86MB/s中性 TG@jcnode
+  - 🇺🇸美国US046 1.86MB/s纯净 TG@jcnode
+  - 🇺🇸美国US047 1.86MB/s纯净 TG@jcnode
+  - 🇺🇸美国US048 1.86MB/s纯净 TG@jcnode
+  - 🇺🇸美国US049 1.85MB/s危险 TG@jcnode
+  - 🇺🇸美国US050 1.85MB/s纯净 TG@jcnode
+  - 🇺🇸美国US051 1.85MB/s纯净 TG@jcnode
+  - 🇺🇸美国US052 1.84MB/s纯净 TG@jcnode
+  - 🇺🇸美国US053 1.83MB/s中性 TG@jcnode
+  - 🇺🇸美国US054 1.83MB/s纯净 TG@jcnode
+  - 🇺🇸美国US056 1.82MB/s纯净 TG@jcnode
+  - 🇺🇸美国US057 1.81MB/s中性 TG@jcnode
+  - 🇺🇸美国US058 1.81MB/s纯净 TG@jcnode
+  - 🇺🇸美国US059 1.8MB/s纯净 TG@jcnode
+  - 🇺🇸美国US060 1.8MB/s纯净 TG@jcnode
+  - 🇺🇸美国US061 1.8MB/s纯净 TG@jcnode
+  - 🇺🇸美国US062 1.79MB/s纯净 TG@jcnode
+  - 🇺🇸美国US063 1.79MB/s纯净 TG@jcnode
+  - 🇺🇸美国US064 1.79MB/s纯净 TG@jcnode
+  - 🇺🇸美国US065 1.79MB/s纯净 TG@jcnode
+  - 🇺🇸美国US066 1.78MB/s纯净 TG@jcnode
+  - 🇺🇸美国US067 1.78MB/s纯净 TG@jcnode
+  - 🇺🇸美国US068 1.78MB/s危险 TG@jcnode
+  - 🇺🇸美国US069 1.78MB/s危险 TG@jcnode
+  - 🇺🇸美国US070 1.78MB/s纯净 TG@jcnode
+  - 🇺🇸美国US071 1.77MB/s纯净 TG@jcnode
+  - 🇺🇸美国US072 1.76MB/s纯净 TG@jcnode
+  - 🇺🇸美国US073 1.75MB/s中性 TG@jcnode
+  - 🇺🇸美国US074 1.75MB/s危险 TG@jcnode
+  - 🇺🇸美国US075 1.75MB/s纯净 TG@jcnode
+  - 🇺🇸美国US077 1.74MB/s纯净 TG@jcnode
+  - 🇺🇸美国US078 1.74MB/s纯净 TG@jcnode
+  - 🇺🇸美国US079 1.74MB/s纯净 TG@jcnode
+  - 🇺🇸美国US080 1.74MB/s中性 TG@jcnode
+  - 🇺🇸美国US081 1.74MB/s纯净 TG@jcnode
+  - 🇺🇸美国US082 1.73MB/s危险 TG@jcnode
+  - 🇺🇸美国US083 1.73MB/s纯净 TG@jcnode
+  - 🇺🇸美国US084 1.72MB/s纯净 TG@jcnode
   - 🇺🇸美国US086 1.72MB/s纯净 TG@jcnode
-  - 🇺🇸美国US087 1.72MB/s危险 TG@jcnode
-  - 🇺🇸美国US088 1.72MB/s危险 TG@jcnode
-  - 🇺🇸美国US089 1.71MB/s危险 TG@jcnode
-  - 🇺🇸美国US090 1.71MB/s危险 TG@jcnode
-  - 🇺🇸美国US091 1.71MB/s危险 TG@jcnode
+  - 🇺🇸美国US087 1.72MB/s纯净 TG@jcnode
+  - 🇺🇸美国US088 1.71MB/s纯净 TG@jcnode
+  - 🇺🇸美国US090 1.7MB/s危险 TG@jcnode
+  - 🇺🇸美国US091 1.7MB/s纯净 TG@jcnode
   - 🇺🇸美国US092 1.7MB/s纯净 TG@jcnode
-  - 🇺🇸美国US093 1.7MB/s危险 TG@jcnode
-  - 🇺🇸美国US094 1.7MB/s危险 TG@jcnode
-  - 🇺🇸美国US095 1.7MB/s危险 TG@jcnode
-  - 🇺🇸美国US096 1.7MB/s危险 TG@jcnode
-  - 🇺🇸美国US097 1.7MB/s危险 TG@jcnode
-  - 🇺🇸美国US098 1.7MB/s危险 TG@jcnode
-  - 🇺🇸美国US099 1.7MB/s危险 TG@jcnode
-  - 🇺🇸美国US100 1.7MB/s危险 TG@jcnode
-  - 🇺🇸美国US101 1.7MB/s危险 TG@jcnode
-  - 🇺🇸美国US102 1.7MB/s危险 TG@jcnode
-  - 🇺🇸美国US103 1.69MB/s危险 TG@jcnode
-  - 🇺🇸美国US104 1.69MB/s危险 TG@jcnode
-  - 🇺🇸美国US105 1.69MB/s危险 TG@jcnode
-  - 🇺🇸美国US106 1.69MB/s危险 TG@jcnode
+  - 🇺🇸美国US094 1.7MB/s中性 TG@jcnode
+  - 🇺🇸美国US095 1.7MB/s纯净 TG@jcnode
+  - 🇺🇸美国US096 1.69MB/s危险 TG@jcnode
+  - 🇺🇸美国US097 1.69MB/s危险 TG@jcnode
+  - 🇺🇸美国US098 1.69MB/s危险 TG@jcnode
+  - 🇺🇸美国US099 1.69MB/s纯净 TG@jcnode
+  - 🇺🇸美国US101 1.69MB/s纯净 TG@jcnode
+  - 🇺🇸美国US102 1.68MB/s中性 TG@jcnode
+  - 🇺🇸美国US103 1.68MB/s纯净 TG@jcnode
+  - 🇺🇸美国US104 1.68MB/s纯净 TG@jcnode
+  - 🇺🇸美国US105 1.68MB/s纯净 TG@jcnode
+  - 🇺🇸美国US106 1.68MB/s纯净 TG@jcnode
   - 🇺🇸美国US107 1.68MB/s危险 TG@jcnode
-  - 🇺🇸美国US108 1.68MB/s危险 TG@jcnode
-  - 🇺🇸美国US109 1.68MB/s危险 TG@jcnode
+  - 🇺🇸美国US108 1.68MB/s纯净 TG@jcnode
+  - 🇺🇸美国US109 1.68MB/s纯净 TG@jcnode
+  - 🇺🇸美国US110 1.68MB/s危险 TG@jcnode
   - 🇺🇸美国US111 1.68MB/s危险 TG@jcnode
-  - 🇺🇸美国US112 1.68MB/s纯净 TG@jcnode
-  - 🇺🇸美国US113 1.67MB/s危险 TG@jcnode
+  - 🇺🇸美国US112 1.67MB/s危险 TG@jcnode
+  - 🇺🇸美国US113 1.67MB/s纯净 TG@jcnode
   - 🇺🇸美国US114 1.67MB/s危险 TG@jcnode
-  - 🇺🇸美国US115 1.67MB/s危险 TG@jcnode
-  - 🇺🇸美国US116 1.67MB/s危险 TG@jcnode
-  - 🇺🇸美国US117 1.66MB/s纯净 TG@jcnode
+  - 🇺🇸美国US115 1.67MB/s纯净 TG@jcnode
+  - 🇺🇸美国US116 1.67MB/s中性 TG@jcnode
+  - 🇺🇸美国US117 1.66MB/s危险 TG@jcnode
   - 🇺🇸美国US118 1.66MB/s危险 TG@jcnode
-  - 🇺🇸美国US119 1.66MB/s危险 TG@jcnode
-  - 🇺🇸美国US120 1.65MB/s危险 TG@jcnode
-  - 🇺🇸美国US121 1.65MB/s危险 TG@jcnode
-  - 🇺🇸美国US122 1.65MB/s危险 TG@jcnode
+  - 🇺🇸美国US119 1.66MB/s纯净 TG@jcnode
+  - 🇺🇸美国US120 1.66MB/s纯净 TG@jcnode
+  - 🇺🇸美国US121 1.66MB/s纯净 TG@jcnode
+  - 🇺🇸美国US122 1.66MB/s中性 TG@jcnode
   - 🇺🇸美国US123 1.65MB/s危险 TG@jcnode
-  - 🇺🇸美国US124 1.64MB/s危险 TG@jcnode
-  - 🇺🇸美国US126 1.64MB/s危险 TG@jcnode
+  - 🇺🇸美国US124 1.65MB/s纯净 TG@jcnode
+  - 🇺🇸美国US125 1.65MB/s纯净 TG@jcnode
+  - 🇺🇸美国US126 1.64MB/s纯净 TG@jcnode
   - 🇺🇸美国US127 1.64MB/s危险 TG@jcnode
-  - 🇺🇸美国US128 1.63MB/s危险 TG@jcnode
-  - 🇺🇸美国US129 1.63MB/s危险 TG@jcnode
-  - 🇺🇸美国US130 1.63MB/s危险 TG@jcnode
+  - 🇺🇸美国US128 1.64MB/s纯净 TG@jcnode
+  - 🇺🇸美国US129 1.64MB/s中性 TG@jcnode
+  - 🇺🇸美国US130 1.63MB/s中性 TG@jcnode
   - 🇺🇸美国US131 1.63MB/s危险 TG@jcnode
   - 🇺🇸美国US132 1.63MB/s危险 TG@jcnode
-  - 🇺🇸美国US133 1.63MB/s危险 TG@jcnode
-  - 🇺🇸美国US134 1.62MB/s危险 TG@jcnode
-  - 🇺🇸美国US135 1.61MB/s危险 TG@jcnode
-  - 🇺🇸美国US136 1.6MB/s危险 TG@jcnode
-  - 🇺🇸美国US137 1.6MB/s危险 TG@jcnode
-  - 🇺🇸美国US138 1.59MB/s危险 TG@jcnode
-  - 🇺🇸美国US139 1.58MB/s纯净 TG@jcnode
-  - 🇺🇸美国US140 1.58MB/s危险 TG@jcnode
-  - 🇺🇸美国US141 1.58MB/s危险 TG@jcnode
-  - 🇺🇸美国US142 1.58MB/s危险 TG@jcnode
-  - 🇺🇸美国US144 1.57MB/s危险 TG@jcnode
-  - 🇺🇸美国US145 1.57MB/s危险 TG@jcnode
-  - 🇺🇸美国US146 1.57MB/s危险 TG@jcnode
-  - 🇺🇸美国US147 1.57MB/s危险 TG@jcnode
-  - 🇺🇸美国US148 1.57MB/s危险 TG@jcnode
-  - 🇺🇸美国US149 1.56MB/s危险 TG@jcnode
-  - 🇺🇸美国US150 1.56MB/s危险 TG@jcnode
-  - 🇺🇸美国US151 1.55MB/s危险 TG@jcnode
-  - 🇺🇸美国US152 1.55MB/s危险 TG@jcnode
-  - 🇺🇸美国US153 1.55MB/s危险 TG@jcnode
-  - 🇺🇸美国US154 1.55MB/s危险 TG@jcnode
-  - 🇺🇸美国US155 1.55MB/s危险 TG@jcnode
-  - 🇺🇸美国US156 1.55MB/s危险 TG@jcnode
-  - 🇺🇸美国US157 1.55MB/s危险 TG@jcnode
-  - 🇺🇸美国US159 1.54MB/s危险 TG@jcnode
-  - 🇺🇸美国US161 1.54MB/s危险 TG@jcnode
-  - 🇺🇸美国US162 1.52MB/s危险 TG@jcnode
-  - 🇺🇸美国US163 1.52MB/s纯净 TG@jcnode
-  - 🇺🇸美国US164 1.52MB/s中性 TG@jcnode
-  - 🇺🇸美国US165 1.51MB/s危险 TG@jcnode
-  - 🇺🇸美国US166 1.51MB/s危险 TG@jcnode
-  - 🇺🇸美国US167 1.51MB/s危险 TG@jcnode
-  - 🇺🇸美国US168 1.51MB/s纯净 TG@jcnode
-  - 🇺🇸美国US169 1.5MB/s危险 TG@jcnode
-  - 🇺🇸美国US170 1.49MB/s危险 TG@jcnode
-  - 🇺🇸美国US171 1.48MB/s危险 TG@jcnode
-  - 🇺🇸美国US172 1.45MB/s危险 TG@jcnode
-  - 🇺🇸美国US173 1.45MB/s危险 TG@jcnode
-  - 🇺🇸美国US174 1.45MB/s中性 TG@jcnode
-  - 🇺🇸美国US175 1.44MB/s危险 TG@jcnode
-  - 🇺🇸美国US176 1.43MB/s中性 TG@jcnode
-  - 🇺🇸美国US178 1.42MB/s危险 TG@jcnode
-  - 🇺🇸美国US179 1.41MB/s危险 TG@jcnode
-  - 🇺🇸美国US181 1.4MB/s中性 TG@jcnode
-  - 🇺🇸美国US182 1.39MB/s危险 TG@jcnode
-  - 🇺🇸美国US183 1.39MB/s危险 TG@jcnode
-  - 🇺🇸美国US186 1.36MB/s中性 TG@jcnode
-  - 🇺🇸美国US188 1.34MB/s中性 TG@jcnode
-  - 🇺🇸美国US189 1.33MB/s中性 TG@jcnode
-  - 🇺🇸美国US193 1.27MB/s纯净 TG@jcnode
-  - 🇺🇸美国US194 1.26MB/s中性 TG@jcnode
-  - 🇺🇸美国US199 1.23MB/s中性 TG@jcnode
-  - 🇺🇸美国US205 1.18MB/s中性 TG@jcnode
-  - 🇺🇸美国US208 1.16MB/s中性 TG@jcnode
-  - 🇺🇸美国US211 1.15MB/s中性 TG@jcnode
-  - 🇺🇸美国US212 1.1MB/s危险 TG@jcnode
-  - 🇺🇸美国US214 1.1MB/s危险 TG@jcnode
-  - 🇺🇸美国US215 1.1MB/s中性 TG@jcnode
-  - 🇺🇸美国US216 1.1MB/s中性 TG@jcnode
-  - 🇺🇸美国US219 1.07MB/s危险 TG@jcnode
-  - 🇺🇸美国US224 1MB/s危险 TG@jcnode
-  - 🇺🇸美国US226 0.98MB/s中性 TG@jcnode
-  - 🇺🇸美国US232 0.91MB/s危险 TG@jcnode
-  - 🇺🇸美国US233 0.87MB/s危险 TG@jcnode
-  - 🇺🇸美国US238 0.79MB/s危险 TG@jcnode
-  - 🇺🇸美国US239 0.79MB/s中性 TG@jcnode
-  - 🇺🇸美国US242 0.75MB/s危险 TG@jcnode
-  - 🇺🇸美国US243 0.75MB/s危险 TG@jcnode
-  - 🇺🇸美国US244 0.73MB/s危险 TG@jcnode
-  - 🇺🇸美国US245 0.7MB/s中性 TG@jcnode
-  - 🇺🇸美国US246 0.69MB/s危险 TG@jcnode
-  - 🇺🇸美国US248 0.61MB/s危险 TG@jcnode
-  - 🇺🇸美国US251 0.57MB/s危险 TG@jcnode
-  - 🇺🇸美国US252 0.51MB/s危险 TG@jcnode
-  - 🇺🇸美国US253 0.47MB/s危险 TG@jcnode
-  - 🇺🇸美国US255 0.45MB/s中性 TG@jcnode
-  - 🇺🇸美国US256 0.44MB/s危险 TG@jcnode
-  - 🇺🇸美国US290 测速未知中性 TG@jcnode
-  - 🇺🇸美国US335 测速未知中性 TG@jcnode
-  - 🇺🇸美国US346 测速未知危险 TG@jcnode
-  - 🇺🇸美国US405 测速未知中性 TG@jcnode
-  - 🇺🇸美国US414 测速未知中性 TG@jcnode
-  - 🇺🇸美国US418 测速未知中性 TG@jcnode
-  - 🇺🇸美国US460 测速未知中性 TG@jcnode
-  - 🇺🇸美国US462 测速未知危险 TG@jcnode
-  - 🇺🇸美国US512 测速未知中性 TG@jcnode
-  - 🇺🇸美国US525 测速未知危险 TG@jcnode
-  - 🇺🇸美国US534 测速未知中性 TG@jcnode
-  - 🇺🇸美国US552 测速未知危险 TG@jcnode
-  - 🇺🇸美国US555 测速未知危险 TG@jcnode
-  - 🇺🇸美国US585 测速未知中性 TG@jcnode
-  - 🇺🇸美国US590 测速未知中性 TG@jcnode
-  - 🇺🇸美国US608 测速未知中性 TG@jcnode
-  - 🇺🇸美国US629 测速未知危险 TG@jcnode
-  - 🇺🇸美国US641 测速未知 TG@jcnode
-  - 🇺🇸美国US653 测速未知危险 TG@jcnode
-  - 🇺🇸美国US686 测速未知中性 TG@jcnode
-  - 🇺🇸美国US696 测速未知危险 TG@jcnode
-  - 🇺🇸美国US727 测速未知中性 TG@jcnode
-  - 🇺🇸美国US774 测速未知危险 TG@jcnode
-  - 🇺🇸美国US783 测速未知中性 TG@jcnode
-  - 🇺🇸美国US791 测速未知中性 TG@jcnode
-  - 🇺🇸美国US823 测速未知中性 TG@jcnode
-  - 🇺🇸美国US878 测速未知危险 TG@jcnode
-  - 🇺🇸美国US879 测速未知中性 TG@jcnode
-  - 🇺🇸美国US883 测速未知中性 TG@jcnode
-  - 🇺🇸美国US887 测速未知危险 TG@jcnode
-  - 🇺🇸美国US890 测速未知危险 TG@jcnode
-  - 🇺🇸美国US896 测速未知纯净 TG@jcnode
-  - 🇺🇸美国US898 测速未知中性 TG@jcnode
-  - 🇺🇸美国US901 测速未知危险 TG@jcnode
-  - 🇺🇸美国US929 测速未知危险 TG@jcnode
+  - 🇺🇸美国US133 1.63MB/s纯净 TG@jcnode
+  - 🇺🇸美国US134 1.63MB/s危险 TG@jcnode
+  - 🇺🇸美国US135 1.63MB/s危险 TG@jcnode
+  - 🇺🇸美国US136 1.63MB/s纯净 TG@jcnode
+  - 🇺🇸美国US137 1.62MB/s危险 TG@jcnode
+  - 🇺🇸美国US138 1.62MB/s纯净 TG@jcnode
+  - 🇺🇸美国US139 1.62MB/s危险 TG@jcnode
+  - 🇺🇸美国US140 1.62MB/s纯净 TG@jcnode
+  - 🇺🇸美国US141 1.62MB/s中性 TG@jcnode
+  - 🇺🇸美国US142 1.62MB/s危险 TG@jcnode
+  - 🇺🇸美国US143 1.61MB/s危险 TG@jcnode
+  - 🇺🇸美国US144 1.61MB/s危险 TG@jcnode
+  - 🇺🇸美国US145 1.61MB/s纯净 TG@jcnode
+  - 🇺🇸美国US146 1.61MB/s纯净 TG@jcnode
+  - 🇺🇸美国US147 1.61MB/s危险 TG@jcnode
+  - 🇺🇸美国US148 1.61MB/s纯净 TG@jcnode
+  - 🇺🇸美国US149 1.61MB/s纯净 TG@jcnode
+  - 🇺🇸美国US150 1.61MB/s中性 TG@jcnode
+  - 🇺🇸美国US152 1.6MB/s危险 TG@jcnode
+  - 🇺🇸美国US153 1.6MB/s危险 TG@jcnode
+  - 🇺🇸美国US154 1.6MB/s纯净 TG@jcnode
+  - 🇺🇸美国US155 1.59MB/s危险 TG@jcnode
+  - 🇺🇸美国US156 1.59MB/s危险 TG@jcnode
+  - 🇺🇸美国US157 1.59MB/s纯净 TG@jcnode
+  - 🇺🇸美国US158 1.59MB/s危险 TG@jcnode
+  - 🇺🇸美国US159 1.59MB/s纯净 TG@jcnode
+  - 🇺🇸美国US160 1.58MB/s危险 TG@jcnode
+  - 🇺🇸美国US161 1.58MB/s危险 TG@jcnode
+  - 🇺🇸美国US162 1.58MB/s危险 TG@jcnode
+  - 🇺🇸美国US163 1.58MB/s纯净 TG@jcnode
+  - 🇺🇸美国US164 1.58MB/s纯净 TG@jcnode
+  - 🇺🇸美国US165 1.58MB/s危险 TG@jcnode
+  - 🇺🇸美国US166 1.58MB/s危险 TG@jcnode
+  - 🇺🇸美国US167 1.58MB/s纯净 TG@jcnode
+  - 🇺🇸美国US168 1.58MB/s危险 TG@jcnode
+  - 🇺🇸美国US170 1.58MB/s纯净 TG@jcnode
+  - 🇺🇸美国US171 1.58MB/s纯净 TG@jcnode
+  - 🇺🇸美国US172 1.57MB/s纯净 TG@jcnode
+  - 🇺🇸美国US173 1.56MB/s危险 TG@jcnode
+  - 🇺🇸美国US174 1.56MB/s危险 TG@jcnode
+  - 🇺🇸美国US175 1.56MB/s危险 TG@jcnode
+  - 🇺🇸美国US176 1.56MB/s纯净 TG@jcnode
+  - 🇺🇸美国US178 1.55MB/s纯净 TG@jcnode
+  - 🇺🇸美国US179 1.55MB/s危险 TG@jcnode
+  - 🇺🇸美国US180 1.55MB/s危险 TG@jcnode
+  - 🇺🇸美国US181 1.55MB/s纯净 TG@jcnode
+  - 🇺🇸美国US182 1.55MB/s纯净 TG@jcnode
+  - 🇺🇸美国US183 1.55MB/s危险 TG@jcnode
+  - 🇺🇸美国US184 1.55MB/s危险 TG@jcnode
+  - 🇺🇸美国US186 1.55MB/s中性 TG@jcnode
+  - 🇺🇸美国US187 1.54MB/s危险 TG@jcnode
+  - 🇺🇸美国US188 1.54MB/s危险 TG@jcnode
+  - 🇺🇸美国US189 1.54MB/s纯净 TG@jcnode
+  - 🇺🇸美国US190 1.53MB/s危险 TG@jcnode
+  - 🇺🇸美国US191 1.53MB/s危险 TG@jcnode
+  - 🇺🇸美国US192 1.53MB/s危险 TG@jcnode
+  - 🇺🇸美国US193 1.53MB/s纯净 TG@jcnode
+  - 🇺🇸美国US194 1.53MB/s危险 TG@jcnode
+  - 🇺🇸美国US195 1.52MB/s危险 TG@jcnode
+  - 🇺🇸美国US196 1.52MB/s纯净 TG@jcnode
+  - 🇺🇸美国US197 1.52MB/s危险 TG@jcnode
+  - 🇺🇸美国US198 1.52MB/s有风险 TG@jcnode
+  - 🇺🇸美国US200 1.52MB/s纯净 TG@jcnode
+  - 🇺🇸美国US201 1.52MB/s纯净 TG@jcnode
+  - 🇺🇸美国US203 1.51MB/s危险 TG@jcnode
+  - 🇺🇸美国US204 1.51MB/s纯净 TG@jcnode
+  - 🇺🇸美国US205 1.5MB/s有风险 TG@jcnode
+  - 🇺🇸美国US206 1.5MB/s危险 TG@jcnode
+  - 🇺🇸美国US207 1.5MB/s纯净 TG@jcnode
+  - 🇺🇸美国US208 1.5MB/s危险 TG@jcnode
+  - 🇺🇸美国US209 1.5MB/s纯净 TG@jcnode
+  - 🇺🇸美国US210 1.5MB/s纯净 TG@jcnode
+  - 🇺🇸美国US211 1.49MB/s危险 TG@jcnode
+  - 🇺🇸美国US212 1.49MB/s危险 TG@jcnode
+  - 🇺🇸美国US213 1.49MB/s危险 TG@jcnode
+  - 🇺🇸美国US214 1.49MB/s中性 TG@jcnode
+  - 🇺🇸美国US215 1.49MB/s中性 TG@jcnode
+  - 🇺🇸美国US216 1.48MB/s纯净 TG@jcnode
+  - 🇺🇸美国US217 1.48MB/s危险 TG@jcnode
+  - 🇺🇸美国US219 1.48MB/s危险 TG@jcnode
+  - 🇺🇸美国US220 1.48MB/s危险 TG@jcnode
+  - 🇺🇸美国US221 1.48MB/s危险 TG@jcnode
+  - 🇺🇸美国US222 1.48MB/s危险 TG@jcnode
+  - 🇺🇸美国US223 1.48MB/s纯净 TG@jcnode
+  - 🇺🇸美国US224 1.48MB/s危险 TG@jcnode
+  - 🇺🇸美国US225 1.48MB/s危险 TG@jcnode
+  - 🇺🇸美国US226 1.48MB/s中性 TG@jcnode
+  - 🇺🇸美国US227 1.47MB/s危险 TG@jcnode
+  - 🇺🇸美国US228 1.47MB/s危险 TG@jcnode
+  - 🇺🇸美国US229 1.46MB/s危险 TG@jcnode
+  - 🇺🇸美国US231 1.46MB/s危险 TG@jcnode
+  - 🇺🇸美国US232 1.45MB/s危险 TG@jcnode
+  - 🇺🇸美国US233 1.45MB/s危险 TG@jcnode
+  - 🇺🇸美国US234 1.45MB/s危险 TG@jcnode
+  - 🇺🇸美国US235 1.45MB/s危险 TG@jcnode
+  - 🇺🇸美国US236 1.45MB/s中性 TG@jcnode
+  - 🇺🇸美国US237 1.45MB/s中性 TG@jcnode
+  - 🇺🇸美国US238 1.44MB/s危险 TG@jcnode
+  - 🇺🇸美国US239 1.43MB/s危险 TG@jcnode
+  - 🇺🇸美国US240 1.43MB/s危险 TG@jcnode
+  - 🇺🇸美国US241 1.43MB/s危险 TG@jcnode
+  - 🇺🇸美国US242 1.43MB/s危险 TG@jcnode
+  - 🇺🇸美国US243 1.43MB/s危险 TG@jcnode
+  - 🇺🇸美国US244 1.43MB/s中性 TG@jcnode
+  - 🇺🇸美国US245 1.42MB/s危险 TG@jcnode
+  - 🇺🇸美国US246 1.42MB/s危险 TG@jcnode
+  - 🇺🇸美国US247 1.42MB/s危险 TG@jcnode
+  - 🇺🇸美国US248 1.42MB/s危险 TG@jcnode
+  - 🇺🇸美国US249 1.42MB/s纯净 TG@jcnode
+  - 🇺🇸美国US250 1.41MB/s危险 TG@jcnode
+  - 🇺🇸美国US251 1.41MB/s危险 TG@jcnode
+  - 🇺🇸美国US252 1.4MB/s危险 TG@jcnode
+  - 🇺🇸美国US253 1.4MB/s危险 TG@jcnode
+  - 🇺🇸美国US254 1.4MB/s危险 TG@jcnode
+  - 🇺🇸美国US255 1.4MB/s危险 TG@jcnode
+  - 🇺🇸美国US256 1.4MB/s危险 TG@jcnode
+  - 🇺🇸美国US257 1.4MB/s危险 TG@jcnode
+  - 🇺🇸美国US259 1.4MB/s中性 TG@jcnode
+  - 🇺🇸美国US260 1.39MB/s危险 TG@jcnode
+  - 🇺🇸美国US261 1.39MB/s危险 TG@jcnode
+  - 🇺🇸美国US262 1.39MB/s危险 TG@jcnode
+  - 🇺🇸美国US263 1.39MB/s纯净 TG@jcnode
+  - 🇺🇸美国US264 1.39MB/s中性 TG@jcnode
+  - 🇺🇸美国US266 1.38MB/s危险 TG@jcnode
+  - 🇺🇸美国US267 1.37MB/s危险 TG@jcnode
+  - 🇺🇸美国US268 1.37MB/s危险 TG@jcnode
+  - 🇺🇸美国US269 1.37MB/s危险 TG@jcnode
+  - 🇺🇸美国US270 1.37MB/s危险 TG@jcnode
+  - 🇺🇸美国US271 1.37MB/s危险 TG@jcnode
+  - 🇺🇸美国US272 1.37MB/s危险 TG@jcnode
+  - 🇺🇸美国US273 1.37MB/s危险 TG@jcnode
+  - 🇺🇸美国US275 1.37MB/s中性 TG@jcnode
+  - 🇺🇸美国US276 1.36MB/s危险 TG@jcnode
+  - 🇺🇸美国US277 1.36MB/s危险 TG@jcnode
+  - 🇺🇸美国US278 1.36MB/s危险 TG@jcnode
+  - 🇺🇸美国US279 1.36MB/s纯净 TG@jcnode
+  - 🇺🇸美国US280 1.36MB/s危险 TG@jcnode
+  - 🇺🇸美国US281 1.36MB/s中性 TG@jcnode
+  - 🇺🇸美国US282 1.35MB/s危险 TG@jcnode
+  - 🇺🇸美国US283 1.35MB/s危险 TG@jcnode
+  - 🇺🇸美国US284 1.35MB/s中性 TG@jcnode
+  - 🇺🇸美国US285 1.35MB/s中性 TG@jcnode
+  - 🇺🇸美国US286 1.34MB/s危险 TG@jcnode
+  - 🇺🇸美国US287 1.33MB/s危险 TG@jcnode
+  - 🇺🇸美国US288 1.33MB/s危险 TG@jcnode
+  - 🇺🇸美国US289 1.33MB/s中性 TG@jcnode
+  - 🇺🇸美国US290 1.32MB/s危险 TG@jcnode
+  - 🇺🇸美国US291 1.32MB/s纯净 TG@jcnode
+  - 🇺🇸美国US292 1.32MB/s危险 TG@jcnode
+  - 🇺🇸美国US293 1.32MB/s中性 TG@jcnode
+  - 🇺🇸美国US294 1.31MB/s危险 TG@jcnode
+  - 🇺🇸美国US295 1.31MB/s危险 TG@jcnode
+  - 🇺🇸美国US296 1.31MB/s中性 TG@jcnode
+  - 🇺🇸美国US298 1.3MB/s危险 TG@jcnode
+  - 🇺🇸美国US299 1.3MB/s危险 TG@jcnode
+  - 🇺🇸美国US302 1.3MB/s中性 TG@jcnode
+  - 🇺🇸美国US303 1.29MB/s危险 TG@jcnode
+  - 🇺🇸美国US304 1.28MB/s危险 TG@jcnode
+  - 🇺🇸美国US305 1.28MB/s中性 TG@jcnode
+  - 🇺🇸美国US306 1.27MB/s纯净 TG@jcnode
+  - 🇺🇸美国US307 1.27MB/s危险 TG@jcnode
+  - 🇺🇸美国US309 1.27MB/s中性 TG@jcnode
+  - 🇺🇸美国US310 1.27MB/s中性 TG@jcnode
+  - 🇺🇸美国US311 1.26MB/s危险 TG@jcnode
+  - 🇺🇸美国US312 1.26MB/s危险 TG@jcnode
+  - 🇺🇸美国US313 1.26MB/s中性 TG@jcnode
+  - 🇺🇸美国US315 1.25MB/s纯净 TG@jcnode
+  - 🇺🇸美国US317 1.25MB/s中性 TG@jcnode
+  - 🇺🇸美国US319 1.25MB/s中性 TG@jcnode
+  - 🇺🇸美国US323 1.23MB/s中性 TG@jcnode
+  - 🇺🇸美国US324 1.23MB/s中性 TG@jcnode
+  - 🇺🇸美国US326 1.22MB/s危险 TG@jcnode
+  - 🇺🇸美国US327 1.22MB/s危险 TG@jcnode
+  - 🇺🇸美国US328 1.22MB/s纯净 TG@jcnode
+  - 🇺🇸美国US329 1.22MB/s中性 TG@jcnode
+  - 🇺🇸美国US330 1.21MB/s中性 TG@jcnode
+  - 🇺🇸美国US331 1.2MB/s中性 TG@jcnode
+  - 🇺🇸美国US332 1.19MB/s纯净 TG@jcnode
+  - 🇺🇸美国US333 1.19MB/s危险 TG@jcnode
+  - 🇺🇸美国US334 1.19MB/s中性 TG@jcnode
+  - 🇺🇸美国US336 1.18MB/s危险 TG@jcnode
+  - 🇺🇸美国US337 1.18MB/s危险 TG@jcnode
+  - 🇺🇸美国US338 1.18MB/s纯净 TG@jcnode
+  - 🇺🇸美国US339 1.18MB/s纯净 TG@jcnode
+  - 🇺🇸美国US343 1.17MB/s中性 TG@jcnode
+  - 🇺🇸美国US344 1.17MB/s中性 TG@jcnode
+  - 🇺🇸美国US345 1.16MB/s危险 TG@jcnode
+  - 🇺🇸美国US346 1.14MB/s危险 TG@jcnode
+  - 🇺🇸美国US347 1.13MB/s危险 TG@jcnode
+  - 🇺🇸美国US348 1.13MB/s危险 TG@jcnode
+  - 🇺🇸美国US349 1.13MB/s危险 TG@jcnode
+  - 🇺🇸美国US350 1.13MB/s中性 TG@jcnode
+  - 🇺🇸美国US351 1.12MB/s中性 TG@jcnode
+  - 🇺🇸美国US352 1.11MB/s中性 TG@jcnode
+  - 🇺🇸美国US353 1.1MB/s危险 TG@jcnode
+  - 🇺🇸美国US355 1.09MB/s危险 TG@jcnode
+  - 🇺🇸美国US356 1.09MB/s中性 TG@jcnode
+  - 🇺🇸美国US357 1.09MB/s中性 TG@jcnode
+  - 🇺🇸美国US358 1.08MB/s中性 TG@jcnode
+  - 🇺🇸美国US361 1.07MB/s危险 TG@jcnode
+  - 🇺🇸美国US362 1.07MB/s中性 TG@jcnode
+  - 🇺🇸美国US363 1.05MB/s危险 TG@jcnode
+  - 🇺🇸美国US364 1.05MB/s中性 TG@jcnode
+  - 🇺🇸美国US367 1.04MB/s危险 TG@jcnode
+  - 🇺🇸美国US368 1.03MB/s危险 TG@jcnode
+  - 🇺🇸美国US369 1.03MB/s中性 TG@jcnode
+  - 🇺🇸美国US374 1.01MB/s危险 TG@jcnode
+  - 🇺🇸美国US375 1.01MB/s危险 TG@jcnode
+  - 🇺🇸美国US376 1.01MB/s纯净 TG@jcnode
+  - 🇺🇸美国US379 0.99MB/s危险 TG@jcnode
+  - 🇺🇸美国US380 0.99MB/s危险 TG@jcnode
+  - 🇺🇸美国US381 0.99MB/s中性 TG@jcnode
+  - 🇺🇸美国US383 0.98MB/s危险 TG@jcnode
+  - 🇺🇸美国US385 0.97MB/s中性 TG@jcnode
+  - 🇺🇸美国US387 0.94MB/s危险 TG@jcnode
+  - 🇺🇸美国US388 0.93MB/s中性 TG@jcnode
+  - 🇺🇸美国US389 0.92MB/s危险 TG@jcnode
+  - 🇺🇸美国US390 0.92MB/s中性 TG@jcnode
+  - 🇺🇸美国US391 0.92MB/s中性 TG@jcnode
+  - 🇺🇸美国US392 0.9MB/s中性 TG@jcnode
+  - 🇺🇸美国US393 0.89MB/s中性 TG@jcnode
+  - 🇺🇸美国US394 0.88MB/s纯净 TG@jcnode
+  - 🇺🇸美国US397 0.86MB/s危险 TG@jcnode
+  - 🇺🇸美国US399 0.85MB/s中性 TG@jcnode
+  - 🇺🇸美国US400 0.83MB/s危险 TG@jcnode
+  - 🇺🇸美国US402 0.82MB/s危险 TG@jcnode
+  - 🇺🇸美国US403 0.81MB/s危险 TG@jcnode
+  - 🇺🇸美国US404 0.8MB/s危险 TG@jcnode
+  - 🇺🇸美国US406 0.78MB/s危险 TG@jcnode
+  - 🇺🇸美国US408 0.77MB/s危险 TG@jcnode
+  - 🇺🇸美国US409 0.77MB/s危险 TG@jcnode
+  - 🇺🇸美国US410 0.77MB/s纯净 TG@jcnode
+  - 🇺🇸美国US411 0.77MB/s危险 TG@jcnode
+  - 🇺🇸美国US412 0.77MB/s中性 TG@jcnode
+  - 🇺🇸美国US413 0.76MB/s危险 TG@jcnode
+  - 🇺🇸美国US414 0.75MB/s危险 TG@jcnode
+  - 🇺🇸美国US415 0.75MB/s危险 TG@jcnode
+  - 🇺🇸美国US416 0.75MB/s危险 TG@jcnode
+  - 🇺🇸美国US417 0.74MB/s危险 TG@jcnode
+  - 🇺🇸美国US418 0.74MB/s中性 TG@jcnode
+  - 🇺🇸美国US420 0.69MB/s危险 TG@jcnode
+  - 🇺🇸美国US421 0.68MB/s中性 TG@jcnode
+  - 🇺🇸美国US422 0.61MB/s危险 TG@jcnode
+  - 🇺🇸美国US424 0.52MB/s危险 TG@jcnode
+  - 🇺🇸美国US427 0.48MB/s危险 TG@jcnode
+  - 🇺🇸美国US428 0.47MB/s危险 TG@jcnode
+  - 🇺🇸美国US429 0.46MB/s危险 TG@jcnode
+  - 🇺🇸美国US430 0.46MB/s中性 TG@jcnode
+  - 🇺🇸美国US431 0.46MB/s危险 TG@jcnode
+  - 🇺🇸美国US432 0.45MB/s中性 TG@jcnode
+  - 🇺🇸美国US433 0.44MB/s中性 TG@jcnode
+  - 🇺🇸美国US434 0.43MB/s危险 TG@jcnode
+  - 🇺🇸美国US435 0.42MB/s危险 TG@jcnode
+  - 🇺🇸美国US444 测速未知危险 TG@jcnode
+  - 🇺🇸美国US447 测速未知危险 TG@jcnode
+  - 🇺🇸美国US453 测速未知危险 TG@jcnode
+  - 🇺🇸美国US480 测速未知中性 TG@jcnode
+  - 🇺🇸美国US489 测速未知危险 TG@jcnode
+  - 🇺🇸美国US499 测速未知危险 TG@jcnode
+  - 🇺🇸美国US515 测速未知纯净 TG@jcnode
+  - 🇺🇸美国US516 测速未知危险 TG@jcnode
+  - 🇺🇸美国US520 测速未知危险 TG@jcnode
+  - 🇺🇸美国US521 测速未知危险 TG@jcnode
+  - 🇺🇸美国US554 测速未知危险 TG@jcnode
+  - 🇺🇸美国US568 测速未知危险 TG@jcnode
+  - 🇺🇸美国US572 测速未知中性 TG@jcnode
+  - 🇺🇸美国US595 测速未知危险 TG@jcnode
+  - 🇺🇸美国US596 测速未知危险 TG@jcnode
+  - 🇺🇸美国US597 测速未知中性 TG@jcnode
+  - 🇺🇸美国US603 测速未知危险 TG@jcnode
+  - 🇺🇸美国US605 测速未知中性 TG@jcnode
+  - 🇺🇸美国US629 测速未知中性 TG@jcnode
+  - 🇺🇸美国US646 测速未知危险 TG@jcnode
+  - 🇺🇸美国US652 测速未知危险 TG@jcnode
+  - 🇺🇸美国US658 测速未知危险 TG@jcnode
+  - 🇺🇸美国US666 测速未知中性 TG@jcnode
+  - 🇺🇸美国US669 测速未知中性 TG@jcnode
+  - 🇺🇸美国US676 测速未知纯净 TG@jcnode
+  - 🇺🇸美国US684 测速未知中性 TG@jcnode
+  - 🇺🇸美国US702 测速未知中性 TG@jcnode
+  - 🇺🇸美国US713 测速未知中性 TG@jcnode
+  - 🇺🇸美国US716 测速未知中性 TG@jcnode
+  - 🇺🇸美国US748 测速未知中性 TG@jcnode
+  - 🇺🇸美国US757 测速未知危险 TG@jcnode
+  - 🇺🇸美国US763 测速未知危险 TG@jcnode
+  - 🇺🇸美国US767 测速未知中性 TG@jcnode
+  - 🇺🇸美国US768 测速未知纯净 TG@jcnode
+  - 🇺🇸美国US770 测速未知中性 TG@jcnode
+  - 🇺🇸美国US772 测速未知中性 TG@jcnode
+  - 🇺🇸美国US787 测速未知中性 TG@jcnode
+  - 🇺🇸美国US788 测速未知危险 TG@jcnode
+  - 🇺🇸美国US789 测速未知危险 TG@jcnode
+  - 🇺🇸美国US790 测速未知危险 TG@jcnode
 - name: 🇺🇸 美国自动
   type: url-test
   url: https://www.gstatic.com/generate_204
   interval: 300
   tolerance: 50
   proxies:
-  - 🇺🇸美国US002 2.27MB/s纯净 TG@jcnode
-  - 🇺🇸美国US003 2.27MB/s纯净 TG@jcnode
-  - 🇺🇸美国US004 2.21MB/s纯净 TG@jcnode
-  - 🇺🇸美国US005 2.21MB/s纯净 TG@jcnode
-  - 🇺🇸美国US010 2.04MB/s危险 TG@jcnode
-  - 🇺🇸美国US014 2MB/s纯净 TG@jcnode
-  - 🇺🇸美国US015 1.99MB/s危险 TG@jcnode
-  - 🇺🇸美国US017 1.95MB/s纯净 TG@jcnode
-  - 🇺🇸美国US018 1.95MB/s危险 TG@jcnode
-  - 🇺🇸美国US019 1.95MB/s危险 TG@jcnode
-  - 🇺🇸美国US021 1.94MB/s危险 TG@jcnode
-  - 🇺🇸美国US023 1.94MB/s危险 TG@jcnode
-  - 🇺🇸美国US024 1.93MB/s危险 TG@jcnode
-  - 🇺🇸美国US026 1.9MB/s危险 TG@jcnode
-  - 🇺🇸美国US027 1.89MB/s纯净 TG@jcnode
-  - 🇺🇸美国US028 1.89MB/s危险 TG@jcnode
-  - 🇺🇸美国US029 1.88MB/s危险 TG@jcnode
-  - 🇺🇸美国US030 1.86MB/s危险 TG@jcnode
-  - 🇺🇸美国US031 1.86MB/s危险 TG@jcnode
-  - 🇺🇸美国US032 1.85MB/s危险 TG@jcnode
-  - 🇺🇸美国US033 1.85MB/s危险 TG@jcnode
-  - 🇺🇸美国US034 1.84MB/s危险 TG@jcnode
-  - 🇺🇸美国US035 1.84MB/s危险 TG@jcnode
-  - 🇺🇸美国US037 1.83MB/s危险 TG@jcnode
-  - 🇺🇸美国US038 1.83MB/s危险 TG@jcnode
-  - 🇺🇸美国US039 1.83MB/s危险 TG@jcnode
-  - 🇺🇸美国US040 1.83MB/s危险 TG@jcnode
-  - 🇺🇸美国US041 1.83MB/s危险 TG@jcnode
-  - 🇺🇸美国US042 1.82MB/s危险 TG@jcnode
-  - 🇺🇸美国US043 1.82MB/s危险 TG@jcnode
-  - 🇺🇸美国US044 1.82MB/s危险 TG@jcnode
-  - 🇺🇸美国US045 1.82MB/s危险 TG@jcnode
-  - 🇺🇸美国US046 1.82MB/s危险 TG@jcnode
-  - 🇺🇸美国US047 1.82MB/s危险 TG@jcnode
-  - 🇺🇸美国US048 1.82MB/s危险 TG@jcnode
-  - 🇺🇸美国US049 1.81MB/s危险 TG@jcnode
-  - 🇺🇸美国US050 1.81MB/s危险 TG@jcnode
-  - 🇺🇸美国US051 1.81MB/s危险 TG@jcnode
-  - 🇺🇸美国US052 1.8MB/s危险 TG@jcnode
-  - 🇺🇸美国US053 1.8MB/s危险 TG@jcnode
-  - 🇺🇸美国US054 1.8MB/s危险 TG@jcnode
-  - 🇺🇸美国US056 1.79MB/s危险 TG@jcnode
-  - 🇺🇸美国US057 1.79MB/s危险 TG@jcnode
-  - 🇺🇸美国US058 1.78MB/s危险 TG@jcnode
-  - 🇺🇸美国US060 1.78MB/s危险 TG@jcnode
-  - 🇺🇸美国US061 1.77MB/s危险 TG@jcnode
-  - 🇺🇸美国US063 1.76MB/s危险 TG@jcnode
-  - 🇺🇸美国US064 1.76MB/s危险 TG@jcnode
-  - 🇺🇸美国US065 1.76MB/s危险 TG@jcnode
-  - 🇺🇸美国US066 1.75MB/s危险 TG@jcnode
-  - 🇺🇸美国US067 1.75MB/s危险 TG@jcnode
-  - 🇺🇸美国US068 1.75MB/s危险 TG@jcnode
-  - 🇺🇸美国US069 1.75MB/s危险 TG@jcnode
-  - 🇺🇸美国US070 1.75MB/s纯净 TG@jcnode
-  - 🇺🇸美国US071 1.75MB/s危险 TG@jcnode
-  - 🇺🇸美国US072 1.75MB/s危险 TG@jcnode
-  - 🇺🇸美国US073 1.75MB/s危险 TG@jcnode
-  - 🇺🇸美国US074 1.74MB/s危险 TG@jcnode
-  - 🇺🇸美国US075 1.74MB/s危险 TG@jcnode
-  - 🇺🇸美国US076 1.74MB/s危险 TG@jcnode
-  - 🇺🇸美国US077 1.74MB/s危险 TG@jcnode
-  - 🇺🇸美国US078 1.74MB/s危险 TG@jcnode
-  - 🇺🇸美国US079 1.73MB/s危险 TG@jcnode
-  - 🇺🇸美国US080 1.73MB/s危险 TG@jcnode
-  - 🇺🇸美国US081 1.72MB/s危险 TG@jcnode
-  - 🇺🇸美国US082 1.72MB/s危险 TG@jcnode
-  - 🇺🇸美国US083 1.72MB/s危险 TG@jcnode
-  - 🇺🇸美国US084 1.72MB/s危险 TG@jcnode
-  - 🇺🇸美国US085 1.72MB/s危险 TG@jcnode
+  - 🇺🇸美国US001 2.44MB/s中性 TG@jcnode
+  - 🇺🇸美国US002 2.42MB/s纯净 TG@jcnode
+  - 🇺🇸美国US003 2.34MB/s纯净 TG@jcnode
+  - 🇺🇸美国US004 2.32MB/s中性 TG@jcnode
+  - 🇺🇸美国US005 2.3MB/s纯净 TG@jcnode
+  - 🇺🇸美国US006 2.27MB/s纯净 TG@jcnode
+  - 🇺🇸美国US007 2.18MB/s纯净 TG@jcnode
+  - 🇺🇸美国US008 2.18MB/s中性 TG@jcnode
+  - 🇺🇸美国US009 2.18MB/s纯净 TG@jcnode
+  - 🇺🇸美国US010 2.12MB/s纯净 TG@jcnode
+  - 🇺🇸美国US011 2.12MB/s纯净 TG@jcnode
+  - 🇺🇸美国US012 2.11MB/s纯净 TG@jcnode
+  - 🇺🇸美国US013 2.08MB/s纯净 TG@jcnode
+  - 🇺🇸美国US014 2.05MB/s纯净 TG@jcnode
+  - 🇺🇸美国US017 2MB/s纯净 TG@jcnode
+  - 🇺🇸美国US018 1.99MB/s纯净 TG@jcnode
+  - 🇺🇸美国US019 1.99MB/s纯净 TG@jcnode
+  - 🇺🇸美国US020 1.99MB/s中性 TG@jcnode
+  - 🇺🇸美国US021 1.98MB/s纯净 TG@jcnode
+  - 🇺🇸美国US022 1.98MB/s纯净 TG@jcnode
+  - 🇺🇸美国US024 1.98MB/s纯净 TG@jcnode
+  - 🇺🇸美国US025 1.96MB/s纯净 TG@jcnode
+  - 🇺🇸美国US026 1.95MB/s纯净 TG@jcnode
+  - 🇺🇸美国US027 1.95MB/s纯净 TG@jcnode
+  - 🇺🇸美国US028 1.95MB/s纯净 TG@jcnode
+  - 🇺🇸美国US029 1.95MB/s纯净 TG@jcnode
+  - 🇺🇸美国US030 1.94MB/s纯净 TG@jcnode
+  - 🇺🇸美国US031 1.93MB/s纯净 TG@jcnode
+  - 🇺🇸美国US032 1.93MB/s纯净 TG@jcnode
+  - 🇺🇸美国US033 1.92MB/s有风险 TG@jcnode
+  - 🇺🇸美国US034 1.9MB/s纯净 TG@jcnode
+  - 🇺🇸美国US035 1.9MB/s纯净 TG@jcnode
+  - 🇺🇸美国US036 1.9MB/s纯净 TG@jcnode
+  - 🇺🇸美国US037 1.9MB/s纯净 TG@jcnode
+  - 🇺🇸美国US038 1.89MB/s纯净 TG@jcnode
+  - 🇺🇸美国US039 1.88MB/s纯净 TG@jcnode
+  - 🇺🇸美国US040 1.88MB/s纯净 TG@jcnode
+  - 🇺🇸美国US041 1.88MB/s纯净 TG@jcnode
+  - 🇺🇸美国US042 1.88MB/s纯净 TG@jcnode
+  - 🇺🇸美国US044 1.86MB/s纯净 TG@jcnode
+  - 🇺🇸美国US045 1.86MB/s中性 TG@jcnode
+  - 🇺🇸美国US046 1.86MB/s纯净 TG@jcnode
+  - 🇺🇸美国US047 1.86MB/s纯净 TG@jcnode
+  - 🇺🇸美国US048 1.86MB/s纯净 TG@jcnode
+  - 🇺🇸美国US049 1.85MB/s危险 TG@jcnode
+  - 🇺🇸美国US050 1.85MB/s纯净 TG@jcnode
+  - 🇺🇸美国US051 1.85MB/s纯净 TG@jcnode
+  - 🇺🇸美国US052 1.84MB/s纯净 TG@jcnode
+  - 🇺🇸美国US053 1.83MB/s中性 TG@jcnode
+  - 🇺🇸美国US054 1.83MB/s纯净 TG@jcnode
+  - 🇺🇸美国US056 1.82MB/s纯净 TG@jcnode
+  - 🇺🇸美国US057 1.81MB/s中性 TG@jcnode
+  - 🇺🇸美国US058 1.81MB/s纯净 TG@jcnode
+  - 🇺🇸美国US059 1.8MB/s纯净 TG@jcnode
+  - 🇺🇸美国US060 1.8MB/s纯净 TG@jcnode
+  - 🇺🇸美国US061 1.8MB/s纯净 TG@jcnode
+  - 🇺🇸美国US062 1.79MB/s纯净 TG@jcnode
+  - 🇺🇸美国US063 1.79MB/s纯净 TG@jcnode
+  - 🇺🇸美国US064 1.79MB/s纯净 TG@jcnode
+  - 🇺🇸美国US065 1.79MB/s纯净 TG@jcnode
+  - 🇺🇸美国US066 1.78MB/s纯净 TG@jcnode
+  - 🇺🇸美国US067 1.78MB/s纯净 TG@jcnode
+  - 🇺🇸美国US068 1.78MB/s危险 TG@jcnode
+  - 🇺🇸美国US069 1.78MB/s危险 TG@jcnode
+  - 🇺🇸美国US070 1.78MB/s纯净 TG@jcnode
+  - 🇺🇸美国US071 1.77MB/s纯净 TG@jcnode
+  - 🇺🇸美国US072 1.76MB/s纯净 TG@jcnode
+  - 🇺🇸美国US073 1.75MB/s中性 TG@jcnode
+  - 🇺🇸美国US074 1.75MB/s危险 TG@jcnode
+  - 🇺🇸美国US075 1.75MB/s纯净 TG@jcnode
+  - 🇺🇸美国US077 1.74MB/s纯净 TG@jcnode
+  - 🇺🇸美国US078 1.74MB/s纯净 TG@jcnode
+  - 🇺🇸美国US079 1.74MB/s纯净 TG@jcnode
+  - 🇺🇸美国US080 1.74MB/s中性 TG@jcnode
+  - 🇺🇸美国US081 1.74MB/s纯净 TG@jcnode
+  - 🇺🇸美国US082 1.73MB/s危险 TG@jcnode
+  - 🇺🇸美国US083 1.73MB/s纯净 TG@jcnode
+  - 🇺🇸美国US084 1.72MB/s纯净 TG@jcnode
   - 🇺🇸美国US086 1.72MB/s纯净 TG@jcnode
-  - 🇺🇸美国US087 1.72MB/s危险 TG@jcnode
-  - 🇺🇸美国US088 1.72MB/s危险 TG@jcnode
-  - 🇺🇸美国US089 1.71MB/s危险 TG@jcnode
-  - 🇺🇸美国US090 1.71MB/s危险 TG@jcnode
-  - 🇺🇸美国US091 1.71MB/s危险 TG@jcnode
+  - 🇺🇸美国US087 1.72MB/s纯净 TG@jcnode
+  - 🇺🇸美国US088 1.71MB/s纯净 TG@jcnode
+  - 🇺🇸美国US090 1.7MB/s危险 TG@jcnode
+  - 🇺🇸美国US091 1.7MB/s纯净 TG@jcnode
   - 🇺🇸美国US092 1.7MB/s纯净 TG@jcnode
-  - 🇺🇸美国US093 1.7MB/s危险 TG@jcnode
-  - 🇺🇸美国US094 1.7MB/s危险 TG@jcnode
-  - 🇺🇸美国US095 1.7MB/s危险 TG@jcnode
-  - 🇺🇸美国US096 1.7MB/s危险 TG@jcnode
-  - 🇺🇸美国US097 1.7MB/s危险 TG@jcnode
-  - 🇺🇸美国US098 1.7MB/s危险 TG@jcnode
-  - 🇺🇸美国US099 1.7MB/s危险 TG@jcnode
-  - 🇺🇸美国US100 1.7MB/s危险 TG@jcnode
-  - 🇺🇸美国US101 1.7MB/s危险 TG@jcnode
-  - 🇺🇸美国US102 1.7MB/s危险 TG@jcnode
-  - 🇺🇸美国US103 1.69MB/s危险 TG@jcnode
-  - 🇺🇸美国US104 1.69MB/s危险 TG@jcnode
-  - 🇺🇸美国US105 1.69MB/s危险 TG@jcnode
-  - 🇺🇸美国US106 1.69MB/s危险 TG@jcnode
+  - 🇺🇸美国US094 1.7MB/s中性 TG@jcnode
+  - 🇺🇸美国US095 1.7MB/s纯净 TG@jcnode
+  - 🇺🇸美国US096 1.69MB/s危险 TG@jcnode
+  - 🇺🇸美国US097 1.69MB/s危险 TG@jcnode
+  - 🇺🇸美国US098 1.69MB/s危险 TG@jcnode
+  - 🇺🇸美国US099 1.69MB/s纯净 TG@jcnode
+  - 🇺🇸美国US101 1.69MB/s纯净 TG@jcnode
+  - 🇺🇸美国US102 1.68MB/s中性 TG@jcnode
+  - 🇺🇸美国US103 1.68MB/s纯净 TG@jcnode
+  - 🇺🇸美国US104 1.68MB/s纯净 TG@jcnode
+  - 🇺🇸美国US105 1.68MB/s纯净 TG@jcnode
+  - 🇺🇸美国US106 1.68MB/s纯净 TG@jcnode
   - 🇺🇸美国US107 1.68MB/s危险 TG@jcnode
-  - 🇺🇸美国US108 1.68MB/s危险 TG@jcnode
-  - 🇺🇸美国US109 1.68MB/s危险 TG@jcnode
+  - 🇺🇸美国US108 1.68MB/s纯净 TG@jcnode
+  - 🇺🇸美国US109 1.68MB/s纯净 TG@jcnode
+  - 🇺🇸美国US110 1.68MB/s危险 TG@jcnode
   - 🇺🇸美国US111 1.68MB/s危险 TG@jcnode
-  - 🇺🇸美国US112 1.68MB/s纯净 TG@jcnode
-  - 🇺🇸美国US113 1.67MB/s危险 TG@jcnode
+  - 🇺🇸美国US112 1.67MB/s危险 TG@jcnode
+  - 🇺🇸美国US113 1.67MB/s纯净 TG@jcnode
   - 🇺🇸美国US114 1.67MB/s危险 TG@jcnode
-  - 🇺🇸美国US115 1.67MB/s危险 TG@jcnode
-  - 🇺🇸美国US116 1.67MB/s危险 TG@jcnode
-  - 🇺🇸美国US117 1.66MB/s纯净 TG@jcnode
+  - 🇺🇸美国US115 1.67MB/s纯净 TG@jcnode
+  - 🇺🇸美国US116 1.67MB/s中性 TG@jcnode
+  - 🇺🇸美国US117 1.66MB/s危险 TG@jcnode
   - 🇺🇸美国US118 1.66MB/s危险 TG@jcnode
-  - 🇺🇸美国US119 1.66MB/s危险 TG@jcnode
-  - 🇺🇸美国US120 1.65MB/s危险 TG@jcnode
-  - 🇺🇸美国US121 1.65MB/s危险 TG@jcnode
-  - 🇺🇸美国US122 1.65MB/s危险 TG@jcnode
+  - 🇺🇸美国US119 1.66MB/s纯净 TG@jcnode
+  - 🇺🇸美国US120 1.66MB/s纯净 TG@jcnode
+  - 🇺🇸美国US121 1.66MB/s纯净 TG@jcnode
+  - 🇺🇸美国US122 1.66MB/s中性 TG@jcnode
   - 🇺🇸美国US123 1.65MB/s危险 TG@jcnode
-  - 🇺🇸美国US124 1.64MB/s危险 TG@jcnode
-  - 🇺🇸美国US126 1.64MB/s危险 TG@jcnode
+  - 🇺🇸美国US124 1.65MB/s纯净 TG@jcnode
+  - 🇺🇸美国US125 1.65MB/s纯净 TG@jcnode
+  - 🇺🇸美国US126 1.64MB/s纯净 TG@jcnode
   - 🇺🇸美国US127 1.64MB/s危险 TG@jcnode
-  - 🇺🇸美国US128 1.63MB/s危险 TG@jcnode
-  - 🇺🇸美国US129 1.63MB/s危险 TG@jcnode
-  - 🇺🇸美国US130 1.63MB/s危险 TG@jcnode
+  - 🇺🇸美国US128 1.64MB/s纯净 TG@jcnode
+  - 🇺🇸美国US129 1.64MB/s中性 TG@jcnode
+  - 🇺🇸美国US130 1.63MB/s中性 TG@jcnode
   - 🇺🇸美国US131 1.63MB/s危险 TG@jcnode
   - 🇺🇸美国US132 1.63MB/s危险 TG@jcnode
-  - 🇺🇸美国US133 1.63MB/s危险 TG@jcnode
-  - 🇺🇸美国US134 1.62MB/s危险 TG@jcnode
-  - 🇺🇸美国US135 1.61MB/s危险 TG@jcnode
-  - 🇺🇸美国US136 1.6MB/s危险 TG@jcnode
-  - 🇺🇸美国US137 1.6MB/s危险 TG@jcnode
-  - 🇺🇸美国US138 1.59MB/s危险 TG@jcnode
-  - 🇺🇸美国US139 1.58MB/s纯净 TG@jcnode
-  - 🇺🇸美国US140 1.58MB/s危险 TG@jcnode
-  - 🇺🇸美国US141 1.58MB/s危险 TG@jcnode
-  - 🇺🇸美国US142 1.58MB/s危险 TG@jcnode
-  - 🇺🇸美国US144 1.57MB/s危险 TG@jcnode
-  - 🇺🇸美国US145 1.57MB/s危险 TG@jcnode
-  - 🇺🇸美国US146 1.57MB/s危险 TG@jcnode
-  - 🇺🇸美国US147 1.57MB/s危险 TG@jcnode
-  - 🇺🇸美国US148 1.57MB/s危险 TG@jcnode
-  - 🇺🇸美国US149 1.56MB/s危险 TG@jcnode
-  - 🇺🇸美国US150 1.56MB/s危险 TG@jcnode
-  - 🇺🇸美国US151 1.55MB/s危险 TG@jcnode
-  - 🇺🇸美国US152 1.55MB/s危险 TG@jcnode
-  - 🇺🇸美国US153 1.55MB/s危险 TG@jcnode
-  - 🇺🇸美国US154 1.55MB/s危险 TG@jcnode
-  - 🇺🇸美国US155 1.55MB/s危险 TG@jcnode
-  - 🇺🇸美国US156 1.55MB/s危险 TG@jcnode
-  - 🇺🇸美国US157 1.55MB/s危险 TG@jcnode
-  - 🇺🇸美国US159 1.54MB/s危险 TG@jcnode
-  - 🇺🇸美国US161 1.54MB/s危险 TG@jcnode
-  - 🇺🇸美国US162 1.52MB/s危险 TG@jcnode
-  - 🇺🇸美国US163 1.52MB/s纯净 TG@jcnode
-  - 🇺🇸美国US164 1.52MB/s中性 TG@jcnode
-  - 🇺🇸美国US165 1.51MB/s危险 TG@jcnode
-  - 🇺🇸美国US166 1.51MB/s危险 TG@jcnode
-  - 🇺🇸美国US167 1.51MB/s危险 TG@jcnode
-  - 🇺🇸美国US168 1.51MB/s纯净 TG@jcnode
-  - 🇺🇸美国US169 1.5MB/s危险 TG@jcnode
-  - 🇺🇸美国US170 1.49MB/s危险 TG@jcnode
-  - 🇺🇸美国US171 1.48MB/s危险 TG@jcnode
-  - 🇺🇸美国US172 1.45MB/s危险 TG@jcnode
-  - 🇺🇸美国US173 1.45MB/s危险 TG@jcnode
-  - 🇺🇸美国US174 1.45MB/s中性 TG@jcnode
-  - 🇺🇸美国US175 1.44MB/s危险 TG@jcnode
-  - 🇺🇸美国US176 1.43MB/s中性 TG@jcnode
-  - 🇺🇸美国US178 1.42MB/s危险 TG@jcnode
-  - 🇺🇸美国US179 1.41MB/s危险 TG@jcnode
-  - 🇺🇸美国US181 1.4MB/s中性 TG@jcnode
-  - 🇺🇸美国US182 1.39MB/s危险 TG@jcnode
-  - 🇺🇸美国US183 1.39MB/s危险 TG@jcnode
-  - 🇺🇸美国US186 1.36MB/s中性 TG@jcnode
-  - 🇺🇸美国US188 1.34MB/s中性 TG@jcnode
-  - 🇺🇸美国US189 1.33MB/s中性 TG@jcnode
-  - 🇺🇸美国US193 1.27MB/s纯净 TG@jcnode
-  - 🇺🇸美国US194 1.26MB/s中性 TG@jcnode
-  - 🇺🇸美国US199 1.23MB/s中性 TG@jcnode
-  - 🇺🇸美国US205 1.18MB/s中性 TG@jcnode
-  - 🇺🇸美国US208 1.16MB/s中性 TG@jcnode
-  - 🇺🇸美国US211 1.15MB/s中性 TG@jcnode
-  - 🇺🇸美国US212 1.1MB/s危险 TG@jcnode
-  - 🇺🇸美国US214 1.1MB/s危险 TG@jcnode
-  - 🇺🇸美国US215 1.1MB/s中性 TG@jcnode
-  - 🇺🇸美国US216 1.1MB/s中性 TG@jcnode
-  - 🇺🇸美国US219 1.07MB/s危险 TG@jcnode
-  - 🇺🇸美国US224 1MB/s危险 TG@jcnode
-  - 🇺🇸美国US226 0.98MB/s中性 TG@jcnode
-  - 🇺🇸美国US232 0.91MB/s危险 TG@jcnode
-  - 🇺🇸美国US233 0.87MB/s危险 TG@jcnode
-  - 🇺🇸美国US238 0.79MB/s危险 TG@jcnode
-  - 🇺🇸美国US239 0.79MB/s中性 TG@jcnode
-  - 🇺🇸美国US242 0.75MB/s危险 TG@jcnode
-  - 🇺🇸美国US243 0.75MB/s危险 TG@jcnode
-  - 🇺🇸美国US244 0.73MB/s危险 TG@jcnode
-  - 🇺🇸美国US245 0.7MB/s中性 TG@jcnode
-  - 🇺🇸美国US246 0.69MB/s危险 TG@jcnode
-  - 🇺🇸美国US248 0.61MB/s危险 TG@jcnode
-  - 🇺🇸美国US251 0.57MB/s危险 TG@jcnode
-  - 🇺🇸美国US252 0.51MB/s危险 TG@jcnode
-  - 🇺🇸美国US253 0.47MB/s危险 TG@jcnode
-  - 🇺🇸美国US255 0.45MB/s中性 TG@jcnode
-  - 🇺🇸美国US256 0.44MB/s危险 TG@jcnode
-  - 🇺🇸美国US290 测速未知中性 TG@jcnode
-  - 🇺🇸美国US335 测速未知中性 TG@jcnode
-  - 🇺🇸美国US346 测速未知危险 TG@jcnode
-  - 🇺🇸美国US405 测速未知中性 TG@jcnode
-  - 🇺🇸美国US414 测速未知中性 TG@jcnode
-  - 🇺🇸美国US418 测速未知中性 TG@jcnode
-  - 🇺🇸美国US460 测速未知中性 TG@jcnode
-  - 🇺🇸美国US462 测速未知危险 TG@jcnode
-  - 🇺🇸美国US512 测速未知中性 TG@jcnode
-  - 🇺🇸美国US525 测速未知危险 TG@jcnode
-  - 🇺🇸美国US534 测速未知中性 TG@jcnode
-  - 🇺🇸美国US552 测速未知危险 TG@jcnode
-  - 🇺🇸美国US555 测速未知危险 TG@jcnode
-  - 🇺🇸美国US585 测速未知中性 TG@jcnode
-  - 🇺🇸美国US590 测速未知中性 TG@jcnode
-  - 🇺🇸美国US608 测速未知中性 TG@jcnode
-  - 🇺🇸美国US629 测速未知危险 TG@jcnode
-  - 🇺🇸美国US641 测速未知 TG@jcnode
-  - 🇺🇸美国US653 测速未知危险 TG@jcnode
-  - 🇺🇸美国US686 测速未知中性 TG@jcnode
-  - 🇺🇸美国US696 测速未知危险 TG@jcnode
-  - 🇺🇸美国US727 测速未知中性 TG@jcnode
-  - 🇺🇸美国US774 测速未知危险 TG@jcnode
-  - 🇺🇸美国US783 测速未知中性 TG@jcnode
-  - 🇺🇸美国US791 测速未知中性 TG@jcnode
-  - 🇺🇸美国US823 测速未知中性 TG@jcnode
-  - 🇺🇸美国US878 测速未知危险 TG@jcnode
-  - 🇺🇸美国US879 测速未知中性 TG@jcnode
-  - 🇺🇸美国US883 测速未知中性 TG@jcnode
-  - 🇺🇸美国US887 测速未知危险 TG@jcnode
-  - 🇺🇸美国US890 测速未知危险 TG@jcnode
-  - 🇺🇸美国US896 测速未知纯净 TG@jcnode
-  - 🇺🇸美国US898 测速未知中性 TG@jcnode
-  - 🇺🇸美国US901 测速未知危险 TG@jcnode
-  - 🇺🇸美国US929 测速未知危险 TG@jcnode
+  - 🇺🇸美国US133 1.63MB/s纯净 TG@jcnode
+  - 🇺🇸美国US134 1.63MB/s危险 TG@jcnode
+  - 🇺🇸美国US135 1.63MB/s危险 TG@jcnode
+  - 🇺🇸美国US136 1.63MB/s纯净 TG@jcnode
+  - 🇺🇸美国US137 1.62MB/s危险 TG@jcnode
+  - 🇺🇸美国US138 1.62MB/s纯净 TG@jcnode
+  - 🇺🇸美国US139 1.62MB/s危险 TG@jcnode
+  - 🇺🇸美国US140 1.62MB/s纯净 TG@jcnode
+  - 🇺🇸美国US141 1.62MB/s中性 TG@jcnode
+  - 🇺🇸美国US142 1.62MB/s危险 TG@jcnode
+  - 🇺🇸美国US143 1.61MB/s危险 TG@jcnode
+  - 🇺🇸美国US144 1.61MB/s危险 TG@jcnode
+  - 🇺🇸美国US145 1.61MB/s纯净 TG@jcnode
+  - 🇺🇸美国US146 1.61MB/s纯净 TG@jcnode
+  - 🇺🇸美国US147 1.61MB/s危险 TG@jcnode
+  - 🇺🇸美国US148 1.61MB/s纯净 TG@jcnode
+  - 🇺🇸美国US149 1.61MB/s纯净 TG@jcnode
+  - 🇺🇸美国US150 1.61MB/s中性 TG@jcnode
+  - 🇺🇸美国US152 1.6MB/s危险 TG@jcnode
+  - 🇺🇸美国US153 1.6MB/s危险 TG@jcnode
+  - 🇺🇸美国US154 1.6MB/s纯净 TG@jcnode
+  - 🇺🇸美国US155 1.59MB/s危险 TG@jcnode
+  - 🇺🇸美国US156 1.59MB/s危险 TG@jcnode
+  - 🇺🇸美国US157 1.59MB/s纯净 TG@jcnode
+  - 🇺🇸美国US158 1.59MB/s危险 TG@jcnode
+  - 🇺🇸美国US159 1.59MB/s纯净 TG@jcnode
+  - 🇺🇸美国US160 1.58MB/s危险 TG@jcnode
+  - 🇺🇸美国US161 1.58MB/s危险 TG@jcnode
+  - 🇺🇸美国US162 1.58MB/s危险 TG@jcnode
+  - 🇺🇸美国US163 1.58MB/s纯净 TG@jcnode
+  - 🇺🇸美国US164 1.58MB/s纯净 TG@jcnode
+  - 🇺🇸美国US165 1.58MB/s危险 TG@jcnode
+  - 🇺🇸美国US166 1.58MB/s危险 TG@jcnode
+  - 🇺🇸美国US167 1.58MB/s纯净 TG@jcnode
+  - 🇺🇸美国US168 1.58MB/s危险 TG@jcnode
+  - 🇺🇸美国US170 1.58MB/s纯净 TG@jcnode
+  - 🇺🇸美国US171 1.58MB/s纯净 TG@jcnode
+  - 🇺🇸美国US172 1.57MB/s纯净 TG@jcnode
+  - 🇺🇸美国US173 1.56MB/s危险 TG@jcnode
+  - 🇺🇸美国US174 1.56MB/s危险 TG@jcnode
+  - 🇺🇸美国US175 1.56MB/s危险 TG@jcnode
+  - 🇺🇸美国US176 1.56MB/s纯净 TG@jcnode
+  - 🇺🇸美国US178 1.55MB/s纯净 TG@jcnode
+  - 🇺🇸美国US179 1.55MB/s危险 TG@jcnode
+  - 🇺🇸美国US180 1.55MB/s危险 TG@jcnode
+  - 🇺🇸美国US181 1.55MB/s纯净 TG@jcnode
+  - 🇺🇸美国US182 1.55MB/s纯净 TG@jcnode
+  - 🇺🇸美国US183 1.55MB/s危险 TG@jcnode
+  - 🇺🇸美国US184 1.55MB/s危险 TG@jcnode
+  - 🇺🇸美国US186 1.55MB/s中性 TG@jcnode
+  - 🇺🇸美国US187 1.54MB/s危险 TG@jcnode
+  - 🇺🇸美国US188 1.54MB/s危险 TG@jcnode
+  - 🇺🇸美国US189 1.54MB/s纯净 TG@jcnode
+  - 🇺🇸美国US190 1.53MB/s危险 TG@jcnode
+  - 🇺🇸美国US191 1.53MB/s危险 TG@jcnode
+  - 🇺🇸美国US192 1.53MB/s危险 TG@jcnode
+  - 🇺🇸美国US193 1.53MB/s纯净 TG@jcnode
+  - 🇺🇸美国US194 1.53MB/s危险 TG@jcnode
+  - 🇺🇸美国US195 1.52MB/s危险 TG@jcnode
+  - 🇺🇸美国US196 1.52MB/s纯净 TG@jcnode
+  - 🇺🇸美国US197 1.52MB/s危险 TG@jcnode
+  - 🇺🇸美国US198 1.52MB/s有风险 TG@jcnode
+  - 🇺🇸美国US200 1.52MB/s纯净 TG@jcnode
+  - 🇺🇸美国US201 1.52MB/s纯净 TG@jcnode
+  - 🇺🇸美国US203 1.51MB/s危险 TG@jcnode
+  - 🇺🇸美国US204 1.51MB/s纯净 TG@jcnode
+  - 🇺🇸美国US205 1.5MB/s有风险 TG@jcnode
+  - 🇺🇸美国US206 1.5MB/s危险 TG@jcnode
+  - 🇺🇸美国US207 1.5MB/s纯净 TG@jcnode
+  - 🇺🇸美国US208 1.5MB/s危险 TG@jcnode
+  - 🇺🇸美国US209 1.5MB/s纯净 TG@jcnode
+  - 🇺🇸美国US210 1.5MB/s纯净 TG@jcnode
+  - 🇺🇸美国US211 1.49MB/s危险 TG@jcnode
+  - 🇺🇸美国US212 1.49MB/s危险 TG@jcnode
+  - 🇺🇸美国US213 1.49MB/s危险 TG@jcnode
+  - 🇺🇸美国US214 1.49MB/s中性 TG@jcnode
+  - 🇺🇸美国US215 1.49MB/s中性 TG@jcnode
+  - 🇺🇸美国US216 1.48MB/s纯净 TG@jcnode
+  - 🇺🇸美国US217 1.48MB/s危险 TG@jcnode
+  - 🇺🇸美国US219 1.48MB/s危险 TG@jcnode
+  - 🇺🇸美国US220 1.48MB/s危险 TG@jcnode
+  - 🇺🇸美国US221 1.48MB/s危险 TG@jcnode
+  - 🇺🇸美国US222 1.48MB/s危险 TG@jcnode
+  - 🇺🇸美国US223 1.48MB/s纯净 TG@jcnode
+  - 🇺🇸美国US224 1.48MB/s危险 TG@jcnode
+  - 🇺🇸美国US225 1.48MB/s危险 TG@jcnode
+  - 🇺🇸美国US226 1.48MB/s中性 TG@jcnode
+  - 🇺🇸美国US227 1.47MB/s危险 TG@jcnode
+  - 🇺🇸美国US228 1.47MB/s危险 TG@jcnode
+  - 🇺🇸美国US229 1.46MB/s危险 TG@jcnode
+  - 🇺🇸美国US231 1.46MB/s危险 TG@jcnode
+  - 🇺🇸美国US232 1.45MB/s危险 TG@jcnode
+  - 🇺🇸美国US233 1.45MB/s危险 TG@jcnode
+  - 🇺🇸美国US234 1.45MB/s危险 TG@jcnode
+  - 🇺🇸美国US235 1.45MB/s危险 TG@jcnode
+  - 🇺🇸美国US236 1.45MB/s中性 TG@jcnode
+  - 🇺🇸美国US237 1.45MB/s中性 TG@jcnode
+  - 🇺🇸美国US238 1.44MB/s危险 TG@jcnode
+  - 🇺🇸美国US239 1.43MB/s危险 TG@jcnode
+  - 🇺🇸美国US240 1.43MB/s危险 TG@jcnode
+  - 🇺🇸美国US241 1.43MB/s危险 TG@jcnode
+  - 🇺🇸美国US242 1.43MB/s危险 TG@jcnode
+  - 🇺🇸美国US243 1.43MB/s危险 TG@jcnode
+  - 🇺🇸美国US244 1.43MB/s中性 TG@jcnode
+  - 🇺🇸美国US245 1.42MB/s危险 TG@jcnode
+  - 🇺🇸美国US246 1.42MB/s危险 TG@jcnode
+  - 🇺🇸美国US247 1.42MB/s危险 TG@jcnode
+  - 🇺🇸美国US248 1.42MB/s危险 TG@jcnode
+  - 🇺🇸美国US249 1.42MB/s纯净 TG@jcnode
+  - 🇺🇸美国US250 1.41MB/s危险 TG@jcnode
+  - 🇺🇸美国US251 1.41MB/s危险 TG@jcnode
+  - 🇺🇸美国US252 1.4MB/s危险 TG@jcnode
+  - 🇺🇸美国US253 1.4MB/s危险 TG@jcnode
+  - 🇺🇸美国US254 1.4MB/s危险 TG@jcnode
+  - 🇺🇸美国US255 1.4MB/s危险 TG@jcnode
+  - 🇺🇸美国US256 1.4MB/s危险 TG@jcnode
+  - 🇺🇸美国US257 1.4MB/s危险 TG@jcnode
+  - 🇺🇸美国US259 1.4MB/s中性 TG@jcnode
+  - 🇺🇸美国US260 1.39MB/s危险 TG@jcnode
+  - 🇺🇸美国US261 1.39MB/s危险 TG@jcnode
+  - 🇺🇸美国US262 1.39MB/s危险 TG@jcnode
+  - 🇺🇸美国US263 1.39MB/s纯净 TG@jcnode
+  - 🇺🇸美国US264 1.39MB/s中性 TG@jcnode
+  - 🇺🇸美国US266 1.38MB/s危险 TG@jcnode
+  - 🇺🇸美国US267 1.37MB/s危险 TG@jcnode
+  - 🇺🇸美国US268 1.37MB/s危险 TG@jcnode
+  - 🇺🇸美国US269 1.37MB/s危险 TG@jcnode
+  - 🇺🇸美国US270 1.37MB/s危险 TG@jcnode
+  - 🇺🇸美国US271 1.37MB/s危险 TG@jcnode
+  - 🇺🇸美国US272 1.37MB/s危险 TG@jcnode
+  - 🇺🇸美国US273 1.37MB/s危险 TG@jcnode
+  - 🇺🇸美国US275 1.37MB/s中性 TG@jcnode
+  - 🇺🇸美国US276 1.36MB/s危险 TG@jcnode
+  - 🇺🇸美国US277 1.36MB/s危险 TG@jcnode
+  - 🇺🇸美国US278 1.36MB/s危险 TG@jcnode
+  - 🇺🇸美国US279 1.36MB/s纯净 TG@jcnode
+  - 🇺🇸美国US280 1.36MB/s危险 TG@jcnode
+  - 🇺🇸美国US281 1.36MB/s中性 TG@jcnode
+  - 🇺🇸美国US282 1.35MB/s危险 TG@jcnode
+  - 🇺🇸美国US283 1.35MB/s危险 TG@jcnode
+  - 🇺🇸美国US284 1.35MB/s中性 TG@jcnode
+  - 🇺🇸美国US285 1.35MB/s中性 TG@jcnode
+  - 🇺🇸美国US286 1.34MB/s危险 TG@jcnode
+  - 🇺🇸美国US287 1.33MB/s危险 TG@jcnode
+  - 🇺🇸美国US288 1.33MB/s危险 TG@jcnode
+  - 🇺🇸美国US289 1.33MB/s中性 TG@jcnode
+  - 🇺🇸美国US290 1.32MB/s危险 TG@jcnode
+  - 🇺🇸美国US291 1.32MB/s纯净 TG@jcnode
+  - 🇺🇸美国US292 1.32MB/s危险 TG@jcnode
+  - 🇺🇸美国US293 1.32MB/s中性 TG@jcnode
+  - 🇺🇸美国US294 1.31MB/s危险 TG@jcnode
+  - 🇺🇸美国US295 1.31MB/s危险 TG@jcnode
+  - 🇺🇸美国US296 1.31MB/s中性 TG@jcnode
+  - 🇺🇸美国US298 1.3MB/s危险 TG@jcnode
+  - 🇺🇸美国US299 1.3MB/s危险 TG@jcnode
+  - 🇺🇸美国US302 1.3MB/s中性 TG@jcnode
+  - 🇺🇸美国US303 1.29MB/s危险 TG@jcnode
+  - 🇺🇸美国US304 1.28MB/s危险 TG@jcnode
+  - 🇺🇸美国US305 1.28MB/s中性 TG@jcnode
+  - 🇺🇸美国US306 1.27MB/s纯净 TG@jcnode
+  - 🇺🇸美国US307 1.27MB/s危险 TG@jcnode
+  - 🇺🇸美国US309 1.27MB/s中性 TG@jcnode
+  - 🇺🇸美国US310 1.27MB/s中性 TG@jcnode
+  - 🇺🇸美国US311 1.26MB/s危险 TG@jcnode
+  - 🇺🇸美国US312 1.26MB/s危险 TG@jcnode
+  - 🇺🇸美国US313 1.26MB/s中性 TG@jcnode
+  - 🇺🇸美国US315 1.25MB/s纯净 TG@jcnode
+  - 🇺🇸美国US317 1.25MB/s中性 TG@jcnode
+  - 🇺🇸美国US319 1.25MB/s中性 TG@jcnode
+  - 🇺🇸美国US323 1.23MB/s中性 TG@jcnode
+  - 🇺🇸美国US324 1.23MB/s中性 TG@jcnode
+  - 🇺🇸美国US326 1.22MB/s危险 TG@jcnode
+  - 🇺🇸美国US327 1.22MB/s危险 TG@jcnode
+  - 🇺🇸美国US328 1.22MB/s纯净 TG@jcnode
+  - 🇺🇸美国US329 1.22MB/s中性 TG@jcnode
+  - 🇺🇸美国US330 1.21MB/s中性 TG@jcnode
+  - 🇺🇸美国US331 1.2MB/s中性 TG@jcnode
+  - 🇺🇸美国US332 1.19MB/s纯净 TG@jcnode
+  - 🇺🇸美国US333 1.19MB/s危险 TG@jcnode
+  - 🇺🇸美国US334 1.19MB/s中性 TG@jcnode
+  - 🇺🇸美国US336 1.18MB/s危险 TG@jcnode
+  - 🇺🇸美国US337 1.18MB/s危险 TG@jcnode
+  - 🇺🇸美国US338 1.18MB/s纯净 TG@jcnode
+  - 🇺🇸美国US339 1.18MB/s纯净 TG@jcnode
+  - 🇺🇸美国US343 1.17MB/s中性 TG@jcnode
+  - 🇺🇸美国US344 1.17MB/s中性 TG@jcnode
+  - 🇺🇸美国US345 1.16MB/s危险 TG@jcnode
+  - 🇺🇸美国US346 1.14MB/s危险 TG@jcnode
+  - 🇺🇸美国US347 1.13MB/s危险 TG@jcnode
+  - 🇺🇸美国US348 1.13MB/s危险 TG@jcnode
+  - 🇺🇸美国US349 1.13MB/s危险 TG@jcnode
+  - 🇺🇸美国US350 1.13MB/s中性 TG@jcnode
+  - 🇺🇸美国US351 1.12MB/s中性 TG@jcnode
+  - 🇺🇸美国US352 1.11MB/s中性 TG@jcnode
+  - 🇺🇸美国US353 1.1MB/s危险 TG@jcnode
+  - 🇺🇸美国US355 1.09MB/s危险 TG@jcnode
+  - 🇺🇸美国US356 1.09MB/s中性 TG@jcnode
+  - 🇺🇸美国US357 1.09MB/s中性 TG@jcnode
+  - 🇺🇸美国US358 1.08MB/s中性 TG@jcnode
+  - 🇺🇸美国US361 1.07MB/s危险 TG@jcnode
+  - 🇺🇸美国US362 1.07MB/s中性 TG@jcnode
+  - 🇺🇸美国US363 1.05MB/s危险 TG@jcnode
+  - 🇺🇸美国US364 1.05MB/s中性 TG@jcnode
+  - 🇺🇸美国US367 1.04MB/s危险 TG@jcnode
+  - 🇺🇸美国US368 1.03MB/s危险 TG@jcnode
+  - 🇺🇸美国US369 1.03MB/s中性 TG@jcnode
+  - 🇺🇸美国US374 1.01MB/s危险 TG@jcnode
+  - 🇺🇸美国US375 1.01MB/s危险 TG@jcnode
+  - 🇺🇸美国US376 1.01MB/s纯净 TG@jcnode
+  - 🇺🇸美国US379 0.99MB/s危险 TG@jcnode
+  - 🇺🇸美国US380 0.99MB/s危险 TG@jcnode
+  - 🇺🇸美国US381 0.99MB/s中性 TG@jcnode
+  - 🇺🇸美国US383 0.98MB/s危险 TG@jcnode
+  - 🇺🇸美国US385 0.97MB/s中性 TG@jcnode
+  - 🇺🇸美国US387 0.94MB/s危险 TG@jcnode
+  - 🇺🇸美国US388 0.93MB/s中性 TG@jcnode
+  - 🇺🇸美国US389 0.92MB/s危险 TG@jcnode
+  - 🇺🇸美国US390 0.92MB/s中性 TG@jcnode
+  - 🇺🇸美国US391 0.92MB/s中性 TG@jcnode
+  - 🇺🇸美国US392 0.9MB/s中性 TG@jcnode
+  - 🇺🇸美国US393 0.89MB/s中性 TG@jcnode
+  - 🇺🇸美国US394 0.88MB/s纯净 TG@jcnode
+  - 🇺🇸美国US397 0.86MB/s危险 TG@jcnode
+  - 🇺🇸美国US399 0.85MB/s中性 TG@jcnode
+  - 🇺🇸美国US400 0.83MB/s危险 TG@jcnode
+  - 🇺🇸美国US402 0.82MB/s危险 TG@jcnode
+  - 🇺🇸美国US403 0.81MB/s危险 TG@jcnode
+  - 🇺🇸美国US404 0.8MB/s危险 TG@jcnode
+  - 🇺🇸美国US406 0.78MB/s危险 TG@jcnode
+  - 🇺🇸美国US408 0.77MB/s危险 TG@jcnode
+  - 🇺🇸美国US409 0.77MB/s危险 TG@jcnode
+  - 🇺🇸美国US410 0.77MB/s纯净 TG@jcnode
+  - 🇺🇸美国US411 0.77MB/s危险 TG@jcnode
+  - 🇺🇸美国US412 0.77MB/s中性 TG@jcnode
+  - 🇺🇸美国US413 0.76MB/s危险 TG@jcnode
+  - 🇺🇸美国US414 0.75MB/s危险 TG@jcnode
+  - 🇺🇸美国US415 0.75MB/s危险 TG@jcnode
+  - 🇺🇸美国US416 0.75MB/s危险 TG@jcnode
+  - 🇺🇸美国US417 0.74MB/s危险 TG@jcnode
+  - 🇺🇸美国US418 0.74MB/s中性 TG@jcnode
+  - 🇺🇸美国US420 0.69MB/s危险 TG@jcnode
+  - 🇺🇸美国US421 0.68MB/s中性 TG@jcnode
+  - 🇺🇸美国US422 0.61MB/s危险 TG@jcnode
+  - 🇺🇸美国US424 0.52MB/s危险 TG@jcnode
+  - 🇺🇸美国US427 0.48MB/s危险 TG@jcnode
+  - 🇺🇸美国US428 0.47MB/s危险 TG@jcnode
+  - 🇺🇸美国US429 0.46MB/s危险 TG@jcnode
+  - 🇺🇸美国US430 0.46MB/s中性 TG@jcnode
+  - 🇺🇸美国US431 0.46MB/s危险 TG@jcnode
+  - 🇺🇸美国US432 0.45MB/s中性 TG@jcnode
+  - 🇺🇸美国US433 0.44MB/s中性 TG@jcnode
+  - 🇺🇸美国US434 0.43MB/s危险 TG@jcnode
+  - 🇺🇸美国US435 0.42MB/s危险 TG@jcnode
+  - 🇺🇸美国US444 测速未知危险 TG@jcnode
+  - 🇺🇸美国US447 测速未知危险 TG@jcnode
+  - 🇺🇸美国US453 测速未知危险 TG@jcnode
+  - 🇺🇸美国US480 测速未知中性 TG@jcnode
+  - 🇺🇸美国US489 测速未知危险 TG@jcnode
+  - 🇺🇸美国US499 测速未知危险 TG@jcnode
+  - 🇺🇸美国US515 测速未知纯净 TG@jcnode
+  - 🇺🇸美国US516 测速未知危险 TG@jcnode
+  - 🇺🇸美国US520 测速未知危险 TG@jcnode
+  - 🇺🇸美国US521 测速未知危险 TG@jcnode
+  - 🇺🇸美国US554 测速未知危险 TG@jcnode
+  - 🇺🇸美国US568 测速未知危险 TG@jcnode
+  - 🇺🇸美国US572 测速未知中性 TG@jcnode
+  - 🇺🇸美国US595 测速未知危险 TG@jcnode
+  - 🇺🇸美国US596 测速未知危险 TG@jcnode
+  - 🇺🇸美国US597 测速未知中性 TG@jcnode
+  - 🇺🇸美国US603 测速未知危险 TG@jcnode
+  - 🇺🇸美国US605 测速未知中性 TG@jcnode
+  - 🇺🇸美国US629 测速未知中性 TG@jcnode
+  - 🇺🇸美国US646 测速未知危险 TG@jcnode
+  - 🇺🇸美国US652 测速未知危险 TG@jcnode
+  - 🇺🇸美国US658 测速未知危险 TG@jcnode
+  - 🇺🇸美国US666 测速未知中性 TG@jcnode
+  - 🇺🇸美国US669 测速未知中性 TG@jcnode
+  - 🇺🇸美国US676 测速未知纯净 TG@jcnode
+  - 🇺🇸美国US684 测速未知中性 TG@jcnode
+  - 🇺🇸美国US702 测速未知中性 TG@jcnode
+  - 🇺🇸美国US713 测速未知中性 TG@jcnode
+  - 🇺🇸美国US716 测速未知中性 TG@jcnode
+  - 🇺🇸美国US748 测速未知中性 TG@jcnode
+  - 🇺🇸美国US757 测速未知危险 TG@jcnode
+  - 🇺🇸美国US763 测速未知危险 TG@jcnode
+  - 🇺🇸美国US767 测速未知中性 TG@jcnode
+  - 🇺🇸美国US768 测速未知纯净 TG@jcnode
+  - 🇺🇸美国US770 测速未知中性 TG@jcnode
+  - 🇺🇸美国US772 测速未知中性 TG@jcnode
+  - 🇺🇸美国US787 测速未知中性 TG@jcnode
+  - 🇺🇸美国US788 测速未知危险 TG@jcnode
+  - 🇺🇸美国US789 测速未知危险 TG@jcnode
+  - 🇺🇸美国US790 测速未知危险 TG@jcnode
 rules:
 - IP-CIDR,127.0.0.0/8,DIRECT,no-resolve
 - IP-CIDR,10.0.0.0/8,DIRECT,no-resolve
